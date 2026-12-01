@@ -78,6 +78,11 @@ GROQ_RETIRED_MODELS = frozenset({
 })
 AI_HTTP_USER_AGENT = "NorthlineFamilyDesk/1.0"
 
+GEMINI_PROVIDER = "gemini"
+GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+GEMINI_MODEL = "gemini-2.0-flash"
+
+
 # Providers that require no API key (local inference servers).
 _KEYLESS_PROVIDERS = frozenset({OLLAMA_LOCAL_PROVIDER})
 
@@ -86,7 +91,8 @@ _KEYLESS_PROVIDERS = frozenset({OLLAMA_LOCAL_PROVIDER})
 # fallback. Groq → Ollama (keyless). Ollama → Groq only when an API key is
 # present (handled in pipeline._fallback_config).
 _FALLBACK_PROVIDER: dict[str, str] = {
-    "groq": OLLAMA_LOCAL_PROVIDER,
+    "groq": "gemini",
+    "gemini": "groq",
     "openai_compat": OLLAMA_LOCAL_PROVIDER,
 }
 
@@ -188,8 +194,13 @@ def _streamlit_secret(key_name: str) -> Optional[str]:
             ("groq", "AI_API_KEY"),
             ("groq", "GROQ_API_KEY"),
             ("groq", "api_key"),
+            ("ai", "GEMINI_API_KEY"),
+            ("gemini", "API_KEY"),
+            ("gemini", "GEMINI_API_KEY"),
+            ("gemini", "api_key"),
             (ENV_AI_API_KEY,),
             ("GROQ_API_KEY",),
+            ("GEMINI_API_KEY",),
         )
     else:
         paths = (("ai", key_name), (key_name,))
@@ -214,7 +225,7 @@ def load_ai_config(env=None) -> AIConfig:
         if _secret is not None:
             env[_key] = _secret
     api_key = str(
-        env.get(ENV_AI_API_KEY, "") or env.get("GROQ_API_KEY", "") or ""
+        env.get(ENV_AI_API_KEY, "") or env.get("GROQ_API_KEY", "") or env.get("GEMINI_API_KEY", "") or ""
     ).strip()
     explicit_provider = str(env.get(ENV_AI_PROVIDER, "") or "").strip()
     explicit_base = str(env.get(ENV_AI_BASE_URL, "") or "").strip()
@@ -233,6 +244,15 @@ def load_ai_config(env=None) -> AIConfig:
         model = explicit_model or GROQ_MODEL
         default_timeout = 60.0
         default_max_tokens = 2048
+    elif provider in (GEMINI_PROVIDER, "google", "google_gemini"):
+        provider = GEMINI_PROVIDER
+        base_url = explicit_base or GEMINI_BASE_URL
+        model = explicit_model or GEMINI_MODEL
+        default_timeout = 60.0
+        default_max_tokens = 2048
+        gem_key = str(env.get("GEMINI_API_KEY", "") or "").strip()
+        if gem_key:
+            api_key = gem_key
     elif provider == OLLAMA_LOCAL_PROVIDER:
         base_url = explicit_base or OLLAMA_BASE_URL
         model = explicit_model or OLLAMA_MODEL
