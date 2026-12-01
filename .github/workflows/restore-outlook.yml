@@ -1,69 +1,10 @@
-name: Restore Outlook page
+# DISABLED — one-shot; was firing on push incorrectly
+name: "disabled: restore-outlook"
 on:
   workflow_dispatch:
-permissions:
-  contents: write
 jobs:
-  restore:
+  noop:
+    if: false
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Restore Outlook from last full version + FRED strip
-        run: |
-          set -e
-          # Last known complete Outlook before PLACEHOLDER damage
-          git show ccd2cbd034f4ee71836584ba4a870715cbe59c9a:pages/7_Outlook.py > pages/7_Outlook.py
-          python3 <<'PY'
-          from pathlib import Path
-          p = Path("pages/7_Outlook.py")
-          src = p.read_text(encoding="utf-8")
-          if "fred_client" in src:
-              print("FRED already present")
-          else:
-              marker = 'st.markdown(ui_section("Next 90 days · maturity calendar"'
-              fred = '''# MACRO CONTEXT (FRED) — optional; never blocks the page
-try:
-    from lib.fred_client import macro_snapshot, read_fred_key
-    if read_fred_key():
-        _macro = macro_snapshot()
-        _bits = []
-        for _row in _macro:
-            if _row.get("value") is None:
-                continue
-            _title = _row.get("title") or _row.get("id") or ""
-            _val = _row["value"]
-            _date = str(_row.get("date") or "")[:10]
-            _vs = f"{_val:,.1f}" if abs(_val) >= 100 else f"{_val:.2f}"
-            _bits.append(f"{_title}: **{_vs}** ({_date})")
-        if _bits:
-            st.caption("US macro (FRED) · " + " · ".join(_bits))
-except Exception:
-    pass
-
-'''
-              if marker not in src:
-                  raise SystemExit("marker missing in restored Outlook")
-              src = src.replace(marker, fred + marker, 1)
-              p.write_text(src, encoding="utf-8")
-              print("FRED strip inserted")
-          print("Outlook bytes", p.stat().st_size)
-          PY
-      - name: Commit restore
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -e
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pages/7_Outlook.py
-          if git diff --cached --quiet; then
-            echo "No change"
-            exit 0
-          fi
-          git commit -m "fix: restore full Outlook + FRED macro caption"
-          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+      - run: echo disabled
