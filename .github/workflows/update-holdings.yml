@@ -50,6 +50,9 @@ jobs:
       - name: Wire Gemini AI provider (idempotent)
         run: python scripts/wire_ai_gemini.py
 
+      - name: Wire FRED caption on Outlook (idempotent)
+        run: python scripts/wire_outlook_fred.py
+
       - name: Refresh complete MF holdings
         env:
           UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
@@ -111,7 +114,8 @@ jobs:
             data/Networth_Raw_Data.xlsx \
             data/BUILD_SHA.txt \
             scripts/update_holdings_cache.py \
-            lib/intelligence/ai/config.py || true
+            lib/intelligence/ai/config.py \
+            pages/7_Outlook.py || true
           if git diff --cached --quiet; then
             echo "No holdings changes to commit."
             exit 0
