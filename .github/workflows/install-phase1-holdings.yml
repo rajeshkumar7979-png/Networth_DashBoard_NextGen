@@ -1,13 +1,10 @@
-name: Install Phase1 Holdings Script
-
-# Deprecated. Use "Fix History Unpack" then "Refresh MF Holdings".
+# DISABLED — one-shot recovery/patch workflow.
+name: "disabled: install-phase1-holdings"
 on:
   workflow_dispatch:
-
 jobs:
   noop:
+    if: false
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          echo "Deprecated. Use workflow: Fix History Unpack"
-          echo "Then: Refresh MF Holdings"
+      - run: echo "disabled"
