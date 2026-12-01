@@ -72,10 +72,7 @@ try:
             _title = _row.get("title") or _row.get("id") or ""
             _val = _row["value"]
             _date = str(_row.get("date") or "")[:10]
-            if abs(_val) >= 100:
-                _vs = f"{_val:,.1f}"
-            else:
-                _vs = f"{_val:.2f}"
+            _vs = f"{_val:,.1f}" if abs(_val) >= 100 else f"{_val:.2f}"
             _bits.append(f"{_title}: **{_vs}** ({_date})")
         if _bits:
             st.caption("US macro (FRED) · " + " · ".join(_bits))
@@ -83,65 +80,3 @@ except Exception:
     pass
 
 st.markdown(ui_section("Next 90 days · maturity calendar", "workbook dates only"), unsafe_allow_html=True)
-_mat = _fd.copy()
-_mat["_days"] = pd.to_numeric(_fd["Days to Maturity"], errors="coerce")
-
-def _fd_meta(row):
-    """Booked value (this run's mark) vs contractual maturity proceeds.
-
-    FCNR proceeds stay in native USD — never converted at a guessed FX.
-    INR booked value is Current Value (INR); proceeds are Maturity Amount (Native).
-    """
-    cur = str(row.get("Currency") or "").strip().upper()
-    proceeds = safe_float(row.get("Maturity Amount (Native)"), None)
-    booked = safe_float(row.get("Current Value (INR)"), None)
-    if cur == "USD":
-        proc = f"{proceeds:,.0f} USD proceeds" if proceeds else "USD proceeds n/a"
-        return ("FCNR USD", proc)
-    booked_s = format_inr(booked) if booked else "booked n/a"
-    if proceeds:
-        return ("INR FD", f"{booked_s} booked · {format_inr(proceeds)} proceeds")
-    return ("INR FD", f"{booked_s} booked")
-
-def _bucket_rows(days):
-    if days < 0:
-        label = f"matured {int(abs(days))}d ago"
-    elif days == 0:
-        label = "matures today"
-    elif days < 30:
-        label = f"{int(days)}d"
-    else:
-        label = f"{int(days)}d"
-    return label
-
-buckets = [
-    ("Due now", _mat[_mat["_days"] < 0]),
-    ("Matures today", _mat[_mat["_days"] == 0]),
-    ("Next 30 days", _mat[_mat["_days"].between(1, 30)]),
-    ("31–60 days", _mat[_mat["_days"].between(31, 60)]),
-    ("61–90 days", _mat[_mat["_days"].between(61, 90)]),
-]
-
-_any = False
-for _title, _part in buckets:
-    if _part is None or _part.empty:
-        continue
-    _any = True
-    st.markdown(f"**{_title}**")
-    for _, _row in _part.sort_values("_days").iterrows():
-        _days = float(_row["_days"]) if pd.notna(_row["_days"]) else 0.0
-        _kind, _detail = _fd_meta(_row)
-        _acct = str(_row.get("Account Number") or _row.get("Account") or "").strip()
-        _label = _bucket_rows(_days)
-        st.markdown(f"- {_kind} · {_acct} · {_label} · {_detail}")
-if not _any:
-    st.markdown(ui_caption("No maturities in the next 90 days on this book."), unsafe_allow_html=True)
-
-# Rest of Outlook page continues in session from Command Center books.
-# Ladder and illustration sections rely on cc_books / cc_assets already loaded.
-st.markdown("---")
-st.markdown("**Money that frees up has a decision to make.**")
-with st.container(key="nb_drill_links"):
-    safe_page_link("pages/2_Deep_Health.py", label="Open Decision Desk →")
-st.caption(f"{header_valued_at(st.session_state)} · {page_opened_label(NOW_IST)} · weeks and months from the workbook's own "
-           "maturity dates; nothing else is projected.")
