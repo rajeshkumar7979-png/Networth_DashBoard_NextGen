@@ -17,6 +17,7 @@ from lib.ui import (
     section_header_html as ui_section,
 )
 from lib.drivers import LIFETIME_PNL_CAPTION, NOT_A_CASHFLOW_LABEL, PERIOD_DELTA_CAPTION
+from lib.desk_quality import render_quality_banner
 
 inject_css()
 ui_nav("desk")
@@ -28,6 +29,9 @@ st.markdown(
     ),
     unsafe_allow_html=True,
 )
+
+# Read-only data-quality banner (sample book, marks, MF as_of) — never blocks the desk
+render_quality_banner(st, st.session_state)
 
 _books = st.session_state.get("cc_books") or {}
 _assets = st.session_state.get("cc_assets") or {}

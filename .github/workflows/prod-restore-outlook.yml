@@ -1,76 +1,10 @@
-name: Prod Restore Outlook
+# DISABLED — one-shot Outlook restore already applied (3705cc0).
+name: "disabled: prod-restore-outlook"
 on:
   workflow_dispatch:
-permissions:
-  contents: write
 jobs:
-  restore:
+  noop:
+    if: false
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Restore full Outlook + safe FRED inject
-        run: |
-          set -euo pipefail
-          # Known-good full page (237 lines) before truncation damage
-          git show ccd2cbd034f4ee71836584ba4a870715cbe59c9a:pages/7_Outlook.py > pages/7_Outlook.py
-          python3 <<'PY'
-          from pathlib import Path
-          p = Path("pages/7_Outlook.py")
-          src = p.read_text(encoding="utf-8")
-          assert "Rolling 12-month ladder" in src, "ladder missing after restore"
-          assert "Assumed flat annual" in src, "illustration missing after restore"
-          assert len(src) > 10000, f"too small: {len(src)}"
-          if "fred_client" not in src:
-              marker = 'st.markdown(ui_section("Next 90 days · maturity calendar"'
-              assert marker in src, "section marker missing"
-              fred = (
-                  "# MACRO CONTEXT (FRED) — optional; never blocks the page\n"
-                  "try:\n"
-                  "    from lib.fred_client import macro_snapshot, read_fred_key\n"
-                  "    if read_fred_key():\n"
-                  "        _macro = macro_snapshot()\n"
-                  "        _bits = []\n"
-                  "        for _row in _macro:\n"
-                  "            if _row.get(\"value\") is None:\n"
-                  "                continue\n"
-                  "            _title = _row.get(\"title\") or _row.get(\"id\") or \"\"\n"
-                  "            _val = _row[\"value\"]\n"
-                  "            _date = str(_row.get(\"date\") or \"\")[:10]\n"
-                  "            _vs = f\"{_val:,.1f}\" if abs(_val) >= 100 else f\"{_val:.2f}\"\n"
-                  "            _bits.append(f\"{_title}: **{_vs}** ({_date})\")\n"
-                  "        if _bits:\n"
-                  "            st.caption(\"US macro (FRED) · \" + \" · \".join(_bits))\n"
-                  "except Exception:\n"
-                  "    pass\n\n"
-              )
-              src = src.replace(marker, fred + marker, 1)
-              p.write_text(src, encoding="utf-8")
-              print("FRED injected")
-          else:
-              print("FRED already present")
-          src = p.read_text(encoding="utf-8")
-          assert "Rolling 12-month ladder" in src
-          assert "Assumed flat annual" in src
-          assert "fred_client" in src
-          assert len(src) > 10000
-          print(f"Outlook OK: {len(src)} bytes, {src.count(chr(10))+1} lines")
-          PY
-      - name: Commit
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pages/7_Outlook.py
-          if git diff --cached --quiet; then
-            echo "No Outlook change needed"
-            exit 0
-          fi
-          git commit -m "fix: restore full Outlook (ladder+illustration) + FRED macro caption"
-          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+      - run: echo disabled
