@@ -1,6 +1,9 @@
 name: Restore MF Health page
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - scripts/assemble_mf_health.py
 permissions:
   contents: write
 jobs:
@@ -11,9 +14,9 @@ jobs:
         with:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Assemble MF Health from chunks
+      - name: Assemble MF Health
         run: python3 scripts/assemble_mf_health.py
-      - name: Commit
+      - name: Commit if changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -21,8 +24,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pages/5_MF_Health.py
-          git diff --cached --quiet && exit 0
-          git commit -m "fix: restore full MF_Health from chunks + AMC caption"
+          git diff --cached --quiet && { echo no change; exit 0; }
+          git commit -m "fix: restore full MF_Health + AMC monthly vs NAV caption"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git pull --rebase origin main || true
           git push origin HEAD:main
