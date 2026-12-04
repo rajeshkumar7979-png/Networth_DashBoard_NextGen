@@ -1,0 +1,60 @@
+name: Restore MF Health page
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore MF Health from last good commit + freshness caption
+        run: |
+          set -euo pipefail
+          # Last known good before PLACEHOLDER (Desk banner commit still has full MF page)
+          git show a1593425545f1de2fb4056554c2f0e1bcfd7fe2c:pages/5_MF_Health.py > pages/5_MF_Health.py
+          python3 <<'PY'
+          from pathlib import Path
+          p = Path("pages/5_MF_Health.py")
+          src = p.read_text(encoding="utf-8")
+          assert "pairwise_matrix" in src, "MF_Health body missing"
+          assert len(src) > 8000, f"too small {len(src)}"
+          if "AMC filing month" not in src:
+              marker = 'st.caption(_period.get("reason") or "Holdings meta unavailable")'
+              if marker not in src:
+                  # try inject after period ok block headline only
+                  marker2 = '_period = mf_period_status()'
+                  assert marker2 in src
+              else:
+                  insert = marker + '''
+
+# Explicit freshness rule (does not change scores or holdings math)
+st.caption(
+    "Holdings weights follow the latest AMC filing month (monthly). "
+    "Scheme NAVs are separate and update on AMFI business days."
+)
+'''
+                  src = src.replace(marker, insert, 1)
+                  p.write_text(src, encoding="utf-8")
+                  print("caption inserted")
+          src = p.read_text(encoding="utf-8")
+          assert "pairwise_matrix" in src
+          assert "PLACEHOLDER" not in src
+          print("MF_Health OK", len(src), "bytes")
+          PY
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pages/5_MF_Health.py
+          if git diff --cached --quiet; then echo no change; exit 0; fi
+          git commit -m "fix: restore full MF_Health + AMC monthly vs NAV daily caption"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
