@@ -188,6 +188,30 @@ def _apply_cash_patches(code: str) -> str:
     return code
 
 
+# Additive: durable book probe + quality banner (never blocks load)
+try:
+    from lib.private_book import materialize_private_book
+
+    _priv_path, _priv_src = materialize_private_book()
+    if _priv_path is not None:
+        st.session_state["book_private_status"] = (
+            f"durable ({_priv_src}) · {_priv_path}"
+        )
+        if not st.session_state.get("book_mode"):
+            st.session_state["book_mode"] = (
+                "committed" if _priv_src in ("committed", "sidecar") else f"private:{_priv_src}"
+            )
+            st.session_state["book_path_display"] = f"{_priv_path} ({_priv_src})"
+except Exception:
+    pass
+
+try:
+    from lib.desk_quality import render_quality_banner
+
+    render_quality_banner(st, st.session_state)
+except Exception:
+    pass
+
 try:
     _code = _load_local_body()
     if _code is None:
