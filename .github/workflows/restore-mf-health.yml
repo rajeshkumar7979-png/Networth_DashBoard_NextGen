@@ -11,21 +11,8 @@ jobs:
         with:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Restore MF Health
-        run: |
-          set -euo pipefail
-          git show a1593425545f1de2fb4056554c2f0e1bcfd7fe2c:pages/5_MF_Health.py > pages/5_MF_Health.py
-          python3 -c "
-from pathlib import Path
-p=Path('pages/5_MF_Health.py')
-s=p.read_text()
-assert 'pairwise_matrix' in s and 'PLACEHOLDER' not in s and len(s)>8000
-m='st.caption(_period.get(\"reason\") or \"Holdings meta unavailable\")'
-if 'AMC filing month' not in s and m in s:
- s=s.replace(m, m+'''\n\n# Explicit freshness rule (does not change scores or holdings math)\nst.caption(\n    \"Holdings weights follow the latest AMC filing month (monthly). \"\n    \"Scheme NAVs are separate and update on AMFI business days.\"\n)\n''',1)
- p.write_text(s)
-print('OK', len(p.read_text()))
-"
+      - name: Assemble MF Health from chunks
+        run: python3 scripts/assemble_mf_health.py
       - name: Commit
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,7 +22,7 @@ print('OK', len(p.read_text()))
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add pages/5_MF_Health.py
           git diff --cached --quiet && exit 0
-          git commit -m "fix: restore full MF_Health + AMC monthly vs NAV caption"
+          git commit -m "fix: restore full MF_Health from chunks + AMC caption"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git pull --rebase origin main || true
           git push origin HEAD:main
