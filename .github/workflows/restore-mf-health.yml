@@ -1,9 +1,7 @@
+# One-shot restore; keep manual only so CI stays clean.
 name: Restore MF Health page
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - scripts/assemble_mf_health.py
 permissions:
   contents: write
 jobs:
