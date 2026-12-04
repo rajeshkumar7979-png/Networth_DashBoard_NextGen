@@ -79,7 +79,10 @@ def collect_quality_signals(session: Any | None = None) -> list[dict[str, str]]:
         signals.append({
             "level": "warn",
             "code": "SAMPLE_BOOK",
-            "message": "Public sample workbook is active — totals are demo/sample, not the private family book.",
+            "message": (
+                "Public sample workbook is active — totals are demo/sample, not the private family book. "
+                "For production: commit a full xlsx (>20KB) to data/Networth_Raw_Data.xlsx or set [book].path in Secrets."
+            ),
         })
     if "NO_CASH_SHEET" in dq:
         signals.append({
