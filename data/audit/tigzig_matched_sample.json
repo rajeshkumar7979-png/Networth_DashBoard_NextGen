@@ -1,0 +1,5007 @@
+{
+  "generated_at": "2026-12-07T03:41:06Z",
+  "month_end": "2026-10-31",
+  "row_count": 500,
+  "rows": [
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "4.2756",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "4.1844",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE685A01028",
+      "security_name": "TORRENT PHARMACEUTICALS LTD EQ NEW FV RS.5/-",
+      "nse_symbol": "TORNTPHARM",
+      "pct_of_fund": "2.3368",
+      "quantity": "1480612",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE967H01025",
+      "security_name": "KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KIMS",
+      "pct_of_fund": "2.2799",
+      "quantity": "9496328",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE421D01022",
+      "security_name": "CCL PRODUCTS (INDIA) LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "CCL",
+      "pct_of_fund": "2.1281",
+      "quantity": "6674584",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE570L01029",
+      "security_name": "SAI LIFESCIENCES LIMITED EQ NEW FV RE 1/-",
+      "nse_symbol": "SAILIFE",
+      "pct_of_fund": "1.9725",
+      "quantity": "3702004",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE491A01021",
+      "security_name": "CITY UNION BANK LIMITED EQ NEW RS. 1/-",
+      "nse_symbol": "CUB",
+      "pct_of_fund": "1.925",
+      "quantity": "26269825",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE953O01021",
+      "security_name": "SANSERA ENGINEERING LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "SANSERA",
+      "pct_of_fund": "1.7721",
+      "quantity": "1259878",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE048G01026",
+      "security_name": "NAVIN FLUORINE INTERNATIONAL LTD EQ NEW FV RS. 2/-",
+      "nse_symbol": "NAVINFLUOR",
+      "pct_of_fund": "1.552",
+      "quantity": "522648",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE791I01019",
+      "security_name": "BRIGADE ENTERPRISES LIMITED EQ",
+      "nse_symbol": "BRIGADE",
+      "pct_of_fund": "1.4798",
+      "quantity": "8206322",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE036D01028",
+      "security_name": "THE KARUR VYSYA BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KARURVYSYA",
+      "pct_of_fund": "1.478",
+      "quantity": "12132840",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE572E01012",
+      "security_name": "PNB HOUSING FINANCE LIMITED EQ",
+      "nse_symbol": "PNBHOUSING",
+      "pct_of_fund": "1.4545",
+      "quantity": "4010921",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0LCL01028",
+      "security_name": "AVALON TECHNOLOGIES LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "AVALON",
+      "pct_of_fund": "1.4157",
+      "quantity": "2018325",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0DYJ01015",
+      "security_name": "SYRMA SGS TECHNOLOGY LIMITED EQ",
+      "nse_symbol": "SYRMA",
+      "pct_of_fund": "1.3836",
+      "quantity": "2488473",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00LO01017",
+      "security_name": "CRAFTSMAN AUTOMATION LIMITED EQ",
+      "nse_symbol": "CRAFTSMAN",
+      "pct_of_fund": "1.3789",
+      "quantity": "392441",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE191B01025",
+      "security_name": "WELSPUN CORP LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "WELCORP",
+      "pct_of_fund": "1.3679",
+      "quantity": "1707646",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE068V01023",
+      "security_name": "GLAND PHARMA LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "GLAND",
+      "pct_of_fund": "1.364",
+      "quantity": "1287862",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE472A01039",
+      "security_name": "BLUE STAR LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "BLUESTARCO",
+      "pct_of_fund": "1.3524",
+      "quantity": "2428385",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE040A01034",
+      "security_name": "HDFC BANK LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HDFCBANK",
+      "pct_of_fund": "1.2944",
+      "quantity": "5461565",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE149A01033",
+      "security_name": "CHOLAMANDALAM FINANCIAL HOLDINGS LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "CHOLAHLDNG",
+      "pct_of_fund": "1.2798",
+      "quantity": "2768484",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE842C01021",
+      "security_name": "MINDA CORPORATION LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "MINDACORP",
+      "pct_of_fund": "1.2483",
+      "quantity": "5769277",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE220B01022",
+      "security_name": "KALPATARU PROJECTS INTERNATIONAL LIMITED EQ NEW F.V RS.2/-",
+      "nse_symbol": "KPIL",
+      "pct_of_fund": "1.1667",
+      "quantity": "2549461",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE211B01039",
+      "security_name": "THE PHOENIX MILLS LIMITED EQ NEW RS.2/-",
+      "nse_symbol": "PHOENIXLTD",
+      "pct_of_fund": "1.1256",
+      "quantity": "1681118",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE745G01043",
+      "security_name": "MCX INDIA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "MCX",
+      "pct_of_fund": "1.0974",
+      "quantity": "1005956",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE686Y01026",
+      "security_name": "FINE ORGANIC INDUSTRIES LIMITED EQ NEW FV RS. 5/-",
+      "nse_symbol": "FINEORG",
+      "pct_of_fund": "1.0943",
+      "quantity": "633550",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE146L01010",
+      "security_name": "KIRLOSKAR OIL ENGINES LIMITED EQ",
+      "nse_symbol": "KIRLOSENG",
+      "pct_of_fund": "1.0581",
+      "quantity": "1722073",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE673O01025",
+      "security_name": "TBO TEK LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TBOTEK",
+      "pct_of_fund": "1.0478",
+      "quantity": "1998907",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE043W01024",
+      "security_name": "VIJAYA DIAGNOSTIC CENTRE LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "VIJAYA",
+      "pct_of_fund": "1.0196",
+      "quantity": "2061599",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE600K01018",
+      "security_name": "GALAXY SURFACTANTS LIMITED EQ",
+      "nse_symbol": "GALAXYSURF",
+      "pct_of_fund": "1.0177",
+      "quantity": "1406032",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE819V01029",
+      "security_name": "ADITYA INFOTECH LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "CPPLUS",
+      "pct_of_fund": "0.9825",
+      "quantity": "753521",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE410P01011",
+      "security_name": "NARAYANA HRUDAYALAYA LIMITED EQ",
+      "nse_symbol": "NH",
+      "pct_of_fund": "0.9791",
+      "quantity": "1663780",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE284S01014",
+      "security_name": "S.J.S. ENTERPRISES  LIMITED EQ",
+      "nse_symbol": "SJS",
+      "pct_of_fund": "0.9781",
+      "quantity": "1377351",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE136B01020",
+      "security_name": "CYIENT LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "CYIENT",
+      "pct_of_fund": "0.9706",
+      "quantity": "2500000",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE976G01028",
+      "security_name": "RBL BANK LIMITED EQ",
+      "nse_symbol": "RBLBANK",
+      "pct_of_fund": "0.9392",
+      "quantity": "7822009",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE386A01023",
+      "security_name": "VESUVIUS INDIA LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "VESUVIUS",
+      "pct_of_fund": "0.8509",
+      "quantity": "6902100",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE477A01020",
+      "security_name": "CAN FIN HOMES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "CANFINHOME",
+      "pct_of_fund": "0.8196",
+      "quantity": "3329147",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE591G01025",
+      "security_name": "COFORGE LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "COFORGE",
+      "pct_of_fund": "0.7905",
+      "quantity": "1129938",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE692A01016",
+      "security_name": "UNION BANK OF INDIA EQ",
+      "nse_symbol": "UNIONBANK",
+      "pct_of_fund": "0.7832",
+      "quantity": "12309209",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE944F01028",
+      "security_name": "RADICO KHAITAN LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "RADICO",
+      "pct_of_fund": "0.775",
+      "quantity": "554354",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0CLI01024",
+      "security_name": "RATEGAIN TRAVEL TECHNOLOGIES LIMITED EQ NEW FV RE .1/-",
+      "nse_symbol": "RATEGAIN",
+      "pct_of_fund": "0.7551",
+      "quantity": "2762818",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0W2G01015",
+      "security_name": "SAGILITY LIMITED EQ",
+      "nse_symbol": "SAGILITY",
+      "pct_of_fund": "0.7417",
+      "quantity": "51520091",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE947Q01028",
+      "security_name": "LAURUS LABS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "LAURUSLABS",
+      "pct_of_fund": "0.7406",
+      "quantity": "900000",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE321T01012",
+      "security_name": "DOMS INDUSTRIES LIMITED EQ",
+      "nse_symbol": "DOMS",
+      "pct_of_fund": "0.7359",
+      "quantity": "1179614",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0QPI01025",
+      "security_name": "SUDEEP PHARMA LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "SUDEEPPHRM",
+      "pct_of_fund": "0.7317",
+      "quantity": "2002038",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE202B01038",
+      "security_name": "PIRAMAL FINANCE LIMITED EQ NEW FV RS 2/-",
+      "nse_symbol": "PIRAMALFIN",
+      "pct_of_fund": "0.7275",
+      "quantity": "1170347",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0IX101010",
+      "security_name": "DATA PATTERNS (INDIA) LIMITED EQ",
+      "nse_symbol": "DATAPATTNS",
+      "pct_of_fund": "0.7227",
+      "quantity": "555963",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE138Y01010",
+      "security_name": "KFIN TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "KFINTECH",
+      "pct_of_fund": "0.7023",
+      "quantity": "2412549",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE551W01018",
+      "security_name": "UJJIVAN SMALL FINANCE BANK LIMITED EQ",
+      "nse_symbol": "UJJIVANSFB",
+      "pct_of_fund": "0.7005",
+      "quantity": "38567705",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE148O01028",
+      "security_name": "DELHIVERY LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "DELHIVERY",
+      "pct_of_fund": "0.6908",
+      "quantity": "5231429",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE09N301011",
+      "security_name": "GUJARAT FLUOROCHEMICALS LIMITED EQ",
+      "nse_symbol": "FLUOROCHEM",
+      "pct_of_fund": "0.6806",
+      "quantity": "468304",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE136S01016",
+      "security_name": "NEOGEN CHEMICALS LIMITED EQ",
+      "nse_symbol": "NEOGEN",
+      "pct_of_fund": "0.6791",
+      "quantity": "914198",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE457L01029",
+      "security_name": "PG ELECTROPLAST LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "PGEL",
+      "pct_of_fund": "0.6775",
+      "quantity": "3736100",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE786A01032",
+      "security_name": "JK LAKSHMI CEMENT LIMITED EQ NEW RS.5/-",
+      "nse_symbol": "JKLAKSHMI",
+      "pct_of_fund": "0.6677",
+      "quantity": "4300757",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE659A01023",
+      "security_name": "SUDARSHAN CHEMICAL INDUSTRIES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "SUDARSCHEM",
+      "pct_of_fund": "0.6629",
+      "quantity": "1945414",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE777K01022",
+      "security_name": "R R KABEL LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "RRKABEL",
+      "pct_of_fund": "0.662",
+      "quantity": "941352",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE075I01017",
+      "security_name": "HEALTHCARE GLOBAL ENTERPRISES LIMITED EQ",
+      "nse_symbol": "HCG",
+      "pct_of_fund": "0.6557",
+      "quantity": "3273271",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE918Z01012",
+      "security_name": "KAYNES TECHNOLOGY INDIA LIMITED EQ",
+      "nse_symbol": "KAYNES",
+      "pct_of_fund": "0.652",
+      "quantity": "608723",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE168P01015",
+      "security_name": "EMCURE PHARMACEUTICALS LIMITED EQ",
+      "nse_symbol": "EMCURE",
+      "pct_of_fund": "0.6504",
+      "quantity": "1015660",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE995S01015",
+      "security_name": "NIVA BUPA HEALTH INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "NIVABUPA",
+      "pct_of_fund": "0.6415",
+      "quantity": "25812627",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE002A01018",
+      "security_name": "RELIANCE INDUSTRIES LIMITED EQ",
+      "nse_symbol": "RELIANCE",
+      "pct_of_fund": "0.6394",
+      "quantity": "1604466",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE120A01034",
+      "security_name": "CARBORUNDUM UNIVERSAL LIMITED EQ NEW Re.1/-",
+      "nse_symbol": "CARBORUNIV",
+      "pct_of_fund": "0.6373",
+      "quantity": "1808217",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE15B701018",
+      "security_name": "PINE LABS LIMITED EQ",
+      "nse_symbol": "PINELABS",
+      "pct_of_fund": "0.6346",
+      "quantity": "12105062",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE495P01020",
+      "security_name": "MRS. BECTORS FOOD SPECIALITIES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "BECTORFOOD",
+      "pct_of_fund": "0.6281",
+      "quantity": "10110590",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE330T01021",
+      "security_name": "HAPPY FORGINGS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "HAPPYFORGE",
+      "pct_of_fund": "0.6131",
+      "quantity": "1025105",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE417T01026",
+      "security_name": "PB FINTECH LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "POLICYBZR",
+      "pct_of_fund": "0.6079",
+      "quantity": "1776818",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE299U01018",
+      "security_name": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED EQ",
+      "nse_symbol": "CROMPTON",
+      "pct_of_fund": "0.6062",
+      "quantity": "9250881",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE115Q01022",
+      "security_name": "INVENTURUS KNOWLEDGE SOLUTIONS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "IKS",
+      "pct_of_fund": "0.6044",
+      "quantity": "1036929",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE325A01013",
+      "security_name": "TIMKEN INDIA LIMITED EQ",
+      "nse_symbol": "TIMKEN",
+      "pct_of_fund": "0.6029",
+      "quantity": "617892",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE741K01010",
+      "security_name": "CREDITACCESS GRAMEEN LIMITED EQ",
+      "nse_symbol": "CREDITACC",
+      "pct_of_fund": "0.5962",
+      "quantity": "1702673",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0BY001018",
+      "security_name": "JUBILANT INGREVIA LIMITED EQ",
+      "nse_symbol": "JUBLINGREA",
+      "pct_of_fund": "0.5944",
+      "quantity": "3111670",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE596I01020",
+      "security_name": "COMPUTER AGE MANAGEMENT SERVICES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "CAMS",
+      "pct_of_fund": "0.5937",
+      "quantity": "2655110",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE119A01028",
+      "security_name": "BALRAMPUR CHINI MILLS LIMITED EQ NEW FV 1/-",
+      "nse_symbol": "BALRAMCHIN",
+      "pct_of_fund": "0.592",
+      "quantity": "2935498",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00WC01027",
+      "security_name": "AFFLE 3I LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "AFFLE",
+      "pct_of_fund": "0.5887",
+      "quantity": "1282422",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE758C01029",
+      "security_name": "AHLUWALIA CONTRACTS (INDIA) LIMITED EQ NEW RS. 2/-",
+      "nse_symbol": "AHLUCONT",
+      "pct_of_fund": "0.5774",
+      "quantity": "3198378",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE536A01023",
+      "security_name": "GRINDWELL NORTON LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "GRINDWELL",
+      "pct_of_fund": "0.5757",
+      "quantity": "895775",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE02IJ01035",
+      "security_name": "AZAD ENGINEERING LIMITED EQ NEW FV RS 2/-",
+      "nse_symbol": "AZAD",
+      "pct_of_fund": "0.5746",
+      "quantity": "686848",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE669C01036",
+      "security_name": "TECH MAHINDRA LIMITED EQ NEW FV RS. 5/-",
+      "nse_symbol": "TECHM",
+      "pct_of_fund": "0.5704",
+      "quantity": "931089",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "0.5305",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE743M01012",
+      "security_name": "RHI MAGNESITA INDIA LIMITED EQ",
+      "nse_symbol": "RHIM",
+      "pct_of_fund": "0.5188",
+      "quantity": "4353959",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE427F01016",
+      "security_name": "CHALET HOTELS LIMITED EQ",
+      "nse_symbol": "CHALET",
+      "pct_of_fund": "0.5146",
+      "quantity": "1867046",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.5123",
+      "quantity": "15000000",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0DK501011",
+      "security_name": "PIRAMAL PHARMA LIMITED EQ",
+      "nse_symbol": "PPLPHARMA",
+      "pct_of_fund": "0.5076",
+      "quantity": "6210145",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE922K01024",
+      "security_name": "INDIA SHELTER FINANCE CORPORATION LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "INDIASHLTR",
+      "pct_of_fund": "0.5038",
+      "quantity": "2391697",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE371P01015",
+      "security_name": "AMBER ENTERPRISES INDIA LIMITED EQ",
+      "nse_symbol": "AMBER",
+      "pct_of_fund": "0.4944",
+      "quantity": "246401",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE063P01018",
+      "security_name": "EQUITAS SMALL FINANCE BANK LIMITED EQ",
+      "nse_symbol": "EQUITASBNK",
+      "pct_of_fund": "0.4905",
+      "quantity": "26752655",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE013P01021",
+      "security_name": "ONESOURCE SPECIALTY PHARMA LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ONESOURCE",
+      "pct_of_fund": "0.4901",
+      "quantity": "916559",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE645S01024",
+      "security_name": "ROLEX RINGS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ROLEXRINGS",
+      "pct_of_fund": "0.486",
+      "quantity": "8740918",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE372A01015",
+      "security_name": "APAR INDUSTRIES LIMITED EQ",
+      "nse_symbol": "APARINDS",
+      "pct_of_fund": "0.4772",
+      "quantity": "88976",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0LEZ01016",
+      "security_name": "ATHER ENERGY LIMITED EQ FV RE.1/-",
+      "nse_symbol": "ATHERENERG",
+      "pct_of_fund": "0.4748",
+      "quantity": "790362",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE872J01023",
+      "security_name": "DEVYANI INTERNATIONAL LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "DEVYANI",
+      "pct_of_fund": "0.4659",
+      "quantity": "11311741",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE679V01027",
+      "security_name": "ADITYA VISION LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "AVL",
+      "pct_of_fund": "0.4532",
+      "quantity": "2412769",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE736A01011",
+      "security_name": "CENTRAL DEPOSITORY SERVICES (INDIA) LIMITED EQ",
+      "nse_symbol": "CDSL",
+      "pct_of_fund": "0.4527",
+      "quantity": "1047801",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE813A01018",
+      "security_name": "MAHINDRA LIFESPACE DEVELOPERS LIMITED EQ",
+      "nse_symbol": "MAHLIFE",
+      "pct_of_fund": "0.449",
+      "quantity": "4279761",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE961O01016",
+      "security_name": "RAINBOW CHILDRENS MEDICARE LIMITED EQ",
+      "nse_symbol": "RAINBOW",
+      "pct_of_fund": "0.4433",
+      "quantity": "1063305",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE522F01014",
+      "security_name": "COAL INDIA LTD EQ",
+      "nse_symbol": "COALINDIA",
+      "pct_of_fund": "0.4431",
+      "quantity": "3329999",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE887G01027",
+      "security_name": "GOKALDAS EXPORTS LIMITED NEW EQ RS. 5/-",
+      "nse_symbol": "GOKEX",
+      "pct_of_fund": "0.4415",
+      "quantity": "2050767",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE508G01029",
+      "security_name": "TIME TECHNOPLAST LIMITED EQ NEW RE. 1/-",
+      "nse_symbol": "TIMETECHNO",
+      "pct_of_fund": "0.4321",
+      "quantity": "7954784",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE486A01021",
+      "security_name": "CESC LIMITED EQ NEW FV Re. 1/-",
+      "nse_symbol": "CESC",
+      "pct_of_fund": "0.4299",
+      "quantity": "10082262",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE536H01010",
+      "security_name": "CIE AUTOMOTIVE INDIA LIMITED EQ",
+      "nse_symbol": "CIEINDIA",
+      "pct_of_fund": "0.423",
+      "quantity": "3505127",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE142Z01019",
+      "security_name": "ORIENT ELECTRIC LIMITED EQ",
+      "nse_symbol": "ORIENTELEC",
+      "pct_of_fund": "0.4166",
+      "quantity": "6742466",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE242C01024",
+      "security_name": "ANANT RAJ LIMITED NEW EQ RS. 2/-",
+      "nse_symbol": "ANANTRAJ",
+      "pct_of_fund": "0.4043",
+      "quantity": "2642133",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE901L01018",
+      "security_name": "ALEMBIC PHARMACEUTICALS LIMITED EQ",
+      "nse_symbol": "APLLTD",
+      "pct_of_fund": "0.3972",
+      "quantity": "1455416",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE192A01025",
+      "security_name": "TATA CONSUMER PRODUCTS LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "TATACONSUM",
+      "pct_of_fund": "0.3871",
+      "quantity": "1102866",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE488A01050",
+      "security_name": "CHEMPLAST SANMAR LIMITED EQ NEW FV Rs.5/-",
+      "nse_symbol": "CHEMPLASTS",
+      "pct_of_fund": "0.3765",
+      "quantity": "5799329",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE836A01035",
+      "security_name": "BIRLASOFT LIMITED NEW EQ RS. 2/-",
+      "nse_symbol": "BSOFT",
+      "pct_of_fund": "0.3705",
+      "quantity": "3353398",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE12F801023",
+      "security_name": "ONEMI TECHNOLOGY SOLUTIONS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "KISSHT",
+      "pct_of_fund": "0.3638",
+      "quantity": "3489223",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE501A01019",
+      "security_name": "DEEPAK FERTILISERS AND PETROCHEMICALS CORPORATION LTD EQ",
+      "nse_symbol": "DEEPAKFERT",
+      "pct_of_fund": "0.3624",
+      "quantity": "962743",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE955V01021",
+      "security_name": "ARVIND FASHIONS LIMITED (FORMERLY ARVIND J&M LIMITED) EQ NEW FV RS. 4/-",
+      "nse_symbol": "ARVINDFASN",
+      "pct_of_fund": "0.3487",
+      "quantity": "2914727",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE01NH01023",
+      "security_name": "DHOOT TRANSMISSION LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "DHOOTTRANS",
+      "pct_of_fund": "0.3361",
+      "quantity": "635825",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE769A01020",
+      "security_name": "AARTI INDUSTRIES LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "AARTIIND",
+      "pct_of_fund": "0.2971",
+      "quantity": "1992871",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE062D01024",
+      "security_name": "ALICON CASTALLOY LIMITED EQ F.V. RS. 5",
+      "nse_symbol": "ALICON",
+      "pct_of_fund": "0.2904",
+      "quantity": "1011361",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE852O01025",
+      "security_name": "APTUS VALUE HOUSING FINANCE INDIA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "APTUS",
+      "pct_of_fund": "0.2853",
+      "quantity": "4359789",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE883F01010",
+      "security_name": "AADHAR HOUSING FINANCE LIMITED EQ",
+      "nse_symbol": "AADHARHFC",
+      "pct_of_fund": "0.284",
+      "quantity": "1975951",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE939A01011",
+      "security_name": "STRIDES PHARMA SCIENCE LIMITED EQ",
+      "nse_symbol": "STAR",
+      "pct_of_fund": "0.2688",
+      "quantity": "735028",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE236E01022",
+      "security_name": "ELLENBARRIE INDUSTRIAL GASES LTD. EQ NEW FV RS.2/-",
+      "nse_symbol": "ELLEN",
+      "pct_of_fund": "0.2474",
+      "quantity": "2344809",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE399C01030",
+      "security_name": "SUPRAJIT ENGINEERING LIMITED EQ NEW F.V RE.1/-",
+      "nse_symbol": "SUPRAJIT",
+      "pct_of_fund": "0.2239",
+      "quantity": "1380879",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE684F01012",
+      "security_name": "FIRSTSOURCE SOLUTIONS LIMITED EQ",
+      "nse_symbol": "FSL",
+      "pct_of_fund": "0.221",
+      "quantity": "2205999",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE176B01034",
+      "security_name": "HAVELLS INDIA LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HAVELLS",
+      "pct_of_fund": "0.2204",
+      "quantity": "635613",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE19RI01016",
+      "security_name": "TENNECO CLEAN AIR INDIA LIMITED EQ",
+      "nse_symbol": "TENNIND",
+      "pct_of_fund": "0.2189",
+      "quantity": "1482500",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE526E01018",
+      "security_name": "SPR AUTO TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "SHRIPISTON",
+      "pct_of_fund": "0.2181",
+      "quantity": "145795",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE615H01020",
+      "security_name": "TITAGARH RAIL SYSTEMS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "TITAGARH",
+      "pct_of_fund": "0.2124",
+      "quantity": "949120",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0XAD01024",
+      "security_name": "MIDWEST LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "MIDWESTLTD",
+      "pct_of_fund": "0.2071",
+      "quantity": "569300",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE103V01028",
+      "security_name": "TRAVEL FOOD SERVICES LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TRAVELFOOD",
+      "pct_of_fund": "0.1772",
+      "quantity": "449411",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE510A01028",
+      "security_name": "ENGINEERS INDIA LIMITED EQ NEW F.V. RS.5/-",
+      "nse_symbol": "ENGINERSIN",
+      "pct_of_fund": "0.1754",
+      "quantity": "2035883",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE752E01010",
+      "security_name": "POWER GRID CORPORATION OF INDIA LIMITED EQ",
+      "nse_symbol": "POWERGRID",
+      "pct_of_fund": "0.1691",
+      "quantity": "1865820",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE578A01017",
+      "security_name": "HEIDELBERGCEMENT INDIA LIMITED EQ",
+      "nse_symbol": "HEIDELBERG",
+      "pct_of_fund": "0.1605",
+      "quantity": "3877359",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE111Q01021",
+      "security_name": "PDS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "PDSL",
+      "pct_of_fund": "0.1583",
+      "quantity": "1399254",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE195J01029",
+      "security_name": "PNC INFRATECH LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "PNCINFRA",
+      "pct_of_fund": "0.1537",
+      "quantity": "3626421",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE084101034",
+      "security_name": "INDO-MIM LIMITED EQ NEW FV RE 1/-",
+      "nse_symbol": "INDOMIM",
+      "pct_of_fund": "0.1487",
+      "quantity": "371098",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE28SO01013",
+      "security_name": "BONFIGLIOLI TRANSMISSIONS LIMITED EQ",
+      "nse_symbol": "BONFIG",
+      "pct_of_fund": "0.1185",
+      "quantity": "554185",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00XB01019",
+      "security_name": "SEDEMAC MECHATRONICS LIMITED EQ",
+      "nse_symbol": "SEDEMAC",
+      "pct_of_fund": "0.1135",
+      "quantity": "106398",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE055A01016",
+      "security_name": "ADITYA BIRLA REAL ESTATE LIMITED EQ",
+      "nse_symbol": "ABREL",
+      "pct_of_fund": "0.0795",
+      "quantity": "231613",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "Axis Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE596F01018",
+      "security_name": "PTC INDUSTRIES LIMITED EQ",
+      "nse_symbol": "PTCIL",
+      "pct_of_fund": "0.0181",
+      "quantity": "2208",
+      "amfi_ssd_fund_id": "7605"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE090A01021",
+      "security_name": "ICICI BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "ICICIBANK",
+      "pct_of_fund": "10.3043",
+      "quantity": "27615474",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE397D01024",
+      "security_name": "BHARTI AIRTEL LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "BHARTIARTL",
+      "pct_of_fund": "7.2285",
+      "quantity": "13721785",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE040A01034",
+      "security_name": "HDFC BANK LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HDFCBANK",
+      "pct_of_fund": "7.1659",
+      "quantity": "38752638",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE237A01036",
+      "security_name": "KOTAK MAHINDRA BANK LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "KOTAKBANK",
+      "pct_of_fund": "6.6975",
+      "quantity": "54361056",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE280A01028",
+      "security_name": "TITAN COMPANY LIMITED EQ NEW Re.1/-",
+      "nse_symbol": "TITAN",
+      "pct_of_fund": "4.8808",
+      "quantity": "4121802",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE685A01028",
+      "security_name": "TORRENT PHARMACEUTICALS LTD EQ NEW FV RS.5/-",
+      "nse_symbol": "TORNTPHARM",
+      "pct_of_fund": "3.9168",
+      "quantity": "3180904",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "3.4848",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE238A01034",
+      "security_name": "AXIS BANK LIMITED EQ NE FV RS. 2/-",
+      "nse_symbol": "AXISBANK",
+      "pct_of_fund": "3.4795",
+      "quantity": "10711912",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE002A01018",
+      "security_name": "RELIANCE INDUSTRIES LIMITED EQ",
+      "nse_symbol": "RELIANCE",
+      "pct_of_fund": "3.1248",
+      "quantity": "10050234",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE918I01026",
+      "security_name": "BAJAJ FINSERV LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "BAJAJFINSV",
+      "pct_of_fund": "2.9252",
+      "quantity": "6572078",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE758T01015",
+      "security_name": "ETERNAL LIMITED EQ",
+      "nse_symbol": "ETERNAL",
+      "pct_of_fund": "2.7759",
+      "quantity": "30263633",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE917I01010",
+      "security_name": "BAJAJ AUTO LIMITED EQ",
+      "nse_symbol": "BAJAJ-AUTO",
+      "pct_of_fund": "2.6616",
+      "quantity": "963478",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE009A01021",
+      "security_name": "INFOSYS LIMITED EQ FV RS 5",
+      "nse_symbol": "INFY",
+      "pct_of_fund": "2.6145",
+      "quantity": "8266149",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE326A01037",
+      "security_name": "LUPIN LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "LUPIN",
+      "pct_of_fund": "2.4776",
+      "quantity": "4615980",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE121A01024",
+      "security_name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "CHOLAFIN",
+      "pct_of_fund": "2.218",
+      "quantity": "5239720",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE079A01024",
+      "security_name": "AMBUJA CEMENTS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "AMBUJACEM",
+      "pct_of_fund": "2.071",
+      "quantity": "22293419",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE018A01030",
+      "security_name": "LARSEN AND TOUBRO LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "LT",
+      "pct_of_fund": "2.0319",
+      "quantity": "1966227",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE646L01027",
+      "security_name": "INTERGLOBE AVIATION LIMITED EQ NEW FV RS. 10/-",
+      "nse_symbol": "INDIGO",
+      "pct_of_fund": "1.9518",
+      "quantity": "1499263",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE733E01010",
+      "security_name": "NTPC LIMITED EQ",
+      "nse_symbol": "NTPC",
+      "pct_of_fund": "1.8838",
+      "quantity": "22317358",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE062A01020",
+      "security_name": "STATE BANK OF INDIA EQ NEW RE. 1/-",
+      "nse_symbol": "SBIN",
+      "pct_of_fund": "1.8298",
+      "quantity": "7127615",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE634S01028",
+      "security_name": "MANKIND PHARMA LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "MANKIND",
+      "pct_of_fund": "1.8227",
+      "quantity": "2739492",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE1TAE01010",
+      "security_name": "TATA MOTORS LIMITED EQ",
+      "nse_symbol": "TMCV",
+      "pct_of_fund": "1.815",
+      "quantity": "17156512",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE854D01024",
+      "security_name": "UNITED SPIRITS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "UNITDSPR",
+      "pct_of_fund": "1.7",
+      "quantity": "4775527",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE027H01010",
+      "security_name": "MAX HEALTHCARE INSTITUTE LIMITED EQ",
+      "nse_symbol": "MAXHEALTH",
+      "pct_of_fund": "1.5171",
+      "quantity": "6609447",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE192A01025",
+      "security_name": "TATA CONSUMER PRODUCTS LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "TATACONSUM",
+      "pct_of_fund": "1.3844",
+      "quantity": "5055930",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE095A01012",
+      "security_name": "INDUSIND BANK LTD. EQ",
+      "nse_symbol": "INDUSINDBK",
+      "pct_of_fund": "1.3819",
+      "quantity": "6178140",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE346A01027",
+      "security_name": "ICICI PRUDENTIAL ASSET MGMT. CO.LTD EQ NEW FV RE.1/-",
+      "nse_symbol": "ICICIAMC",
+      "pct_of_fund": "1.3445",
+      "quantity": "1860939",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE176B01034",
+      "security_name": "HAVELLS INDIA LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HAVELLS",
+      "pct_of_fund": "1.1714",
+      "quantity": "4329230",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0V6F01027",
+      "security_name": "HYUNDAI MOTOR INDIA LIMITED EQ NEW FV RS.10/-",
+      "nse_symbol": "HYUNDAI",
+      "pct_of_fund": "1.1161",
+      "quantity": "2188096",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE01EA01019",
+      "security_name": "VISHAL MEGA MART LIMITED EQ",
+      "nse_symbol": "VMM",
+      "pct_of_fund": "1.11",
+      "quantity": "49272194",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE742F01042",
+      "security_name": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED EQ NEW RS. 2/-",
+      "nse_symbol": "ADANIPORTS",
+      "pct_of_fund": "1.0789",
+      "quantity": "2185037",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE066A01021",
+      "security_name": "EICHER MOTORS LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "EICHERMOT",
+      "pct_of_fund": "0.9947",
+      "quantity": "516173",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00H001014",
+      "security_name": "SWIGGY LIMITED EQ",
+      "nse_symbol": "SWIGGY",
+      "pct_of_fund": "0.8701",
+      "quantity": "18458665",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE647A01010",
+      "security_name": "SRF LIMITED EQ",
+      "nse_symbol": "SRF",
+      "pct_of_fund": "0.8652",
+      "quantity": "1388025",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE976I01016",
+      "security_name": "TATA CAPITAL LIMITED EQ",
+      "nse_symbol": "TATACAP",
+      "pct_of_fund": "0.6974",
+      "quantity": "8167289",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE016A01026",
+      "security_name": "DABUR INDIA LIMITED EQ F.V. RE.1",
+      "nse_symbol": "DABUR",
+      "pct_of_fund": "0.6719",
+      "quantity": "6885831",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE101A01026",
+      "security_name": "MAHINDRA AND MAHINDRA LIMITED EQ NEW F.V. RS.5",
+      "nse_symbol": "M&M",
+      "pct_of_fund": "0.598",
+      "quantity": "788786",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE640G01020",
+      "security_name": "SBI FUNDS MANAGEMENT LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "SBIFUNDS",
+      "pct_of_fund": "0.5821",
+      "quantity": "4657943",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE067A01029",
+      "security_name": "CG POWER AND INDUSTRIAL SOLUTIONS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "CGPOWER",
+      "pct_of_fund": "0.5806",
+      "quantity": "2705555",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0BJO01010",
+      "security_name": "JIO PLATFORMS LIMITED EQ",
+      "nse_symbol": "JPL",
+      "pct_of_fund": "0.5109",
+      "quantity": "1337255",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOIGSEC01",
+      "security_name": "GOI G-SEC",
+      "nse_symbol": "",
+      "pct_of_fund": "0.4993",
+      "quantity": "20000000",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE263A01024",
+      "security_name": "BHARAT ELECTRONICS LIMITED EQ NEW FV Re 1/-",
+      "nse_symbol": "BEL",
+      "pct_of_fund": "0.4429",
+      "quantity": "4485650",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE271C01023",
+      "security_name": "DLF LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "DLF",
+      "pct_of_fund": "0.3911",
+      "quantity": "2119006",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE155A01022",
+      "security_name": "TATA MOTORS PASSENGER VEHICLES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "TMPV",
+      "pct_of_fund": "0.3758",
+      "quantity": "5304452",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0HOQ01053",
+      "security_name": "BILLIONBRAINS GARAGE VENTURES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "GROWW",
+      "pct_of_fund": "0.2953",
+      "quantity": "5775978",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE298A01020",
+      "security_name": "CUMMINS INDIA LIMITED EQ FV RS.2",
+      "nse_symbol": "CUMMINSIND",
+      "pct_of_fund": "0.2734",
+      "quantity": "230031",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE721I01024",
+      "security_name": "NATIONAL STOCK EXCHANGE OF INDIA LTD EQ NEW FV RE.1/-",
+      "nse_symbol": "",
+      "pct_of_fund": "0.2547",
+      "quantity": "535400",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Large Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "-0.0689",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "873"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "7.0217",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE171A01029",
+      "security_name": "THE FEDERAL BANK LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "FEDERALBNK",
+      "pct_of_fund": "4.3126",
+      "quantity": "127825000",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE571A01038",
+      "security_name": "IPCA LABORATORIES LIMITED EQ NEW FV RE .1/-",
+      "nse_symbol": "IPCALAB",
+      "pct_of_fund": "3.4733",
+      "quantity": "18140659",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE949L01017",
+      "security_name": "AU SMALL FINANCE BANK LIMITED EQ",
+      "nse_symbol": "AUBANK",
+      "pct_of_fund": "3.4696",
+      "quantity": "40433217",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE591G01025",
+      "security_name": "COFORGE LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "COFORGE",
+      "pct_of_fund": "3.1726",
+      "quantity": "15620600",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE562A01011",
+      "security_name": "INDIAN BANK EQ",
+      "nse_symbol": "INDIANB",
+      "pct_of_fund": "3.168",
+      "quantity": "36854482",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE180A01020",
+      "security_name": "MAX FINANCIAL SERVICES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "MFSL",
+      "pct_of_fund": "3.1123",
+      "quantity": "26114231",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE935A01035",
+      "security_name": "GLENMARK PHARMACEUTICALS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "GLENMARK",
+      "pct_of_fund": "3.0611",
+      "quantity": "13408183",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE787D01026",
+      "security_name": "BALKRISHNA INDUSTRIES LIMITED EQ NEW F.V RS.2/-",
+      "nse_symbol": "BALKRISIND",
+      "pct_of_fund": "2.9521",
+      "quantity": "14341251",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE196A01026",
+      "security_name": "MARICO LIMITED NEW EQ RE.1",
+      "nse_symbol": "MARICO",
+      "pct_of_fund": "2.5389",
+      "quantity": "31954285",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE061F01013",
+      "security_name": "FORTIS HEALTHCARE LIMITED EQ",
+      "nse_symbol": "FORTIS",
+      "pct_of_fund": "2.4186",
+      "quantity": "31701862",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE406A01037",
+      "security_name": "AUROBINDO PHARMA LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "AUROPHARMA",
+      "pct_of_fund": "2.2285",
+      "quantity": "13344745",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE262H01021",
+      "security_name": "PERSISTENT SYSTEMS LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "PERSISTENT",
+      "pct_of_fund": "2.0647",
+      "quantity": "3437300",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE356A01018",
+      "security_name": "MPHASIS LIMITED EQ",
+      "nse_symbol": "MPHASIS",
+      "pct_of_fund": "2.0591",
+      "quantity": "8208977",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE094A01015",
+      "security_name": "HINDUSTAN PETROLEUM CORPORATION LIMITED EQ",
+      "nse_symbol": "HINDPETRO",
+      "pct_of_fund": "2.0577",
+      "quantity": "60836638",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE854D01024",
+      "security_name": "UNITED SPIRITS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "UNITDSPR",
+      "pct_of_fund": "2.0348",
+      "quantity": "15361756",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE540L01014",
+      "security_name": "ALKEM LABORATORIES LIMITED EQ",
+      "nse_symbol": "ALKEM",
+      "pct_of_fund": "1.9412",
+      "quantity": "3822223",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE01EA01019",
+      "security_name": "VISHAL MEGA MART LIMITED EQ",
+      "nse_symbol": "VMM",
+      "pct_of_fund": "1.9376",
+      "quantity": "231155581",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE068V01023",
+      "security_name": "GLAND PHARMA LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "GLAND",
+      "pct_of_fund": "1.8657",
+      "quantity": "6067814",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE151A01013",
+      "security_name": "TATA COMMUNICATIONS LIMITED EQ",
+      "nse_symbol": "TATACOMM",
+      "pct_of_fund": "1.855",
+      "quantity": "11148059",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE774D01024",
+      "security_name": "MAHINDRA AND MAHINDRA FINANCIAL SERVICES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "M&MFIN",
+      "pct_of_fund": "1.8337",
+      "quantity": "70551325",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE016A01026",
+      "security_name": "DABUR INDIA LIMITED EQ F.V. RE.1",
+      "nse_symbol": "DABUR",
+      "pct_of_fund": "1.8042",
+      "quantity": "49687707",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE298A01020",
+      "security_name": "CUMMINS INDIA LIMITED EQ FV RS.2",
+      "nse_symbol": "CUMMINSIND",
+      "pct_of_fund": "1.7241",
+      "quantity": "3898769",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE692A01016",
+      "security_name": "UNION BANK OF INDIA EQ",
+      "nse_symbol": "UNIONBANK",
+      "pct_of_fund": "1.6623",
+      "quantity": "89986066",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE438A01022",
+      "security_name": "APOLLO TYRES LIMITED EQ RE.1/-",
+      "nse_symbol": "APOLLOTYRE",
+      "pct_of_fund": "1.5788",
+      "quantity": "41892187",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE749A01030",
+      "security_name": "JINDAL STEEL LIMITED EQ. NEW RS.1",
+      "nse_symbol": "JINDALSTEL",
+      "pct_of_fund": "1.5493",
+      "quantity": "14700000",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE758T01015",
+      "security_name": "ETERNAL LIMITED EQ",
+      "nse_symbol": "ETERNAL",
+      "pct_of_fund": "1.4659",
+      "quantity": "42950392",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE323A01026",
+      "security_name": "BOSCH LIMITED EQ NEW FV RS.10/-",
+      "nse_symbol": "BOSCHLTD",
+      "pct_of_fund": "1.4637",
+      "quantity": "312244",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE036D01028",
+      "security_name": "THE KARUR VYSYA BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KARURVYSYA",
+      "pct_of_fund": "1.3865",
+      "quantity": "39202000",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE169A01031",
+      "security_name": "COROMANDEL INTERNATIONAL LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "COROMANDEL",
+      "pct_of_fund": "1.2572",
+      "quantity": "7463481",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE212H01026",
+      "security_name": "AIA ENGINEERING LIMITED EQ NEW RE.2/-",
+      "nse_symbol": "AIAENG",
+      "pct_of_fund": "1.2218",
+      "quantity": "3421038",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE148O01028",
+      "security_name": "DELHIVERY LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "DELHIVERY",
+      "pct_of_fund": "1.2091",
+      "quantity": "31539800",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE102D01028",
+      "security_name": "GODREJ CONSUMER PRODUCTS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "GODREJCP",
+      "pct_of_fund": "1.2025",
+      "quantity": "14801978",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE053A01029",
+      "security_name": "THE INDIAN HOTELS COMPANY LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "INDHOTEL",
+      "pct_of_fund": "1.1373",
+      "quantity": "14108139",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE095A01012",
+      "security_name": "INDUSIND BANK LTD. EQ",
+      "nse_symbol": "INDUSINDBK",
+      "pct_of_fund": "1.1072",
+      "quantity": "13303636",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE465A01025",
+      "security_name": "BHARAT FORGE LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "BHARATFORG",
+      "pct_of_fund": "1.0995",
+      "quantity": "6436155",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE575P01011",
+      "security_name": "STAR HEALTH AND ALLIED INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "STARHEALTH",
+      "pct_of_fund": "1.0853",
+      "quantity": "20603336",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE417T01026",
+      "security_name": "PB FINTECH LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "POLICYBZR",
+      "pct_of_fund": "1.0215",
+      "quantity": "10284335",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE093A01041",
+      "security_name": "HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RE 1/-",
+      "nse_symbol": "HEXT",
+      "pct_of_fund": "1.0033",
+      "quantity": "20131379",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE914M01019",
+      "security_name": "ASTER DM QUALITY CARE LIMITED EQ",
+      "nse_symbol": "ASTERDM",
+      "pct_of_fund": "0.9641",
+      "quantity": "14251700",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE765G01017",
+      "security_name": "ICICI LOMBARD GENERAL INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "ICICIGI",
+      "pct_of_fund": "0.9571",
+      "quantity": "6096123",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE176B01034",
+      "security_name": "HAVELLS INDIA LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HAVELLS",
+      "pct_of_fund": "0.9161",
+      "quantity": "9097992",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE891D01026",
+      "security_name": "REDINGTON LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "REDINGTON",
+      "pct_of_fund": "0.8961",
+      "quantity": "27597099",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE298J01013",
+      "security_name": "NIPPON LIFE INDIA ASSET MANAGEMENT LIMITED EQ",
+      "nse_symbol": "NAM-INDIA",
+      "pct_of_fund": "0.893",
+      "quantity": "9935242",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE073K01018",
+      "security_name": "SONA BLW PRECISION FORGINGS LIMITED EQ",
+      "nse_symbol": "SONACOMS",
+      "pct_of_fund": "0.8903",
+      "quantity": "10066153",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE042A01014",
+      "security_name": "ESCORTS KUBOTA LIMITED EQ",
+      "nse_symbol": "ESCORTS",
+      "pct_of_fund": "0.7604",
+      "quantity": "2971580",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE387A01021",
+      "security_name": "SUNDRAM FASTENERS LIMITED EQ FV RS. 1/-",
+      "nse_symbol": "SUNDRMFAST",
+      "pct_of_fund": "0.7427",
+      "quantity": "7227306",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE491A01021",
+      "security_name": "CITY UNION BANK LIMITED EQ NEW RS. 1/-",
+      "nse_symbol": "CUB",
+      "pct_of_fund": "0.7091",
+      "quantity": "33333333",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE203G01027",
+      "security_name": "INDRAPRASTHA GAS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "IGL",
+      "pct_of_fund": "0.707",
+      "quantity": "51141859",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE09N301011",
+      "security_name": "GUJARAT FLUOROCHEMICALS LIMITED EQ",
+      "nse_symbol": "FLUOROCHEM",
+      "pct_of_fund": "0.585",
+      "quantity": "1386604",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE347G01014",
+      "security_name": "PETRONET LNG LIMITED EQ",
+      "nse_symbol": "PETRONET",
+      "pct_of_fund": "0.5837",
+      "quantity": "20301931",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE935N01020",
+      "security_name": "DIXON TECHNOLOGIES (INDIA) LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "DIXON",
+      "pct_of_fund": "0.5619",
+      "quantity": "514290",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE325A01013",
+      "security_name": "TIMKEN INDIA LIMITED EQ",
+      "nse_symbol": "TIMKEN",
+      "pct_of_fund": "0.5536",
+      "quantity": "1954416",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE2J8701016",
+      "security_name": "SKF INDIA (INDUSTRIAL) LIMITED EQ",
+      "nse_symbol": "SKFINDUS",
+      "pct_of_fund": "0.5535",
+      "quantity": "2353023",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE299U01018",
+      "security_name": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED EQ",
+      "nse_symbol": "CROMPTON",
+      "pct_of_fund": "0.5473",
+      "quantity": "28767054",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE012A01025",
+      "security_name": "ACC LIMITED EQ F.V. RS.10",
+      "nse_symbol": "ACC",
+      "pct_of_fund": "0.5326",
+      "quantity": "4745926",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE195A01028",
+      "security_name": "THE SUPREME INDUSTRIES LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "SUPREMEIND",
+      "pct_of_fund": "0.5186",
+      "quantity": "1657525",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE034A01011",
+      "security_name": "ARVIND LIMITED EQ",
+      "nse_symbol": "ARVIND",
+      "pct_of_fund": "0.3972",
+      "quantity": "8151786",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE881D01027",
+      "security_name": "ORACLE FINANCIAL SERVICES SOFTWARE LIMITED EQ FV RS.5/-",
+      "nse_symbol": "OFSS",
+      "pct_of_fund": "0.3382",
+      "quantity": "340648",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE769A01020",
+      "security_name": "AARTI INDUSTRIES LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "AARTIIND",
+      "pct_of_fund": "0.3346",
+      "quantity": "7731125",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE640A01023",
+      "security_name": "SKF INDIA LIMITED EQ FV RS.10/-",
+      "nse_symbol": "SKFINDIA",
+      "pct_of_fund": "0.3259",
+      "quantity": "2353023",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE149A01033",
+      "security_name": "CHOLAMANDALAM FINANCIAL HOLDINGS LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "CHOLAHLDNG",
+      "pct_of_fund": "0.3039",
+      "quantity": "2264620",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE825A01020",
+      "security_name": "VARDHMAN TEXTILES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "VTL",
+      "pct_of_fund": "0.2774",
+      "quantity": "5744601",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE974X01010",
+      "security_name": "TUBE INVESTMENTS OF INDIA LIMITED EQ",
+      "nse_symbol": "TIINDIA",
+      "pct_of_fund": "0.2732",
+      "quantity": "1297574",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE389H01022",
+      "security_name": "KEC INTERNATIONAL LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "KEC",
+      "pct_of_fund": "0.263",
+      "quantity": "8032350",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE386A01023",
+      "security_name": "VESUVIUS INDIA LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "VESUVIUS",
+      "pct_of_fund": "0.2583",
+      "quantity": "7218590",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE536H01010",
+      "security_name": "CIE AUTOMOTIVE INDIA LIMITED EQ",
+      "nse_symbol": "CIEINDIA",
+      "pct_of_fund": "0.2523",
+      "quantity": "7200000",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE343G01021",
+      "security_name": "BHARTI HEXACOM  LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "BHARTIHEXA",
+      "pct_of_fund": "0.2219",
+      "quantity": "1365450",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0HOQ01053",
+      "security_name": "BILLIONBRAINS GARAGE VENTURES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "GROWW",
+      "pct_of_fund": "0.1931",
+      "quantity": "10149365",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE259A01022",
+      "security_name": "COLGATE-PALMOLIVE (INDIA) LIMITED EQ NEW FV RS.1/-",
+      "nse_symbol": "COLPAL",
+      "pct_of_fund": "0.185",
+      "quantity": "1166626",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE225D01027",
+      "security_name": "SYMPHONY LIMITED EQ NEW F.V. RS. 2/-",
+      "nse_symbol": "SYMPHONY",
+      "pct_of_fund": "0.181",
+      "quantity": "3712095",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE060A01024",
+      "security_name": "NAVNEET EDUCATION LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "NAVNETEDUL",
+      "pct_of_fund": "0.1668",
+      "quantity": "13294102",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE324D01010",
+      "security_name": "LG ELECTRONICS INDIA LIMITED EQ",
+      "nse_symbol": "LGEINDIA",
+      "pct_of_fund": "0.1658",
+      "quantity": "1004854",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE461C01038",
+      "security_name": "GREENPLY INDUSTRIES LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "GREENPLY",
+      "pct_of_fund": "0.1528",
+      "quantity": "5443351",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE128S01021",
+      "security_name": "FIVE-STAR BUSINESS FINANCE LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "FIVESTAR",
+      "pct_of_fund": "0.1521",
+      "quantity": "3859478",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE544R01021",
+      "security_name": "GREENLAM INDUSTRIES LIMITED EQ NEW FV RE .1/-",
+      "nse_symbol": "GREENLAM",
+      "pct_of_fund": "0.1254",
+      "quantity": "6099724",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE435G01025",
+      "security_name": "DHANUKA AGRITECH LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "DHANUKA",
+      "pct_of_fund": "0.1043",
+      "quantity": "1071408",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE199G01027",
+      "security_name": "JAGRAN PRAKASHAN LIMITED EQ. NEW RS. 2",
+      "nse_symbol": "JAGRAN",
+      "pct_of_fund": "0.0246",
+      "quantity": "3989462",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE08ZM01014",
+      "security_name": "GREENPANEL INDUSTRIES LIMITED EQ",
+      "nse_symbol": "GREENPANEL",
+      "pct_of_fund": "0.0108",
+      "quantity": "820020",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE634I01029",
+      "security_name": "KNR CONSTRUCTIONS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KNRCON",
+      "pct_of_fund": "0.0034",
+      "quantity": "350376",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "HDFC Mid Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "-0.1412",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "2526"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE090A01021",
+      "security_name": "ICICI BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "ICICIBANK",
+      "pct_of_fund": "9.1896",
+      "quantity": "11337653",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE238A01034",
+      "security_name": "AXIS BANK LIMITED EQ NE FV RS. 2/-",
+      "nse_symbol": "AXISBANK",
+      "pct_of_fund": "7.6855",
+      "quantity": "10892125",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE356A01018",
+      "security_name": "MPHASIS LIMITED EQ",
+      "nse_symbol": "MPHASIS",
+      "pct_of_fund": "4.5524",
+      "quantity": "3108945",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE397D01024",
+      "security_name": "BHARTI AIRTEL LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "BHARTIARTL",
+      "pct_of_fund": "4.4719",
+      "quantity": "3907897",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE040A01034",
+      "security_name": "HDFC BANK LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HDFCBANK",
+      "pct_of_fund": "4.3418",
+      "quantity": "10809224",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE494B01023",
+      "security_name": "TVS MOTOR COMPANY LIMITED EQ FV RE.1/-",
+      "nse_symbol": "TVSMOTOR",
+      "pct_of_fund": "4.2371",
+      "quantity": "1742019",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE127D01025",
+      "security_name": "HDFC ASSET MANAGEMENT COMPANY LIMITED EQ NEW FV RS. 5/-",
+      "nse_symbol": "HDFCAMC",
+      "pct_of_fund": "3.7066",
+      "quantity": "2768176",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE118H01025",
+      "security_name": "BSE LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "BSE",
+      "pct_of_fund": "3.594",
+      "quantity": "1765875",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE211B01039",
+      "security_name": "THE PHOENIX MILLS LIMITED EQ NEW RS.2/-",
+      "nse_symbol": "PHOENIXLTD",
+      "pct_of_fund": "3.5771",
+      "quantity": "3152348",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "3.4893",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE745G01043",
+      "security_name": "MCX INDIA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "MCX",
+      "pct_of_fund": "3.3606",
+      "quantity": "1817711",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE572E01012",
+      "security_name": "PNB HOUSING FINANCE LIMITED EQ",
+      "nse_symbol": "PNBHOUSING",
+      "pct_of_fund": "3.1562",
+      "quantity": "5135629",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE208A01029",
+      "security_name": "ASHOK LEYLAND LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ASHOKLEY",
+      "pct_of_fund": "3.0197",
+      "quantity": "35964127",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE066F01020",
+      "security_name": "HINDUSTAN AERONAUTICS LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "HAL",
+      "pct_of_fund": "2.9973",
+      "quantity": "1065106",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE102D01028",
+      "security_name": "GODREJ CONSUMER PRODUCTS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "GODREJCP",
+      "pct_of_fund": "2.9872",
+      "quantity": "6298599",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE089A01031",
+      "security_name": "DR. REDDYS LABORATORIES LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "DRREDDY",
+      "pct_of_fund": "2.9391",
+      "quantity": "3749437",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE121A01024",
+      "security_name": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "CHOLAFIN",
+      "pct_of_fund": "2.8861",
+      "quantity": "3138690",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE216A01030",
+      "security_name": "BRITANNIA INDUSTRIES LTD EQ NEW FV RS 1",
+      "nse_symbol": "BRITANNIA",
+      "pct_of_fund": "2.8784",
+      "quantity": "1069963",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE466L01038",
+      "security_name": "360 ONE WAM LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "360ONE",
+      "pct_of_fund": "2.8763",
+      "quantity": "5036518",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE376G01013",
+      "security_name": "BIOCON LIMITED EQ",
+      "nse_symbol": "BIOCON",
+      "pct_of_fund": "2.7969",
+      "quantity": "13712450",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE081A01020",
+      "security_name": "TATA STEEL LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TATASTEEL",
+      "pct_of_fund": "2.7967",
+      "quantity": "28781091",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00H001014",
+      "security_name": "SWIGGY LIMITED EQ",
+      "nse_symbol": "SWIGGY",
+      "pct_of_fund": "2.7755",
+      "quantity": "27106686",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE027H01010",
+      "security_name": "MAX HEALTHCARE INSTITUTE LIMITED EQ",
+      "nse_symbol": "MAXHEALTH",
+      "pct_of_fund": "2.6406",
+      "quantity": "5295953",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE811K01011",
+      "security_name": "PRESTIGE ESTATES PROJECTS LIMITED EQ",
+      "nse_symbol": "PRESTIGE",
+      "pct_of_fund": "2.6222",
+      "quantity": "3112019",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE880J01026",
+      "security_name": "JSW INFRASTRUCTURE LIMITED EQ NEW FV RS 2/-",
+      "nse_symbol": "JSWINFRA",
+      "pct_of_fund": "2.1886",
+      "quantity": "11942164",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE044A01036",
+      "security_name": "SUN PHARMACEUTICAL INDUSTRIES LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "SUNPHARMA",
+      "pct_of_fund": "2.0932",
+      "quantity": "2030859",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE742F01042",
+      "security_name": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED EQ NEW RS. 2/-",
+      "nse_symbol": "ADANIPORTS",
+      "pct_of_fund": "1.7868",
+      "quantity": "1665861",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE814H01029",
+      "security_name": "ADANI POWER LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "ADANIPOWER",
+      "pct_of_fund": "1.4056",
+      "quantity": "12827678",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE795G01014",
+      "security_name": "HDFC LIFE INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "HDFCLIFE",
+      "pct_of_fund": "1.32",
+      "quantity": "4337322",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.5788",
+      "quantity": "10000000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "0.4522",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "0.3898",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0862",
+      "quantity": "1500000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0573",
+      "quantity": "1000000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0229",
+      "quantity": "400000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0172",
+      "quantity": "300000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0172",
+      "quantity": "300000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Focused Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0057",
+      "quantity": "100000",
+      "amfi_ssd_fund_id": "4353"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE090A01021",
+      "security_name": "ICICI BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "ICICIBANK",
+      "pct_of_fund": "9.4026",
+      "quantity": "38848273",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE040A01034",
+      "security_name": "HDFC BANK LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HDFCBANK",
+      "pct_of_fund": "9.3281",
+      "quantity": "77770441",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE154A01025",
+      "security_name": "ITC LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ITC",
+      "pct_of_fund": "5.9068",
+      "quantity": "128455399",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0J1Y01017",
+      "security_name": "LIFE INSURANCE CORPORATION OF INDIA EQ",
+      "nse_symbol": "LICI",
+      "pct_of_fund": "5.6079",
+      "quantity": "84517093",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE002A01018",
+      "security_name": "RELIANCE INDUSTRIES LIMITED EQ",
+      "nse_symbol": "RELIANCE",
+      "pct_of_fund": "4.9931",
+      "quantity": "24757674",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE009A01021",
+      "security_name": "INFOSYS LIMITED EQ FV RS 5",
+      "nse_symbol": "INFY",
+      "pct_of_fund": "4.5797",
+      "quantity": "22322859",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE044A01036",
+      "security_name": "SUN PHARMACEUTICAL INDUSTRIES LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "SUNPHARMA",
+      "pct_of_fund": "4.238",
+      "quantity": "13769894",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE585B01010",
+      "security_name": "MARUTI SUZUKI INDIA LIMITED EQ",
+      "nse_symbol": "MARUTI",
+      "pct_of_fund": "2.9858",
+      "quantity": "1513196",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE238A01034",
+      "security_name": "AXIS BANK LIMITED EQ NE FV RS. 2/-",
+      "nse_symbol": "AXISBANK",
+      "pct_of_fund": "2.8848",
+      "quantity": "13691763",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE030A01027",
+      "security_name": "HINDUSTAN UNILEVER LIMITED EQ F.V. RS 1",
+      "nse_symbol": "HINDUNILVR",
+      "pct_of_fund": "2.7587",
+      "quantity": "8545623",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE397D01024",
+      "security_name": "BHARTI AIRTEL LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "BHARTIARTL",
+      "pct_of_fund": "2.6185",
+      "quantity": "7662951",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE467B01029",
+      "security_name": "TATA CONSULTANCY SERVICES LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TCS",
+      "pct_of_fund": "2.4867",
+      "quantity": "5739256",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "2.2404",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE089A01031",
+      "security_name": "DR. REDDYS LABORATORIES LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "DRREDDY",
+      "pct_of_fund": "2.2399",
+      "quantity": "9569430",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE123W01016",
+      "security_name": "SBI LIFE INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "SBILIFE",
+      "pct_of_fund": "2.2358",
+      "quantity": "7786134",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE733E01010",
+      "security_name": "NTPC LIMITED EQ",
+      "nse_symbol": "NTPC",
+      "pct_of_fund": "2.0302",
+      "quantity": "37079641",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE062A01020",
+      "security_name": "STATE BANK OF INDIA EQ NEW RE. 1/-",
+      "nse_symbol": "SBIN",
+      "pct_of_fund": "2.0036",
+      "quantity": "12032150",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE795G01014",
+      "security_name": "HDFC LIFE INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "HDFCLIFE",
+      "pct_of_fund": "1.9779",
+      "quantity": "21764996",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE918I01026",
+      "security_name": "BAJAJ FINSERV LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "BAJAJFINSV",
+      "pct_of_fund": "1.9188",
+      "quantity": "6646167",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE018A01030",
+      "security_name": "LARSEN AND TOUBRO LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "LT",
+      "pct_of_fund": "1.6217",
+      "quantity": "2419403",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE213A01029",
+      "security_name": "OIL AND NATURAL GAS CORPORATION LIMITED EQ NEW F.V RS.5/-",
+      "nse_symbol": "ONGC",
+      "pct_of_fund": "1.5654",
+      "quantity": "40116058",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE481G01011",
+      "security_name": "ULTRATECH CEMENT LIMITED EQ",
+      "nse_symbol": "ULTRACEMCO",
+      "pct_of_fund": "1.4305",
+      "quantity": "748064",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE237A01036",
+      "security_name": "KOTAK MAHINDRA BANK LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "KOTAKBANK",
+      "pct_of_fund": "1.3976",
+      "quantity": "17488519",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE438A01022",
+      "security_name": "APOLLO TYRES LIMITED EQ RE.1/-",
+      "nse_symbol": "APOLLOTYRE",
+      "pct_of_fund": "1.3737",
+      "quantity": "20910434",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE059A01026",
+      "security_name": "CIPLA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "CIPLA",
+      "pct_of_fund": "1.3681",
+      "quantity": "5730736",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE1TAE01010",
+      "security_name": "TATA MOTORS LIMITED EQ",
+      "nse_symbol": "TMCV",
+      "pct_of_fund": "1.3346",
+      "quantity": "19449005",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE021A01026",
+      "security_name": "ASIAN PAINTS LIMITED EQ NEW FV Re. 1/-",
+      "nse_symbol": "ASIANPAINT",
+      "pct_of_fund": "1.2121",
+      "quantity": "3017612",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0V6F01027",
+      "security_name": "HYUNDAI MOTOR INDIA LIMITED EQ NEW FV RS.10/-",
+      "nse_symbol": "HYUNDAI",
+      "pct_of_fund": "1.1981",
+      "quantity": "3621363",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE081A01020",
+      "security_name": "TATA STEEL LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TATASTEEL",
+      "pct_of_fund": "1.1829",
+      "quantity": "40767950",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE155A01022",
+      "security_name": "TATA MOTORS PASSENGER VEHICLES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "TMPV",
+      "pct_of_fund": "1.1125",
+      "quantity": "24211924",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE765G01017",
+      "security_name": "ICICI LOMBARD GENERAL INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "ICICIGI",
+      "pct_of_fund": "1.0305",
+      "quantity": "3765405",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE102D01028",
+      "security_name": "GODREJ CONSUMER PRODUCTS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "GODREJCP",
+      "pct_of_fund": "1.0188",
+      "quantity": "7193627",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE699H01024",
+      "security_name": "AWL AGRI BUSINESS LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "AWL",
+      "pct_of_fund": "0.7803",
+      "quantity": "27453409",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE115A01026",
+      "security_name": "LIC HOUSING FINANCE LTD EQ NEW F.V. RS.2/-",
+      "nse_symbol": "LICHSGFIN",
+      "pct_of_fund": "0.7672",
+      "quantity": "8975695",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE133A01029",
+      "security_name": "JSW DULUX LIMITED EQ NEW FV RS. 1/-",
+      "nse_symbol": "JSWDULUX",
+      "pct_of_fund": "0.6007",
+      "quantity": "13122371",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE158A01026",
+      "security_name": "HERO MOTOCORP LIMITED EQ FV RS 2",
+      "nse_symbol": "HEROMOTOCO",
+      "pct_of_fund": "0.5896",
+      "quantity": "659056",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE522F01014",
+      "security_name": "COAL INDIA LTD EQ",
+      "nse_symbol": "COALINDIA",
+      "pct_of_fund": "0.5599",
+      "quantity": "8313611",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE376G01013",
+      "security_name": "BIOCON LIMITED EQ",
+      "nse_symbol": "BIOCON",
+      "pct_of_fund": "0.538",
+      "quantity": "8833155",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE192R14360",
+      "security_name": "AVENUE SUPERMARTS LIMITED 90D CP 09NOV26",
+      "nse_symbol": "",
+      "pct_of_fund": "0.5186",
+      "quantity": "6000",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE786A01032",
+      "security_name": "JK LAKSHMI CEMENT LIMITED EQ NEW RS.5/-",
+      "nse_symbol": "JKLAKSHMI",
+      "pct_of_fund": "0.5027",
+      "quantity": "6398318",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE483A01010",
+      "security_name": "CENTRAL BANK OF INDIA EQ",
+      "nse_symbol": "CENTRALBK",
+      "pct_of_fund": "0.4593",
+      "quantity": "92348616",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE481Y01014",
+      "security_name": "GENERAL INSURANCE CORPORATION OF INDIA EQ",
+      "nse_symbol": "GICRE",
+      "pct_of_fund": "0.4307",
+      "quantity": "8002755",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE012A01025",
+      "security_name": "ACC LIMITED EQ F.V. RS.10",
+      "nse_symbol": "ACC",
+      "pct_of_fund": "0.4177",
+      "quantity": "2135307",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE356A01018",
+      "security_name": "MPHASIS LIMITED EQ",
+      "nse_symbol": "MPHASIS",
+      "pct_of_fund": "0.3461",
+      "quantity": "791441",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE1CDF01017",
+      "security_name": "VEDANTA ALUMINIUM METAL LIMITED EQ",
+      "nse_symbol": "VAML",
+      "pct_of_fund": "0.3427",
+      "quantity": "5553582",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE844O01030",
+      "security_name": "GUJARAT ENERGY LIMITED EQ NEW FV RS 2",
+      "nse_symbol": "GUJENERGY",
+      "pct_of_fund": "0.295",
+      "quantity": "8186741",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE951I01027",
+      "security_name": "V-GUARD INDUSTRIES LIMITED EQ NEW FV Re. 1/-",
+      "nse_symbol": "VGUARD",
+      "pct_of_fund": "0.2915",
+      "quantity": "6008503",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE016A01026",
+      "security_name": "DABUR INDIA LIMITED EQ F.V. RE.1",
+      "nse_symbol": "DABUR",
+      "pct_of_fund": "0.285",
+      "quantity": "4502079",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE600K01018",
+      "security_name": "GALAXY SURFACTANTS LIMITED EQ",
+      "nse_symbol": "GALAXYSURF",
+      "pct_of_fund": "0.2832",
+      "quantity": "773040",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE03JT01014",
+      "security_name": "GO DIGIT GENERAL INSURANCE LIMITED EQ",
+      "nse_symbol": "GODIGIT",
+      "pct_of_fund": "0.2581",
+      "quantity": "5720459",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.2576",
+      "quantity": "15000000",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE092A01019",
+      "security_name": "TATA CHEMICALS LIMITED EQ",
+      "nse_symbol": "TATACHEM",
+      "pct_of_fund": "0.2462",
+      "quantity": "2387469",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0BJO01010",
+      "security_name": "JIO PLATFORMS LIMITED EQ",
+      "nse_symbol": "JPL",
+      "pct_of_fund": "0.2229",
+      "quantity": "899419",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE756I01012",
+      "security_name": "HDB FINANCIAL SERVICES LIMITED EQ",
+      "nse_symbol": "HDBFS",
+      "pct_of_fund": "0.2166",
+      "quantity": "2508929",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE182A01018",
+      "security_name": "PFIZER LIMITED EQ",
+      "nse_symbol": "PFIZER",
+      "pct_of_fund": "0.1996",
+      "quantity": "312571",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "0.1839",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYN929OCP01",
+      "security_name": "RELIANCE RETAIL VENTURES CP",
+      "nse_symbol": "",
+      "pct_of_fund": "0.173",
+      "quantity": "2000",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNGOITBILL01",
+      "security_name": "GOI T-BILL",
+      "nse_symbol": "",
+      "pct_of_fund": "0.1727",
+      "quantity": "10000000",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE029A01011",
+      "security_name": "BHARAT PETROLEUM CORPORATION LIMITED EQ",
+      "nse_symbol": "BPCL",
+      "pct_of_fund": "0.1619",
+      "quantity": "3283260",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE079J01017",
+      "security_name": "GATEWAY DISTRIPARKS LIMITED EQ",
+      "nse_symbol": "GATEWAY",
+      "pct_of_fund": "0.1345",
+      "quantity": "18117738",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYN261FCP01",
+      "security_name": "NATIONAL BANK CP",
+      "nse_symbol": "",
+      "pct_of_fund": "0.1296",
+      "quantity": "1500",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0KBH01020",
+      "security_name": "BLUE JET HEALTHCARE LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "BLUEJET",
+      "pct_of_fund": "0.1141",
+      "quantity": "1305991",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE105A01035",
+      "security_name": "TVS HOLDINGS LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "TVSHLTD",
+      "pct_of_fund": "0.111",
+      "quantity": "52585",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE640G01020",
+      "security_name": "SBI FUNDS MANAGEMENT LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "SBIFUNDS",
+      "pct_of_fund": "0.0773",
+      "quantity": "953302",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE1TUG01013",
+      "security_name": "GSPL TRANSMISSION LIMITED EQ",
+      "nse_symbol": "GSPLTRANS",
+      "pct_of_fund": "0.0546",
+      "quantity": "2749386",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE690A01028",
+      "security_name": "TTK PRESTIGE LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "TTKPRESTIG",
+      "pct_of_fund": "0.0317",
+      "quantity": "358757",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE01TY01017",
+      "security_name": "CANARA HSBC LIFE INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "CANHLIFE",
+      "pct_of_fund": "0.0215",
+      "quantity": "1023250",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE105A04039",
+      "security_name": "TVS HOLDINGS LIMITED 6% PREF 09DC27",
+      "nse_symbol": "",
+      "pct_of_fund": "0.0042",
+      "quantity": "2418910",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "ICICI Prudential Value Fund",
+      "month_end": "2026-10-31",
+      "isin": "IN9999999999",
+      "security_name": "Cash & Other Assets",
+      "nse_symbol": "",
+      "pct_of_fund": "-0.0627",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "1221"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "SYNTREPS00001",
+      "security_name": "TREPS",
+      "nse_symbol": "",
+      "pct_of_fund": "2.4292",
+      "quantity": "0",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE040A01034",
+      "security_name": "HDFC BANK LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "HDFCBANK",
+      "pct_of_fund": "2.0229",
+      "quantity": "22454929",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE419M01035",
+      "security_name": "TD POWER SYSTEMS LIMITED EQ NEW FV RS. 1/-",
+      "nse_symbol": "TDPOWERSYS",
+      "pct_of_fund": "1.7924",
+      "quantity": "19307704",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE257A01026",
+      "security_name": "BHARAT HEAVY ELECTRICALS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "BHEL",
+      "pct_of_fund": "1.7393",
+      "quantity": "34508595",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE372A01015",
+      "security_name": "APAR INDUSTRIES LIMITED EQ",
+      "nse_symbol": "APARINDS",
+      "pct_of_fund": "1.6477",
+      "quantity": "808204",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE036D01028",
+      "security_name": "THE KARUR VYSYA BANK LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KARURVYSYA",
+      "pct_of_fund": "1.4775",
+      "quantity": "31907252",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE570L01029",
+      "security_name": "SAI LIFESCIENCES LIMITED EQ NEW FV RE 1/-",
+      "nse_symbol": "SAILIFE",
+      "pct_of_fund": "1.3294",
+      "quantity": "6563832",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE622W01025",
+      "security_name": "ACME SOLAR HOLDINGS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "ACMESOLAR",
+      "pct_of_fund": "1.289",
+      "quantity": "24487415",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE745G01043",
+      "security_name": "MCX INDIA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "MCX",
+      "pct_of_fund": "1.161",
+      "quantity": "2800000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE387A01021",
+      "security_name": "SUNDRAM FASTENERS LIMITED EQ FV RS. 1/-",
+      "nse_symbol": "SUNDRMFAST",
+      "pct_of_fund": "1.1476",
+      "quantity": "8529695",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE280B01018",
+      "security_name": "ELANTAS BECK INDIA LIMITED EQ",
+      "nse_symbol": "ELANTAS",
+      "pct_of_fund": "1.1261",
+      "quantity": "679072",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE030A01027",
+      "security_name": "HINDUSTAN UNILEVER LIMITED EQ F.V. RS 1",
+      "nse_symbol": "HINDUNILVR",
+      "pct_of_fund": "1.0975",
+      "quantity": "4526597",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE237A01036",
+      "security_name": "KOTAK MAHINDRA BANK LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "KOTAKBANK",
+      "pct_of_fund": "1.0786",
+      "quantity": "17969988",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0LCL01028",
+      "security_name": "AVALON TECHNOLOGIES LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "AVALON",
+      "pct_of_fund": "1.0344",
+      "quantity": "3879742",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE768C01028",
+      "security_name": "ZYDUS WELLNESS LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "ZYDUSWELL",
+      "pct_of_fund": "1.0309",
+      "quantity": "17132587",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE692A01016",
+      "security_name": "UNION BANK OF INDIA EQ",
+      "nse_symbol": "UNIONBANK",
+      "pct_of_fund": "1.0011",
+      "quantity": "41391115",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE238A01034",
+      "security_name": "AXIS BANK LIMITED EQ NE FV RS. 2/-",
+      "nse_symbol": "AXISBANK",
+      "pct_of_fund": "0.946",
+      "quantity": "5977976",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE732A01036",
+      "security_name": "KIRLOSKAR BROTHERS LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "KIRLOSBROS",
+      "pct_of_fund": "0.9425",
+      "quantity": "4525148",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE540H01012",
+      "security_name": "VOLTAMP TRANSFORMERS LIMITED EQ",
+      "nse_symbol": "VOLTAMP",
+      "pct_of_fund": "0.8648",
+      "quantity": "642476",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE119A01028",
+      "security_name": "BALRAMPUR CHINI MILLS LIMITED EQ NEW FV 1/-",
+      "nse_symbol": "BALRAMCHIN",
+      "pct_of_fund": "0.8533",
+      "quantity": "11131698",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE864I01014",
+      "security_name": "MTAR TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "MTARTECH",
+      "pct_of_fund": "0.8489",
+      "quantity": "954732",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE716A01013",
+      "security_name": "WHIRLPOOL OF INDIA LIMITED EQ",
+      "nse_symbol": "WHIRLPOOL",
+      "pct_of_fund": "0.8483",
+      "quantity": "8009151",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE589A01014",
+      "security_name": "NLC INDIA LIMITED EQ",
+      "nse_symbol": "NLCINDIA",
+      "pct_of_fund": "0.8177",
+      "quantity": "27587015",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00LO01017",
+      "security_name": "CRAFTSMAN AUTOMATION LIMITED EQ",
+      "nse_symbol": "CRAFTSMAN",
+      "pct_of_fund": "0.7976",
+      "quantity": "597209",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE146L01010",
+      "security_name": "KIRLOSKAR OIL ENGINES LIMITED EQ",
+      "nse_symbol": "KIRLOSENG",
+      "pct_of_fund": "0.7941",
+      "quantity": "3400001",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE548C01032",
+      "security_name": "EMAMI LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "EMAMILTD",
+      "pct_of_fund": "0.788",
+      "quantity": "16844801",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE914M01019",
+      "security_name": "ASTER DM QUALITY CARE LIMITED EQ",
+      "nse_symbol": "ASTERDM",
+      "pct_of_fund": "0.777",
+      "quantity": "8772707",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE031B01049",
+      "security_name": "AJANTA PHARMA LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "AJANTPHARM",
+      "pct_of_fund": "0.764",
+      "quantity": "1674471",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE398R01022",
+      "security_name": "SYNGENE INTERNATIONAL LIMITED EQ",
+      "nse_symbol": "SYNGENE",
+      "pct_of_fund": "0.7459",
+      "quantity": "14243612",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0UH301010",
+      "security_name": "OMNITECH ENGINEERING LIMITED EQ",
+      "nse_symbol": "OMNI",
+      "pct_of_fund": "0.7442",
+      "quantity": "8573332",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE154A01025",
+      "security_name": "ITC LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ITC",
+      "pct_of_fund": "0.7425",
+      "quantity": "21500000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE068V01023",
+      "security_name": "GLAND PHARMA LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "GLAND",
+      "pct_of_fund": "0.7377",
+      "quantity": "1832424",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE738I01010",
+      "security_name": "ECLERX SERVICES LIMITED EQ",
+      "nse_symbol": "ECLERX",
+      "pct_of_fund": "0.6985",
+      "quantity": "3450588",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE974X01010",
+      "security_name": "TUBE INVESTMENTS OF INDIA LIMITED EQ",
+      "nse_symbol": "TIINDIA",
+      "pct_of_fund": "0.689",
+      "quantity": "2499222",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE673O01025",
+      "security_name": "TBO TEK LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "TBOTEK",
+      "pct_of_fund": "0.6828",
+      "quantity": "3427297",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE872H01027",
+      "security_name": "LUMAX AUTO TECHNOLOGIES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "LUMAXTECH",
+      "pct_of_fund": "0.6744",
+      "quantity": "2563990",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE088F01024",
+      "security_name": "PARADEEP PHOSPHATES LIMITED EQ",
+      "nse_symbol": "PARADEEP",
+      "pct_of_fund": "0.6562",
+      "quantity": "39089109",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE572E01012",
+      "security_name": "PNB HOUSING FINANCE LIMITED EQ",
+      "nse_symbol": "PNBHOUSING",
+      "pct_of_fund": "0.6545",
+      "quantity": "4748659",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE048G01026",
+      "security_name": "NAVIN FLUORINE INTERNATIONAL LTD EQ NEW FV RS. 2/-",
+      "nse_symbol": "NAVINFLUOR",
+      "pct_of_fund": "0.6404",
+      "quantity": "567368",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE191H01014",
+      "security_name": "PVR INOX LIMITED EQ",
+      "nse_symbol": "PVRINOX",
+      "pct_of_fund": "0.6348",
+      "quantity": "3265433",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE220B01022",
+      "security_name": "KALPATARU PROJECTS INTERNATIONAL LIMITED EQ NEW F.V RS.2/-",
+      "nse_symbol": "KPIL",
+      "pct_of_fund": "0.6302",
+      "quantity": "3622814",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE944F01028",
+      "security_name": "RADICO KHAITAN LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "RADICO",
+      "pct_of_fund": "0.6268",
+      "quantity": "1179439",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE439A01020",
+      "security_name": "ASAHI INDIA GLASS LIMITED EQ FV RE 1/-",
+      "nse_symbol": "ASAHIINDIA",
+      "pct_of_fund": "0.6005",
+      "quantity": "5102823",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE042A01014",
+      "security_name": "ESCORTS KUBOTA LIMITED EQ",
+      "nse_symbol": "ESCORTS",
+      "pct_of_fund": "0.5905",
+      "quantity": "1762465",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE05HV01027",
+      "security_name": "CENTRAL MINE PLANNING & DESIGN INSTITUTE LIMITED EQ NEW FV Rs.2/-",
+      "nse_symbol": "CMPDI",
+      "pct_of_fund": "0.5849",
+      "quantity": "25206461",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE284A01012",
+      "security_name": "ESAB INDIA LIMITED EQ",
+      "nse_symbol": "ESABINDIA",
+      "pct_of_fund": "0.5839",
+      "quantity": "853982",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE795G01014",
+      "security_name": "HDFC LIFE INSURANCE COMPANY LIMITED EQ",
+      "nse_symbol": "HDFCLIFE",
+      "pct_of_fund": "0.5836",
+      "quantity": "8549571",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE182A01018",
+      "security_name": "PFIZER LIMITED EQ",
+      "nse_symbol": "PFIZER",
+      "pct_of_fund": "0.5784",
+      "quantity": "1206103",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE811A01038",
+      "security_name": "KIRLOSKAR PNEUMATIC COMPANY LIMITED EQ NEW FV RS. 1/-",
+      "nse_symbol": "KIRLPNU",
+      "pct_of_fund": "0.5755",
+      "quantity": "8218880",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE699H01024",
+      "security_name": "AWL AGRI BUSINESS LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "AWL",
+      "pct_of_fund": "0.56",
+      "quantity": "26233343",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE148O01028",
+      "security_name": "DELHIVERY LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "DELHIVERY",
+      "pct_of_fund": "0.5593",
+      "quantity": "11143736",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE967H01025",
+      "security_name": "KRISHNA INSTITUTE OF MEDICAL SCIENCES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "KIMS",
+      "pct_of_fund": "0.5584",
+      "quantity": "6118377",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE192A01025",
+      "security_name": "TATA CONSUMER PRODUCTS LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "TATACONSUM",
+      "pct_of_fund": "0.5561",
+      "quantity": "4168406",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE522F01014",
+      "security_name": "COAL INDIA LTD EQ",
+      "nse_symbol": "COALINDIA",
+      "pct_of_fund": "0.5551",
+      "quantity": "10973782",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0LP301011",
+      "security_name": "PHYSICSWALLAH LIMITED EQ",
+      "nse_symbol": "PWL",
+      "pct_of_fund": "0.555",
+      "quantity": "33086819",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE073K01018",
+      "security_name": "SONA BLW PRECISION FORGINGS LIMITED EQ",
+      "nse_symbol": "SONACOMS",
+      "pct_of_fund": "0.5541",
+      "quantity": "4785079",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE16NZ01023",
+      "security_name": "ORKLA INDIA LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "ORKLAINDIA",
+      "pct_of_fund": "0.5529",
+      "quantity": "8091739",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0CLI01024",
+      "security_name": "RATEGAIN TRAVEL TECHNOLOGIES LIMITED EQ NEW FV RE .1/-",
+      "nse_symbol": "RATEGAIN",
+      "pct_of_fund": "0.5521",
+      "quantity": "5314611",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE203A01020",
+      "security_name": "ASTRAZENECA PHARMA INDIA LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "ASTRAZEN",
+      "pct_of_fund": "0.55",
+      "quantity": "664615",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE120A01034",
+      "security_name": "CARBORUNDUM UNIVERSAL LIMITED EQ NEW Re.1/-",
+      "nse_symbol": "CARBORUNIV",
+      "pct_of_fund": "0.5458",
+      "quantity": "4073740",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE066F01020",
+      "security_name": "HINDUSTAN AERONAUTICS LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "HAL",
+      "pct_of_fund": "0.5447",
+      "quantity": "862972",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE858B01029",
+      "security_name": "ISGEC HEAVY ENGINEERING LIMITED EQ NEW FV RS 1 /",
+      "nse_symbol": "ISGEC",
+      "pct_of_fund": "0.5379",
+      "quantity": "4498108",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE825A01020",
+      "security_name": "VARDHMAN TEXTILES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "VTL",
+      "pct_of_fund": "0.5352",
+      "quantity": "8465828",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE935N01020",
+      "security_name": "DIXON TECHNOLOGIES (INDIA) LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "DIXON",
+      "pct_of_fund": "0.5302",
+      "quantity": "370644",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE686Y01026",
+      "security_name": "FINE ORGANIC INDUSTRIES LIMITED EQ NEW FV RS. 5/-",
+      "nse_symbol": "FINEORG",
+      "pct_of_fund": "0.5154",
+      "quantity": "785023",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE325A01013",
+      "security_name": "TIMKEN INDIA LIMITED EQ",
+      "nse_symbol": "TIMKEN",
+      "pct_of_fund": "0.5127",
+      "quantity": "1382500",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE199A01012",
+      "security_name": "PROCTER & GAMBLE HEALTH LIMITED EQ",
+      "nse_symbol": "PGHL",
+      "pct_of_fund": "0.5122",
+      "quantity": "694659",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE304W01038",
+      "security_name": "BLUESTONE JEWELLERY AND LIFESTYLE LIMITED EQ NEW FV RE. 1/-",
+      "nse_symbol": "BLUESTONE",
+      "pct_of_fund": "0.5114",
+      "quantity": "5830504",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE062A01020",
+      "security_name": "STATE BANK OF INDIA EQ NEW RE. 1/-",
+      "nse_symbol": "SBIN",
+      "pct_of_fund": "0.5003",
+      "quantity": "4000000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE930H01031",
+      "security_name": "K.P.R. MILL LIMITED EQ NEW FV Re. 1/-",
+      "nse_symbol": "KPRMILL",
+      "pct_of_fund": "0.4998",
+      "quantity": "3448243",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE348L01012",
+      "security_name": "MAS FINANCIAL SERVICES LIMITED EQ",
+      "nse_symbol": "MASFIN",
+      "pct_of_fund": "0.4889",
+      "quantity": "15367054",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE511C01022",
+      "security_name": "POONAWALLA FINCORP LIMITED EQ NEW F.V. RS.2/-",
+      "nse_symbol": "POONAWALLA",
+      "pct_of_fund": "0.4858",
+      "quantity": "8091706",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE331A01037",
+      "security_name": "THE RAMCO CEMENTS LIMITED EQ NEW RE.1/-",
+      "nse_symbol": "RAMCOCEM",
+      "pct_of_fund": "0.4751",
+      "quantity": "5076860",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE12UN01015",
+      "security_name": "SHADOWFAX TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "SHADOWFAX",
+      "pct_of_fund": "0.475",
+      "quantity": "13437356",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE854D01024",
+      "security_name": "UNITED SPIRITS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "UNITDSPR",
+      "pct_of_fund": "0.454",
+      "quantity": "2617659",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE725G01011",
+      "security_name": "ICRA LIMITED EQ",
+      "nse_symbol": "ICRA",
+      "pct_of_fund": "0.4537",
+      "quantity": "811283",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE00WC01027",
+      "security_name": "AFFLE 3I LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "AFFLE",
+      "pct_of_fund": "0.4515",
+      "quantity": "2587622",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE235A01022",
+      "security_name": "FINOLEX CABLES LIMITED NEW EQ RS. 2/-",
+      "nse_symbol": "FINCABLES",
+      "pct_of_fund": "0.4507",
+      "quantity": "3040235",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE953O01021",
+      "security_name": "SANSERA ENGINEERING LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "SANSERA",
+      "pct_of_fund": "0.4492",
+      "quantity": "840207",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE142Z01019",
+      "security_name": "ORIENT ELECTRIC LIMITED EQ",
+      "nse_symbol": "ORIENTELEC",
+      "pct_of_fund": "0.4476",
+      "quantity": "19057091",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE536A01023",
+      "security_name": "GRINDWELL NORTON LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "GRINDWELL",
+      "pct_of_fund": "0.4462",
+      "quantity": "1826530",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE404A01024",
+      "security_name": "ADITYA BIRLA SUN LIFE AMC LIMITED EQ NEW FV Rs.5/-",
+      "nse_symbol": "ABSLAMC",
+      "pct_of_fund": "0.4451",
+      "quantity": "4249792",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE887G01027",
+      "security_name": "GOKALDAS EXPORTS LIMITED NEW EQ RS. 5/-",
+      "nse_symbol": "GOKEX",
+      "pct_of_fund": "0.4414",
+      "quantity": "5394102",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE138Y01010",
+      "security_name": "KFIN TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "KFINTECH",
+      "pct_of_fund": "0.4357",
+      "quantity": "3937532",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE386C01029",
+      "security_name": "ASTRA MICROWAVE PRODUCTS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "ASTRAMICRO",
+      "pct_of_fund": "0.4333",
+      "quantity": "2200000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE262H01021",
+      "security_name": "PERSISTENT SYSTEMS LIMITED EQ NEW FV RS 5/-",
+      "nse_symbol": "PERSISTENT",
+      "pct_of_fund": "0.4326",
+      "quantity": "550028",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE600K01018",
+      "security_name": "GALAXY SURFACTANTS LIMITED EQ",
+      "nse_symbol": "GALAXYSURF",
+      "pct_of_fund": "0.4289",
+      "quantity": "1558820",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE020B01018",
+      "security_name": "REC LIMITED EQ",
+      "nse_symbol": "RECLTD",
+      "pct_of_fund": "0.4275",
+      "quantity": "11511370",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE797F01020",
+      "security_name": "JUBILANT FOODWORKS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "JUBLFOOD",
+      "pct_of_fund": "0.4255",
+      "quantity": "7755917",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE202Z01029",
+      "security_name": "TSF INVESTMENTS LIMITED EQ NEW FV RS. 5/-",
+      "nse_symbol": "TSFINV",
+      "pct_of_fund": "0.4239",
+      "quantity": "8201672",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE472A01039",
+      "security_name": "BLUE STAR LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "BLUESTARCO",
+      "pct_of_fund": "0.4239",
+      "quantity": "2002468",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE053A01029",
+      "security_name": "THE INDIAN HOTELS COMPANY LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "INDHOTEL",
+      "pct_of_fund": "0.4196",
+      "quantity": "3975828",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE348B01021",
+      "security_name": "CENTURY PLYBOARDS (INDIA) LTD. EQ NEW RS.1/-",
+      "nse_symbol": "CENTURYPLY",
+      "pct_of_fund": "0.4193",
+      "quantity": "5074464",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE736A01011",
+      "security_name": "CENTRAL DEPOSITORY SERVICES (INDIA) LIMITED EQ",
+      "nse_symbol": "CDSL",
+      "pct_of_fund": "0.417",
+      "quantity": "2539226",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE136B01020",
+      "security_name": "CYIENT LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "CYIENT",
+      "pct_of_fund": "0.412",
+      "quantity": "2791867",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0HOQ01053",
+      "security_name": "BILLIONBRAINS GARAGE VENTURES LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "GROWW",
+      "pct_of_fund": "0.4115",
+      "quantity": "16523048",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE976G01028",
+      "security_name": "RBL BANK LIMITED EQ",
+      "nse_symbol": "RBLBANK",
+      "pct_of_fund": "0.4077",
+      "quantity": "8932844",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE742F01042",
+      "security_name": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED EQ NEW RS. 2/-",
+      "nse_symbol": "ADANIPORTS",
+      "pct_of_fund": "0.3834",
+      "quantity": "1593769",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE299U01018",
+      "security_name": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED EQ",
+      "nse_symbol": "CROMPTON",
+      "pct_of_fund": "0.3814",
+      "quantity": "15310436",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE491A01021",
+      "security_name": "CITY UNION BANK LIMITED EQ NEW RS. 1/-",
+      "nse_symbol": "CUB",
+      "pct_of_fund": "0.3807",
+      "quantity": "13667560",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE288B01029",
+      "security_name": "DEEPAK NITRITE LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "DEEPAKNTR",
+      "pct_of_fund": "0.367",
+      "quantity": "1857622",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE976A01021",
+      "security_name": "WEST COAST PAPER MILLS LIMITED EQ NEW RS. 2/-",
+      "nse_symbol": "WSTCSTPAPR",
+      "pct_of_fund": "0.3668",
+      "quantity": "3459187",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE933K01021",
+      "security_name": "BAJAJ CONSUMER CARE LIMITED EQ NEW F.V. RE.1/-",
+      "nse_symbol": "BAJAJCON",
+      "pct_of_fund": "0.3574",
+      "quantity": "7425449",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE075I01017",
+      "security_name": "HEALTHCARE GLOBAL ENTERPRISES LIMITED EQ",
+      "nse_symbol": "HCG",
+      "pct_of_fund": "0.3547",
+      "quantity": "4658823",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE775A01035",
+      "security_name": "SAMVARDHANA MOTHERSON INTERNATIONAL LIMITED EQ FV RS. 1/-",
+      "nse_symbol": "MOTHERSON",
+      "pct_of_fund": "0.346",
+      "quantity": "17000000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE245A01021",
+      "security_name": "THE TATA POWER COMPANY LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "TATAPOWER",
+      "pct_of_fund": "0.3458",
+      "quantity": "7707138",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE707A01012",
+      "security_name": "VINDHYA TELELINKS LIMITED EQ",
+      "nse_symbol": "VINDHYATEL",
+      "pct_of_fund": "0.3427",
+      "quantity": "974673",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE552Z01027",
+      "security_name": "ALLIED BLENDERS AND DISTILLERS LIMITED EQ NEW FV RS.2/-",
+      "nse_symbol": "ABDL",
+      "pct_of_fund": "0.3358",
+      "quantity": "3698025",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0ONG01011",
+      "security_name": "NTPC GREEN ENERGY LIMITED EQ",
+      "nse_symbol": "NTPCGREEN",
+      "pct_of_fund": "0.3345",
+      "quantity": "31207243",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE226A01021",
+      "security_name": "VOLTAS LIMITED EQ NEW FV RE.1/-",
+      "nse_symbol": "VOLTAS",
+      "pct_of_fund": "0.3333",
+      "quantity": "2493009",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE659A01023",
+      "security_name": "SUDARSHAN CHEMICAL INDUSTRIES LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "SUDARSCHEM",
+      "pct_of_fund": "0.3323",
+      "quantity": "2565754",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE1CDF01017",
+      "security_name": "VEDANTA ALUMINIUM METAL LIMITED EQ",
+      "nse_symbol": "VAML",
+      "pct_of_fund": "0.3254",
+      "quantity": "7019640",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE112L01020",
+      "security_name": "METROPOLIS HEALTHCARE LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "METROPOLIS",
+      "pct_of_fund": "0.3251",
+      "quantity": "4581344",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE15B701018",
+      "security_name": "PINE LABS LIMITED EQ",
+      "nse_symbol": "PINELABS",
+      "pct_of_fund": "0.3236",
+      "quantity": "16237157",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE769A01020",
+      "security_name": "AARTI INDUSTRIES LIMITED EQ NEW FV RS.5/-",
+      "nse_symbol": "AARTIIND",
+      "pct_of_fund": "0.3209",
+      "quantity": "5663408",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE600L01024",
+      "security_name": "DR. LAL PATHLABS LIMITED EQ NEW FV RS. 10/-",
+      "nse_symbol": "LALPATHLAB",
+      "pct_of_fund": "0.32",
+      "quantity": "1290970",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE752H01013",
+      "security_name": "CARE RATINGS LIMITED EQ",
+      "nse_symbol": "CARERATING",
+      "pct_of_fund": "0.3184",
+      "quantity": "1476822",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE570A01022",
+      "security_name": "ION EXCHANGE (INDIA) LIMITED EQ NEW FV RE 1/-",
+      "nse_symbol": "IONEXCHANG",
+      "pct_of_fund": "0.3151",
+      "quantity": "7161360",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE05C901015",
+      "security_name": "JUNIPER GREEN ENERGY LIMITED EQ",
+      "nse_symbol": "JNPR",
+      "pct_of_fund": "0.3147",
+      "quantity": "9797902",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE594H01019",
+      "security_name": "THYROCARE TECHNOLOGIES LIMITED EQ",
+      "nse_symbol": "THYROCARE",
+      "pct_of_fund": "0.3066",
+      "quantity": "5167803",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE718I01012",
+      "security_name": "JSW CEMENT LIMITED EQ",
+      "nse_symbol": "JSWCEMENT",
+      "pct_of_fund": "0.3043",
+      "quantity": "20260819",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE0AQ201015",
+      "security_name": "LEELA PALACES HOTELS & RESORTS LIMITED EQ",
+      "nse_symbol": "THELEELA",
+      "pct_of_fund": "0.3042",
+      "quantity": "3688067",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE685A01028",
+      "security_name": "TORRENT PHARMACEUTICALS LTD EQ NEW FV RS.5/-",
+      "nse_symbol": "TORNTPHARM",
+      "pct_of_fund": "0.3032",
+      "quantity": "505464",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE970X01018",
+      "security_name": "LEMON TREE HOTELS LIMITED EQ",
+      "nse_symbol": "LEMONTREE",
+      "pct_of_fund": "0.3027",
+      "quantity": "21303536",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE134E01011",
+      "security_name": "POWER FINANCE CORPORATION LIMITED EQ",
+      "nse_symbol": "PFC",
+      "pct_of_fund": "0.3015",
+      "quantity": "7393176",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE643A01035",
+      "security_name": "JTEKT INDIA LIMITED EQ NEW RE. 1/-",
+      "nse_symbol": "JTEKTINDIA",
+      "pct_of_fund": "0.3013",
+      "quantity": "21133584",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE079A01024",
+      "security_name": "AMBUJA CEMENTS LIMITED EQ NEW FV RS. 2/-",
+      "nse_symbol": "AMBUJACEM",
+      "pct_of_fund": "0.2994",
+      "quantity": "6615810",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE263A01024",
+      "security_name": "BHARAT ELECTRONICS LIMITED EQ NEW FV Re 1/-",
+      "nse_symbol": "BEL",
+      "pct_of_fund": "0.2988",
+      "quantity": "6211691",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE473A01011",
+      "security_name": "LINDE INDIA LIMITED EQ",
+      "nse_symbol": "LINDEINDIA",
+      "pct_of_fund": "0.294",
+      "quantity": "400000",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE690A01028",
+      "security_name": "TTK PRESTIGE LIMITED EQ NEW FV Re.1/-",
+      "nse_symbol": "TTKPRESTIG",
+      "pct_of_fund": "0.2933",
+      "quantity": "4413794",
+      "amfi_ssd_fund_id": "4761"
+    },
+    {
+      "fund_name": "Nippon India Small Cap Fund",
+      "month_end": "2026-10-31",
+      "isin": "INE850D01014",
+      "security_name": "GODREJ AGROVET LIMITED EQ",
+      "nse_symbol": "GODREJAGRO",
+      "pct_of_fund": "0.2893",
+      "quantity": "4021039",
+      "amfi_ssd_fund_id": "4761"
+    }
+  ]
+}
