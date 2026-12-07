@@ -4,6 +4,7 @@ Additive only. Never raises into the page; never mutates books or marks.
 """
 from __future__ import annotations
 
+import json
 from pathlib import Path
 from typing import Any
 
@@ -44,8 +45,6 @@ def _read_history_tail() -> dict[str, Any]:
 
 
 def _read_holdings_asof() -> list[str]:
-    import json
-
     path = _repo_root() / "data" / "mf_holdings_meta.json"
     if not path.exists():
         return []
@@ -60,6 +59,18 @@ def _read_holdings_asof() -> list[str]:
         if isinstance(v, dict) and v.get("as_of"):
             asofs.add(str(v["as_of"])[:10])
     return sorted(asofs)
+
+
+def read_tigzig_validation() -> dict[str, Any]:
+    """Load data/audit/tigzig_validation.json if present. Never raises."""
+    path = _repo_root() / "data" / "audit" / "tigzig_validation.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
 
 def collect_quality_signals(session: Any | None = None) -> list[dict[str, str]]:
@@ -127,6 +138,46 @@ def collect_quality_signals(session: Any | None = None) -> list[dict[str, str]]:
                 + " (AMC monthly filings; NAV is daily and separate)."
             ),
         })
+
+    # TIGZIG side-validation signal (never mutates holdings)
+    tv = read_tigzig_validation()
+    if tv.get("ok"):
+        matched = int(tv.get("matched_count") or 0)
+        unmatched = int(tv.get("unmatched_count") or 0)
+        latest = tv.get("tigzig_latest_month_end") or "?"
+        newer = [
+            m for m in (tv.get("matches") or [])
+            if isinstance(m, dict) and m.get("status") == "tigzig_newer"
+        ]
+        gen = str(tv.get("generated_at") or "")[:16]
+        if newer:
+            names = ", ".join((m.get("fund_name") or "?")[:28] for m in newer[:4])
+            more = f" +{len(newer) - 4} more" if len(newer) > 4 else ""
+            signals.append({
+                "level": "warn",
+                "code": "TIGZIG_NEWER",
+                "message": (
+                    f"TIGZIG has newer month-end than our cache for {len(newer)} fund(s) "
+                    f"(TIGZIG latest {latest}): {names}{more}. "
+                    f"Side-check only — production cache not auto-updated."
+                ),
+            })
+        else:
+            signals.append({
+                "level": "ok",
+                "code": "TIGZIG_ALIGNED",
+                "message": (
+                    f"TIGZIG side-check: {matched} matched / {unmatched} unmatched · "
+                    f"latest file month {latest} · no newer-than-cache funds · report {gen}Z"
+                ),
+            })
+    elif tv.get("error"):
+        signals.append({
+            "level": "info",
+            "code": "TIGZIG_UNAVAILABLE",
+            "message": f"TIGZIG validation unavailable: {tv.get('error')}",
+        })
+
     return signals
 
 
@@ -145,5 +196,70 @@ def render_quality_banner(st_module, session: Any | None = None) -> None:
             st_module.caption(" · ".join(s["message"] for s in oks))
         if infos:
             st_module.caption(" · ".join(s["message"] for s in infos))
+    except Exception:
+        return
+
+
+def render_tigzig_panel(st_module) -> None:
+    """MF Health expander: TIGZIG match table. Read-only; never writes cache."""
+    try:
+        tv = read_tigzig_validation()
+        if not tv:
+            st_module.caption(
+                "TIGZIG side-validation report not found yet "
+                "(data/audit/tigzig_validation.json). Run workflow Validate TIGZIG Holdings."
+            )
+            return
+        if not tv.get("ok"):
+            st_module.caption(f"TIGZIG validation error: {tv.get('error') or 'unknown'}")
+            return
+
+        matched = tv.get("matched_count") or 0
+        unmatched = tv.get("unmatched_count") or 0
+        latest = tv.get("tigzig_latest_month_end") or "?"
+        gen = tv.get("generated_at") or "?"
+        st_module.caption(
+            f"TIGZIG independent check · file month **{latest}** · "
+            f"matched **{matched}** / unmatched **{unmatched}** · report {gen}"
+        )
+        st_module.caption(
+            "Month-end disclosures only (not live trades). "
+            "Does not overwrite production holdings cache."
+        )
+
+        rows = []
+        for m in tv.get("matches") or []:
+            if not isinstance(m, dict):
+                continue
+            rows.append({
+                "Fund": (m.get("fund_name") or "")[:48],
+                "Our as_of": m.get("as_of") or "",
+                "TIGZIG month": m.get("tigzig_latest_month_end") or "",
+                "Status": m.get("status") or "",
+                "Score": m.get("match_score"),
+            })
+        if rows:
+            try:
+                import pandas as pd
+
+                st_module.dataframe(
+                    pd.DataFrame(rows),
+                    hide_index=True,
+                    use_container_width=True,
+                )
+            except Exception:
+                for r in rows[:20]:
+                    st_module.text(
+                        f"{r['Status']:12} our={r['Our as_of']} tigzig={r['TIGZIG month']} {r['Fund']}"
+                    )
+
+        um = tv.get("unmatched") or []
+        if um:
+            with st_module.expander(f"Unmatched book schemes ({len(um)}) — expected", expanded=False):
+                for u in um:
+                    if isinstance(u, dict):
+                        st_module.caption(
+                            f"`{u.get('scheme_code')}` {u.get('fund_name')} (score={u.get('match_score')})"
+                        )
     except Exception:
         return
