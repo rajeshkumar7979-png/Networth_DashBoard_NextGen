@@ -1,0 +1,64 @@
+name: Apply M1 Holdings Policy
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Apply M1 patch
+        run: |
+          set -euo pipefail
+          python3 scripts/apply_m1_holdings_policy.py || true
+          python3 << 'PY'
+          from pathlib import Path
+          import re
+          p = Path("scripts/update_holdings_cache.py")
+          text = p.read_text(encoding="utf-8")
+          # Fix broken f-string from naive quote patch if present
+          text2 = re.sub(
+              r"f\"src=\{\(info or \{\}\)\.get\('source'\)\} m1=\{\(info or \{\}\)\.get\('m1_kept\"\)[^
+]*",
+              'f"src={(info or {}).get(\'source\')} m1={((info or {}).get(\'m1_kept\') or (info or {}).get(\'m1_winner\'))} "',
+              text,
+          )
+          # Simpler line-based fix
+          lines = text.splitlines()
+          out = []
+          for ln in lines:
+              if "m1=" in ln and "src=" in ln and "get" in ln and ("m1_kept\"" in ln or "m1_kept\")" in ln or ln.count("\"") % 2 == 1):
+                  out.append(
+                      '                    f"src={(info or {}).get(\'source\')} m1={((info or {}).get(\'m1_kept\') or (info or {}).get(\'m1_winner\'))} "'
+                  )
+              else:
+                  out.append(ln)
+          final = "\n".join(out) + "\n"
+          if "def _select_holdings_m1" not in final:
+              raise SystemExit("M1 helper missing after apply")
+          if "_select_holdings_m1(session" not in final:
+              raise SystemExit("M1 call missing after apply")
+          compile(final, "scripts/update_holdings_cache.py", "exec")
+          p.write_text(final, encoding="utf-8")
+          print("M1 policy file syntax OK", len(final))
+          PY
+      - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/update_holdings_cache.py
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "feat(M1): wire newest-as_of keep + TIGZIG candidate into holdings job"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
