@@ -1,0 +1,37 @@
+name: Validate TIGZIG Holdings
+on:
+  workflow_dispatch:
+  schedule:
+    # After typical AMC publish window + weekly catch-up
+    - cron: "30 8 6-14 * *"   # 08:30 UTC on 6th–14th
+    - cron: "0 12 * * 1"      # Mondays 12:00 UTC
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run TIGZIG side validation
+        run: python3 scripts/validate_tigzig_holdings.py
+      - name: Commit audit artifacts if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/audit/tigzig_validation.json data/audit/tigzig_validation.md data/audit/tigzig_matched_sample.json || true
+          if git diff --cached --quiet; then
+            echo "No validation artifact changes"
+            exit 0
+          fi
+          git commit -m "chore: TIGZIG holdings side-validation report"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
