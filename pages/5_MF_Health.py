@@ -30,6 +30,7 @@ from lib.ui import (
     page_header_html,
     section_header_html,
 )
+from lib.desk_quality import render_tigzig_panel
 
 inject_css()
 nav_shell("funds")
@@ -74,6 +75,10 @@ if _period_tbl is not None and not _period_tbl.empty:
             "SAME_PERIOD = AMC has not published a newer monthly portfolio yet. "
             "+ / - / ~ are holding-line adds, exits, and weight changes vs prior filing."
         )
+
+# TIGZIG independent month-end check (read-only audit; never writes holdings cache)
+with st.expander("TIGZIG independent holdings check", expanded=False):
+    render_tigzig_panel(st)
 
 raw_results = []
 for row in mf_list:
