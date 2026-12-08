@@ -17,7 +17,6 @@ def _select_holdings_m1(session, code: str, fund_name: str, prior_cache_entry: d
     """M1: multi-source ingest + optional TIGZIG; never regress vs prior cache as_of."""
     holdings, info = ingest_scheme_holdings(session, str(code))
     info = dict(info or {})
-    # TIGZIG candidate (name match, high confidence only)
     try:
         from lib.tigzig_holdings import lookup_by_fund_name, as_of_key as t_as_of
 
@@ -31,9 +30,12 @@ def _select_holdings_m1(session, code: str, fund_name: str, prior_cache_entry: d
                 info["m1_winner"] = "tigzig"
                 info["prior_ingest_as_of"] = c_as
             else:
-                info.setdefault("sources_tried", [])
-                if isinstance(info["sources_tried"], list) and "tigzig" not in info["sources_tried"]:
-                    info["sources_tried"] = list(info["sources_tried"]) + ["tigzig"]
+                tried = info.get("sources_tried")
+                if not isinstance(tried, list):
+                    tried = []
+                if "tigzig" not in tried:
+                    tried = list(tried) + ["tigzig"]
+                info["sources_tried"] = tried
                 info["tigzig_as_of"] = t_as
                 info["tigzig_match_score"] = (t_meta or {}).get("match_score")
     except Exception as t_exc:
@@ -44,7 +46,6 @@ def _select_holdings_m1(session, code: str, fund_name: str, prior_cache_entry: d
         old_as = _as_of_key(prior_cache_entry.get("as_of"))
         old_n = len(prior_cache_entry.get("holdings") or [])
         new_n = len(holdings or [])
-        # Never replace a good cache with empty / older filing
         if not holdings:
             return (
                 prior_cache_entry.get("holdings") or [],
@@ -108,7 +109,6 @@ def main() -> int:
     changed = False
 
     if "def _select_holdings_m1" not in text:
-        # insert helpers before def main
         anchor = "def main() -> int:"
         if anchor not in text:
             print("anchor main not found")
@@ -116,46 +116,39 @@ def main() -> int:
         text = text.replace(anchor, HELPER + "\n" + anchor, 1)
         changed = True
 
-    if "_select_holdings_m1(" not in text:
+    if "_select_holdings_m1(session" not in text:
         if OLD_CALL not in text:
             print("OLD_CALL block not found — manual review needed")
             return 1
         text = text.replace(OLD_CALL, NEW_CALL, 1)
         changed = True
 
-    # enrich OK print with m1 flag
-    old_print = (
-        '                print(\n'
-        '                    f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
-        '                    f"cmp={prior_cmp.get(\'comparison_status\')}"\n'
-        '                )'
-    )
-    new_print = (
-        '                print(\n'
-        '                    f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
-        '                    f"src={(info or {}).get(\'source\')} "\n'
-        '                    f"m1={(info or {}).get(\'m1_winner\' or (info or {}).get(\'m1_kept\'))} "\n'
-        '                    f"cmp={prior_cmp.get(\'comparison_status\')}"\n'
-        '                )'
-    )
-    # simpler print patch
-    if "m1=" not in text and 'f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "' in text:
-        text = text.replace(
-            'f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
-            '                    f"cmp={prior_cmp.get(\'comparison_status\')}"',
-            'f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
-            '                    f"src={(info or {}).get(\'source\')} m1={(info or {}).get(\'m1_kept") or (info or {}).get("m1_winner")} "\n'
-            '                    f"cmp={prior_cmp.get(\'comparison_status\')}"',
-            1,
+    # Safe OK log enrichment (no nested quote bugs)
+    if "m1_kept" not in text or 'm1={((info' not in text:
+        needle = (
+            'print(\n'
+            '                    f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
+            '                    f"cmp={prior_cmp.get(\'comparison_status\')}"\n'
+            '                )'
         )
-        changed = True
+        repl = (
+            'print(\n'
+            '                    f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "\n'
+            '                    f"src={(info or {}).get(\'source\')} "\n'
+            '                    f"m1={((info or {}).get(\'m1_kept\') or (info or {}).get(\'m1_winner\'))} "\n'
+            '                    f"cmp={prior_cmp.get(\'comparison_status\')}"\n'
+            '                )'
+        )
+        if needle in text:
+            text = text.replace(needle, repl, 1)
+            changed = True
 
     if changed:
         PATH.write_text(text, encoding="utf-8")
         print("patched", PATH)
     else:
-        print("no change")
-    # syntax check
+        print("no change (already applied)")
+
     compile(PATH.read_text(encoding="utf-8"), str(PATH), "exec")
     print("syntax OK")
     return 0
