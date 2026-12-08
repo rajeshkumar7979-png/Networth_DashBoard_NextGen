@@ -1,7 +1,8 @@
 """Command Center loader.
 
 Loads the pinned full body from GitHub, applies cash patches robustly
-(total_cash + cash_pct always defined), rejects null-byte payloads.
+(total_cash + cash_pct always defined), L1 Upstox-first equity marks,
+rejects null-byte payloads.
 """
 from __future__ import annotations
 
@@ -57,6 +58,137 @@ def _load_github_body() -> str:
     if b"\x00" in data:
         data = data.replace(b"\x00", b"")
     return data.decode("utf-8", errors="strict")
+
+
+def _apply_l1_upstox_marks(code: str) -> str:
+    """L1: equity/SGB LTP via lib.market_marks (Upstox token → Yahoo), same as history job.
+
+    Replaces Groww-first get_stock_price / get_sgb_price in the pinned body.
+    Additive only; never changes allocation math or cash patches.
+    """
+    if "L1_UPSTOX_MARKS" in code:
+        return code
+
+    old_stock = '''@st.cache_data(ttl=300)
+def get_stock_price(symbol: str):
+    if not symbol:
+        return None
+    # Prefer Groww live LTP; fall back to Yahoo last close
+    price = get_groww_ltp(symbol)
+    if price is not None:
+        return price
+    try:
+        t = yf.Ticker(f"{symbol}.NS")
+        hist = t.history(period="2d")
+        if not hist.empty:
+            return float(hist["Close"].iloc[-1])
+    except Exception:
+        pass
+    return None'''
+
+    new_stock = '''@st.cache_data(ttl=300)
+def get_stock_price(symbol: str):
+    # L1_UPSTOX_MARKS: Upstox-first then Yahoo (same cascade as history / mark_equity)
+    if not symbol:
+        return None
+    try:
+        from lib.market_marks import ltp_one
+        price, _src = ltp_one(symbol)
+        if price is not None and float(price) > 0:
+            return float(price)
+    except Exception:
+        pass
+    # last-resort Groww (if Upstox/Yahoo both miss)
+    price = get_groww_ltp(symbol)
+    if price is not None:
+        return price
+    return None'''
+
+    if old_stock in code:
+        code = code.replace(old_stock, new_stock, 1)
+    elif "def get_stock_price(symbol: str):" in code and "L1_UPSTOX_MARKS" not in code:
+        # softer: inject import-based override after get_groww_ltp
+        code = code.replace(
+            "def get_stock_price(symbol: str):\n    if not symbol:\n        return None\n    # Prefer Groww live LTP; fall back to Yahoo last close\n    price = get_groww_ltp(symbol)\n",
+            "def get_stock_price(symbol: str):\n    # L1_UPSTOX_MARKS\n    if not symbol:\n        return None\n    try:\n        from lib.market_marks import ltp_one\n        price, _src = ltp_one(symbol)\n        if price is not None and float(price) > 0:\n            return float(price)\n    except Exception:\n        pass\n    price = get_groww_ltp(symbol)\n",
+            1,
+        )
+
+    old_sgb = '''@st.cache_data(ttl=300, show_spinner=False)
+def get_sgb_price(raw_ticker: str):
+    # Strip data-entry "-GB" suffix; Yahoo lacks most SGB series — Groww has live NSE LTP
+    nse_symbol = re.sub(r"-GB$", "", raw_ticker.strip(), flags=re.IGNORECASE)
+    price = get_groww_ltp(nse_symbol)
+    if price is not None:
+        return price
+    try:
+        t = yf.Ticker(f"{nse_symbol}.NS")
+        hist = t.history(period="5d")
+        if not hist.empty:
+            return float(hist["Close"].iloc[-1])
+    except Exception:
+        pass
+    return None'''
+
+    new_sgb = '''@st.cache_data(ttl=300, show_spinner=False)
+def get_sgb_price(raw_ticker: str):
+    # L1_UPSTOX_MARKS: Upstox-first (SGB -GB stripped in market_marks._norm_symbol)
+    nse_symbol = re.sub(r"-GB$", "", raw_ticker.strip(), flags=re.IGNORECASE)
+    try:
+        from lib.market_marks import ltp_one
+        price, _src = ltp_one(raw_ticker)
+        if price is None:
+            price, _src = ltp_one(nse_symbol)
+        if price is not None and float(price) > 0:
+            return float(price)
+    except Exception:
+        pass
+    price = get_groww_ltp(nse_symbol)
+    if price is not None:
+        return price
+    try:
+        t = yf.Ticker(f"{nse_symbol}.NS")
+        hist = t.history(period="5d")
+        if not hist.empty:
+            return float(hist["Close"].iloc[-1])
+    except Exception:
+        pass
+    return None'''
+
+    if old_sgb in code:
+        code = code.replace(old_sgb, new_sgb, 1)
+    elif "def get_sgb_price(raw_ticker: str):" in code and "L1_UPSTOX_MARKS" not in code:
+        code = code.replace(
+            "# Strip data-entry \"-GB\" suffix; Yahoo lacks most SGB series — Groww has live NSE LTP\n"
+            "    nse_symbol = re.sub(r\"-GB$\", \"\", raw_ticker.strip(), flags=re.IGNORECASE)\n"
+            "    price = get_groww_ltp(nse_symbol)\n",
+            "# L1_UPSTOX_MARKS\n"
+            "    nse_symbol = re.sub(r\"-GB$\", \"\", raw_ticker.strip(), flags=re.IGNORECASE)\n"
+            "    try:\n"
+            "        from lib.market_marks import ltp_one\n"
+            "        price, _src = ltp_one(raw_ticker)\n"
+            "        if price is None:\n"
+            "            price, _src = ltp_one(nse_symbol)\n"
+            "        if price is not None and float(price) > 0:\n"
+            "            return float(price)\n"
+            "    except Exception:\n"
+            "        pass\n"
+            "    price = get_groww_ltp(nse_symbol)\n",
+            1,
+        )
+
+    if '"equities_source": "Groww LTP + Yahoo close"' in code:
+        code = code.replace(
+            '"equities_source": "Groww LTP + Yahoo close"',
+            '"equities_source": "Upstox LTP (token) → Yahoo → Groww"',
+            1,
+        )
+    # caption strings that mention Groww+Yahoo for stocks
+    code = code.replace(
+        "Stocks/Gold ETF: Groww+Yahoo",
+        "Stocks/Gold ETF: Upstox→Yahoo→Groww",
+    )
+    return code
 
 
 def _apply_cash_patches(code: str) -> str:
@@ -218,6 +350,8 @@ try:
         _code = _apply_cash_patches(_load_github_body())
     elif "total_cash" not in _code or "cash_pct" not in _code:
         _code = _apply_cash_patches(_code)
+    # L1: Upstox-first marks (history + CC share lib.market_marks)
+    _code = _apply_l1_upstox_marks(_code)
     _code = _clean(_code)
     if _code is None:
         raise RuntimeError("Command Center body invalid (null bytes or too small)")
