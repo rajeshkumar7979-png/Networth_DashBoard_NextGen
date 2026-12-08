@@ -471,6 +471,80 @@ def write_holdings_change_summary(meta: dict) -> None:
     print(f"Holdings change summary: {by_status} -> {out}")
 
 
+
+def _as_of_key(value) -> str:
+    s = str(value or "").strip()[:10]
+    return s if len(s) >= 7 else ""
+
+
+def _select_holdings_m1(session, code: str, fund_name: str, prior_cache_entry: dict | None):
+    """M1: multi-source ingest + optional TIGZIG; never regress vs prior cache as_of."""
+    holdings, info = ingest_scheme_holdings(session, str(code))
+    info = dict(info or {})
+    try:
+        from lib.tigzig_holdings import lookup_by_fund_name, as_of_key as t_as_of
+
+        t_holdings, t_meta = lookup_by_fund_name(fund_name or "")
+        if t_holdings:
+            t_as = t_as_of((t_meta or {}).get("as_of"))
+            c_as = _as_of_key(info.get("as_of") or info.get("portfolio_date"))
+            if t_as and (not c_as or t_as > c_as or (t_as == c_as and len(t_holdings) > len(holdings or []))):
+                holdings = t_holdings
+                info = dict(t_meta or {})
+                info["m1_winner"] = "tigzig"
+                info["prior_ingest_as_of"] = c_as
+            else:
+                tried = info.get("sources_tried")
+                if not isinstance(tried, list):
+                    tried = []
+                if "tigzig" not in tried:
+                    tried = list(tried) + ["tigzig"]
+                info["sources_tried"] = tried
+                info["tigzig_as_of"] = t_as
+                info["tigzig_match_score"] = (t_meta or {}).get("match_score")
+    except Exception as t_exc:
+        info["tigzig_error"] = f"{type(t_exc).__name__}:{t_exc}"
+
+    new_as = _as_of_key(info.get("as_of") or info.get("portfolio_date"))
+    if prior_cache_entry and isinstance(prior_cache_entry, dict):
+        old_as = _as_of_key(prior_cache_entry.get("as_of"))
+        old_n = len(prior_cache_entry.get("holdings") or [])
+        new_n = len(holdings or [])
+        if not holdings:
+            return (
+                prior_cache_entry.get("holdings") or [],
+                {
+                    **info,
+                    "as_of": prior_cache_entry.get("as_of"),
+                    "source": prior_cache_entry.get("source"),
+                    "m1_kept": "prior_nonempty",
+                },
+            )
+        if old_as and new_as and new_as < old_as:
+            return (
+                prior_cache_entry.get("holdings") or [],
+                {
+                    "as_of": prior_cache_entry.get("as_of"),
+                    "source": prior_cache_entry.get("source"),
+                    "m1_kept": "prior_newer_as_of",
+                    "rejected_as_of": new_as,
+                    "rejected_source": info.get("source"),
+                },
+            )
+        if old_as and new_as and new_as == old_as and old_n and new_n and new_n < max(5, int(old_n * 0.5)):
+            return (
+                prior_cache_entry.get("holdings") or [],
+                {
+                    "as_of": prior_cache_entry.get("as_of"),
+                    "source": prior_cache_entry.get("source"),
+                    "m1_kept": "prior_richer_same_as_of",
+                    "rejected_count": new_n,
+                },
+            )
+    info.setdefault("m1_winner", info.get("source"))
+    return holdings, info
+
+
 def main() -> int:
     print("=== MF holdings refresh ===")
     sheets = load_book_sheets()
@@ -550,6 +624,8 @@ def main() -> int:
                 success += 1
                 print(
                     f"OK {code} {isin} rows={len(holdings)} as_of={as_of} "
+                    f"src={(info or {}).get('source')} "
+                    f"m1={((info or {}).get('m1_kept') or (info or {}).get('m1_winner'))} "
                     f"cmp={prior_cmp.get('comparison_status')}"
                 )
             else:
