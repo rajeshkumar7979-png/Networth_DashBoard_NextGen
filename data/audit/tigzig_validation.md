@@ -1,4 +1,4 @@
-# TIGZIG holdings validation — 2026-12-08T20:39:51Z
+# TIGZIG holdings validation — 2026-12-09T23:34:30Z
 
 - Source: `https://api.tigzig.com/downloads/mf_portfolio_holdings.csv`
 - TIGZIG funds: **24** · rows: **24120**
