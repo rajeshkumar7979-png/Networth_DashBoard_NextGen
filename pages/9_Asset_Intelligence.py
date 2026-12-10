@@ -152,11 +152,10 @@ tape = None
 if str(row.get("Kind")) == "Stocks":
     symbol = str(rec.get("Symbol") or row.get("Key") or "").strip()
     exchange = str(rec.get("Exchange") or "NSE").strip() or "NSE"
-    # Prefer a real ISIN only — never treat trading symbol / Key as ISIN
     isin_raw = str(rec.get("ISIN") or "").strip().upper()
     isin = isin_raw if (len(isin_raw) >= 10 and isin_raw.startswith(("INE", "IN"))) else ""
     if not symbol and isin_raw and len(isin_raw) < 10:
-        symbol = isin_raw  # book sometimes stores ticker in ISIN column
+        symbol = isin_raw
     tape_key = f"ai_tape_{row['Key']}"
     has_token = bool(read_upstox_token())
     if not has_token:
@@ -180,7 +179,6 @@ if str(row.get("Kind")) == "Stocks":
         load_yahoo = st.button(f"Yahoo fallback ({yahoo_ticker(symbol, exchange)})", key=tape_key)
     if load_upstox:
         with st.spinner("Fetching Upstox quote, ratios, statements, corp-actions and news…"):
-            # CRITICAL: pass symbol so ISIN-less lines (ALANKIT) resolve via NSE map
             st.session_state[tape_key + "_data"] = _upstox_tape(isin, exchange, symbol)
     if load_yahoo:
         with st.spinner(f"Fetching {yahoo_ticker(symbol, exchange)}…"):
@@ -215,9 +213,15 @@ pack = build_asset_pack(
     tape=tape if isinstance(tape, dict) else None,
     session_holdings=st.session_state.get("mf_holdings_for_health"),
 )
+out_key = f"ai_pack_out_{pack.key}"
+_ai_ass = None
+_stored_pre = st.session_state.get(out_key)
+if _stored_pre is not None and getattr(_stored_pre, "status", "") == "ok":
+    _ai_ass = getattr(_stored_pre, "assessment", None)
+
 stock_board = str(row.get("Kind")) == "Stocks" and isinstance(tape, dict) and tape.get("ok")
 if stock_board:
-    render_stock_board(st, pack, tape, rec)
+    render_stock_board(st, pack, tape, rec, ai_assessment=_ai_ass)
 else:
     st.markdown(section_header_html(pack.name or "Instrument", pack.kind), unsafe_allow_html=True)
     st.markdown(
@@ -246,7 +250,7 @@ else:
         if pack.gaps:
             st.dataframe(_flag_frame(pack.gaps), hide_index=True, use_container_width=True)
 
-st.markdown(section_header_html("AI reading of this pack", "opt-in · never on load"), unsafe_allow_html=True)
+st.markdown(section_header_html("AI dossier reading", "opt-in · never on load · embeds into Investor Intelligence"), unsafe_allow_html=True)
 try:
     ai_cfg = load_ai_config()
     ai_ready = provider_is_configured(ai_cfg)
@@ -254,7 +258,6 @@ except Exception:
     ai_cfg = None
     ai_ready = False
 run_ai = st.button("Interpret this Asset Intelligence pack", key=f"ai_pack_{pack.key}")
-out_key = f"ai_pack_out_{pack.key}"
 if run_ai:
     if pack.brief is None:
         st.warning("No instrument brief could be built. Open Command Center first.")
@@ -262,7 +265,7 @@ if run_ai:
         store = st.session_state.setdefault("asset_intel_ai_hour", {})
         ck = "|".join(
             (
-                "asset-intel-v5",
+                "asset-intel-v6",
                 pack.key,
                 str((tape or {}).get("retrieved_at") or ""),
                 str(getattr(ai_cfg, "provider", "") or ""),
@@ -276,7 +279,8 @@ if run_ai:
             question = (
                 pack_prompt_extras(pack)
                 + _upstox_prompt(tape)
-                + "\nRestate the verified figures. Do not recommend adding, selling, or rebalancing."
+                + "\nWrite a senior-analyst dossier: Position · Fundamentals · Events · Sentiment · Uncertainty · Bottom line. "
+                "Restate only verified figures. Do not recommend adding, selling, or rebalancing."
             )
             with st.spinner("AI is reading the Asset Intelligence pack…"):
                 out = intel_ai.run_ai_research(
@@ -288,10 +292,16 @@ if run_ai:
             if str(getattr(out, "status", "") or "") == "ok":
                 store[ck] = {"ts": time.time(), "out": out}
         st.session_state[out_key] = out
+        st.rerun()
+
 stored = st.session_state.get(out_key)
-if stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
+if stock_board and stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
+    st.caption("AI reading is embedded in Investor Intelligence above. Decision-support only. Not an order.")
+elif stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
     ass = stored.assessment
-    st.markdown(caption(str(getattr(ass, "overall_assessment", "") or "")), unsafe_allow_html=True)
+    overall = str(getattr(ass, "overall_assessment", "") or "")
+    if overall:
+        st.markdown(caption(overall), unsafe_allow_html=True)
     for finding in (getattr(ass, "findings", None) or [])[:8]:
         st.markdown(caption("· " + str(getattr(finding, "text", finding))), unsafe_allow_html=True)
     st.markdown(caption("Decision-support only. Not an order."), unsafe_allow_html=True)
