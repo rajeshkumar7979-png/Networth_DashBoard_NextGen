@@ -111,30 +111,122 @@ def _instrument_index(kind, isin, symbol, name, scheme_code=None):
     )
 
 
-def _scheme_code(rec, session_holdings):
+def _cache_node_holdings(cache, scheme):
+    """Holdings cache nodes are either a list or {holdings: [...] }."""
+    if scheme is None or not isinstance(cache, dict):
+        return [], None
+    node = None
+    try:
+        node = cache.get(str(int(scheme)))
+    except (TypeError, ValueError):
+        node = None
+    if node is None:
+        node = cache.get(str(scheme))
+    if isinstance(node, list):
+        return node, None
+    if isinstance(node, dict):
+        return (node.get("holdings") or []), (node.get("fund_name") or node.get("name") or None)
+    return [], None
+
+
+def _family_scheme_index(session_holdings, books):
+    """Map scheme_code -> {Fund, Owner} for the family's own MF rows."""
+    out = {}
+    for holding in session_holdings or []:
+        scheme = holding.get("Scheme Code")
+        if scheme is None:
+            continue
+        try:
+            key = str(int(scheme))
+        except (TypeError, ValueError):
+            key = str(scheme).strip()
+        if not key:
+            continue
+        out[key] = {
+            "Fund": _text(holding.get("Fund Name") or scheme),
+            "Owner": holding.get("Owner") or holding.get("Member") or "",
+        }
+    mf = (books or {}).get("mf") if isinstance(books, dict) else None
+    if mf is not None and not getattr(mf, "empty", True):
+        for _, row in mf.iterrows():
+            scheme = row.get("Scheme Code")
+            if scheme is None or (isinstance(scheme, float) and scheme != scheme):
+                continue
+            try:
+                key = str(int(scheme))
+            except (TypeError, ValueError):
+                key = str(scheme).strip()
+            if not key or key in out:
+                continue
+            out[key] = {
+                "Fund": _text(row.get("Fund Name") or row.get("Name") or scheme),
+                "Owner": _text(row.get("Member") or row.get("Owner") or ""),
+            }
+    return out
+
+
+def _resolve_stock_isin(isin, symbol, tape):
+    """Prefer book ISIN; else tape-resolved ISIN; else NSE map from trading symbol."""
+    code = _text(isin).upper()
+    if code.startswith("INE") or (len(code) >= 12 and code[:2] in {"IN", "US"}):
+        return code
+    tape_isin = _text((tape or {}).get("isin")).upper()
+    if tape_isin.startswith("INE") or (len(tape_isin) >= 12 and tape_isin[:2] in {"IN", "US"}):
+        return tape_isin
+    sym = _text(symbol)
+    if not sym:
+        return code
+    try:
+        from lib.upstox_tape import resolve_isin_and_key
+        resolved, _key = resolve_isin_and_key(isin="", symbol=sym, exchange="NSE")
+        if resolved:
+            return _text(resolved).upper()
+    except Exception:
+        pass
+    return code
+
+
+def _scheme_code(rec, session_holdings, books=None):
     isin = _text((rec or {}).get("ISIN"))
-    name = _text((rec or {}).get("Fund Name"))
+    name = _text((rec or {}).get("Fund Name") or (rec or {}).get("Name"))
     for row in session_holdings or []:
         code = row.get("Scheme Code")
-        if not code:
+        if code is None or code == "":
             continue
         if isin and _text(row.get("ISIN")) == isin:
             return code
         if name and _text(row.get("Fund Name")) == name:
             return code
-    return (rec or {}).get("Scheme Code")
+    direct = (rec or {}).get("Scheme Code")
+    if direct is not None and str(direct).strip():
+        return direct
+    mf = (books or {}).get("mf") if isinstance(books, dict) else None
+    if mf is not None and not getattr(mf, "empty", True):
+        for _, row in mf.iterrows():
+            code = row.get("Scheme Code")
+            if code is None or (isinstance(code, float) and code != code):
+                continue
+            if isin and _text(row.get("ISIN")) == isin:
+                return code
+            if name and _text(row.get("Fund Name") or row.get("Name")) == name:
+                return code
+    return None
 
 
 def _mf_lookthrough(scheme_code):
     if scheme_code is None:
         return [], None
     cache = load_holdings_cache()
-    try:
-        raw = cache.get(str(int(scheme_code))) or cache.get(str(scheme_code)) or []
-    except (TypeError, ValueError):
-        raw = cache.get(str(scheme_code)) or []
+    raw, _fund = _cache_node_holdings(cache, scheme_code)
     cleaned, _ = _normalize_holdings(raw if isinstance(raw, list) else [])
     as_of = None
+    node = None
+    try:
+        node = cache.get(str(int(scheme_code)))
+    except (TypeError, ValueError):
+        node = cache.get(str(scheme_code))
+    if isinstance(node, dict):
+        as_of = node.get("as_of") or node.get("as_of_date")
     for item in cleaned:
         as_of = item.get("as_of") or item.get("as_of_date") or as_of
     top = sorted(cleaned, key=lambda c: -(_finite(c.get("weight")) or 0))[:10]
@@ -149,34 +241,34 @@ def _mf_lookthrough(scheme_code):
     return rows, as_of
 
 
-def _family_overlap(isin, session_holdings):
+def _family_overlap(isin, session_holdings, books=None):
+    """Funds in the family book whose disclosed holdings include this equity ISIN."""
     code = _text(isin).upper()
     if not code:
         return []
     cache = load_holdings_cache()
+    family = _family_scheme_index(session_holdings, books)
+    schemes = list(family.keys()) if family else list(cache.keys())
     out = []
     seen = set()
-    for holding in session_holdings or []:
-        scheme = holding.get("Scheme Code")
-        if scheme is None:
-            continue
-        try:
-            raw = cache.get(str(int(scheme))) or cache.get(str(scheme)) or []
-        except (TypeError, ValueError):
-            raw = cache.get(str(scheme)) or []
+    for scheme in schemes:
+        raw, fund_name = _cache_node_holdings(cache, scheme)
         cleaned, _ = _normalize_holdings(raw if isinstance(raw, list) else [])
         hit = next((x for x in cleaned if _text(x.get("isin")).upper() == code), None)
         if not hit:
             continue
-        fund = _text(holding.get("Fund Name") or scheme)
-        key = (fund, _text(holding.get("Owner")))
+        meta = family.get(str(scheme)) or family.get(str(scheme).lstrip("0")) or {}
+        fund = _text(meta.get("Fund") or fund_name or scheme)
+        owner = meta.get("Owner") or ""
+        key = (fund, owner)
         if key in seen:
             continue
         seen.add(key)
         out.append({
             "Fund": fund,
-            "Owner": holding.get("Owner") or "",
+            "Owner": owner,
             "Weight %": _finite(hit.get("weight")),
+            "Scheme Code": str(scheme),
         })
     return out
 
@@ -262,6 +354,21 @@ def build_asset_pack(
     current = rec.get("Current Value") if rec.get("Current Value") is not None else row.get("Current Value")
     invested = rec.get("Invested") if rec.get("Invested") is not None else row.get("Invested")
     total_assets = assets.get("total_assets") if isinstance(assets, dict) else None
+    if total_assets is None and isinstance(books, dict):
+        total = 0.0
+        any_val = False
+        for book in books.values():
+            if book is None or getattr(book, "empty", True):
+                continue
+            if "Current Value" not in getattr(book, "columns", []):
+                continue
+            for v in book["Current Value"].tolist():
+                n = _finite(v)
+                if n is not None:
+                    total += n
+                    any_val = True
+        if any_val and total > 0:
+            total_assets = total
     weight = _concentration(current, total_assets)
     green, red, watch, gaps = [], [], [], []
     parameters = []
@@ -270,7 +377,7 @@ def build_asset_pack(
         freshness.append("Command Center as-of %s" % assets.get("as_of"))
     lookthrough = []
     family_overlap = []
-    scheme_code = _scheme_code(rec, session_holdings) if kind == "MF" else None
+    scheme_code = _scheme_code(rec, session_holdings, books=books) if kind == "MF" else None
     tape_ok = False
     if kind == "Stocks":
         tape_rows = _tape_rows(tape)
@@ -292,9 +399,12 @@ def build_asset_pack(
                 "Upstox tape is not loaded. Click Load Upstox tape. Yahoo is only the fallback.",
                 "upstox-tape",
             )
-        family_overlap = _family_overlap(isin, session_holdings)
+        isin = _resolve_stock_isin(isin, symbol, tape)
+        family_overlap = _family_overlap(isin, session_holdings, books=books)
         if family_overlap:
             _add(watch, "watch", "MF overlap", "%d family fund-row(s) also disclose this ISIN." % len(family_overlap), "mf-holdings-cache")
+        elif not isin:
+            _add(gaps, "gap", "MF overlap", "No ISIN resolved for this line — cannot match MF holdings cache.", "mf-holdings-cache")
         else:
             _add(gaps, "gap", "MF overlap", "No family fund in the holdings cache discloses this ISIN.", "mf-holdings-cache")
     elif kind == "MF":
@@ -323,7 +433,7 @@ def build_asset_pack(
             _add(gaps, "gap", "Look-through", "No disclosed holdings in the committed cache for this scheme.", "mf-holdings-cache")
         shared = 0
         for item in lookthrough[:5]:
-            others = _family_overlap(item.get("ISIN"), session_holdings)
+            others = _family_overlap(item.get("ISIN"), session_holdings, books=books)
             shared += max(0, len(others) - 1)
         if shared:
             _add(watch, "watch", "Family-fund overlap", "Top disclosed names also appear in %d other family fund-row(s)." % shared, "mf-holdings-cache")
