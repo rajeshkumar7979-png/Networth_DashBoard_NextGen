@@ -122,21 +122,35 @@ def _ai_block(ai_assessment):
         parts.append("<div class='ni-ai-overall'>%s</div>" % html.escape(overall))
     if findings:
         parts.append("<div class='ni-ai-grid'>")
-        for f in findings:
+        labels = (
+            "Position", "Fundamentals", "Events", "Sentiment", "Uncertainty",
+            "Bottom line", "Valuation", "Ownership", "Technical", "Risk",
+        )
+        for i, f in enumerate(findings):
             text = str(getattr(f, "text", f) or "").strip()
             if not text:
                 continue
-            title, body = text, ""
-            if ". " in text[:80]:
-                title, body = text.split(". ", 1)
-            elif ": " in text[:60]:
-                title, body = text.split(": ", 1)
-            else:
-                body = text
-                title = "Point"
+            title, body = "", text
+            low = text.lower()
+            for lab in labels:
+                if low.startswith(lab.lower()):
+                    title = lab
+                    rest = text[len(lab):].lstrip(" :.-")
+                    body = rest or text
+                    break
+            if not title:
+                if ". " in text[:90]:
+                    title, body = text.split(". ", 1)
+                elif ": " in text[:70]:
+                    title, body = text.split(": ", 1)
+                else:
+                    title = labels[min(i, len(labels) - 1)]
+                    body = text
+            if any(x in body.lower() for x in ("load full upstox", "load the upstox", "click load")):
+                continue
             parts.append(
                 "<div class='ni-ai-card'><div class='ni-ai-title'>%s</div><div class='ni-ai-body'>%s</div></div>"
-                % (html.escape(title[:80]), html.escape(body or text))
+                % (html.escape(title[:48]), html.escape(body))
             )
         parts.append("</div>")
     parts.append("<div class='ni-ai-foot'>Decision-support only. Not an order. Cite only verified tape rows.</div>")
@@ -317,19 +331,16 @@ def render_stock_board(st, pack, tape, rec, ai_assessment=None):
         st.caption("No family fund in the holdings cache discloses this ISIN.")
 
     st.markdown("<div class='ni-sec'>News & developments</div>", unsafe_allow_html=True)
-    if tape.get("news"):
-        st.dataframe(pd.DataFrame(tape["news"]), hide_index=True, use_container_width=True)
-    else:
-        st.caption("No instrument news in the last 7 days on this tape.")
-    if pack.developments:
-        st.dataframe(pd.DataFrame(pack.developments), hide_index=True, use_container_width=True)
-
-    st.markdown("<div class='ni-sec'>Deterministic summary</div>", unsafe_allow_html=True)
-    st.markdown(
-        "<div class='ni-verdict %s'>%s</div>" % (tone_cls, html.escape(reading)),
-        unsafe_allow_html=True,
-    )
-    st.caption("Computed from the rows above. A provider failure does not remove it.")
+    news_rows = tape.get("news") or []
+    dev_rows = pack.developments or []
+    if news_rows:
+        st.dataframe(pd.DataFrame(news_rows), hide_index=True, use_container_width=True)
+    if dev_rows:
+        st.dataframe(pd.DataFrame(dev_rows), hide_index=True, use_container_width=True)
+    if not news_rows and not dev_rows:
+        st.caption("No instrument news or mapped developments on this tape.")
 
     if ai_assessment is not None:
         st.markdown(_ai_block(ai_assessment), unsafe_allow_html=True)
+    else:
+        st.caption("Optional AI dossier reading: use the button below. Rule band above is the deterministic summary.")
