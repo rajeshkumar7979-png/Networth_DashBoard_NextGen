@@ -265,7 +265,7 @@ if run_ai:
         store = st.session_state.setdefault("asset_intel_ai_hour", {})
         ck = "|".join(
             (
-                "asset-intel-v6",
+                "asset-intel-v7",
                 pack.key,
                 str((tape or {}).get("retrieved_at") or ""),
                 str(getattr(ai_cfg, "provider", "") or ""),
@@ -279,8 +279,13 @@ if run_ai:
             question = (
                 pack_prompt_extras(pack)
                 + _upstox_prompt(tape)
-                + "\nWrite a senior-analyst dossier: Position · Fundamentals · Events · Sentiment · Uncertainty · Bottom line. "
-                "Restate only verified figures. Do not recommend adding, selling, or rebalancing."
+                + "\nWrite a senior-analyst dossier ONLY about this single instrument (%s / %s). "
+                "Structure findings with explicit labels: Position, Fundamentals, Events, Sentiment, Uncertainty, Bottom line. "
+                "Each finding must start with one of those labels. "
+                "Cite only verified parameters and Upstox rows for THIS instrument. "
+                "Do not list other family holdings, other schemes, or mutual-fund NAVs unless this line is that scheme. "
+                "Do not invent PE, targets, or catalysts. Do not recommend buy/sell/rebalance."
+                % (pack.symbol or pack.name or "instrument", pack.kind or "")
             )
             with st.spinner("AI is reading the Asset Intelligence pack…"):
                 out = intel_ai.run_ai_research(
