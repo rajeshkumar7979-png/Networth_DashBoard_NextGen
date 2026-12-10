@@ -1,8 +1,15 @@
-"""Opt-in Upstox market tape. Analytics token only. No holdings call."""
+"""Opt-in Upstox market + fundamentals tape for Asset Intelligence.
+
+Analytics / access token only. No holdings or order APIs.
+Fetches quote, key ratios, candles, income (yearly+quarterly),
+balance sheet, cash flow, shareholding, corporate actions, and
+instrument-key news. Missing sections stay missing — never filled with zero.
+"""
 from __future__ import annotations
 
 import os
 from datetime import datetime, timedelta, timezone
+from typing import Any, Dict, List, Optional, Tuple
 
 import pandas as pd
 
@@ -11,7 +18,6 @@ from lib.company_tape import rsi_wilder, sma
 SOURCE = "Upstox Analytics token"
 BASE = "https://api.upstox.com/v2"
 
-# Sections expected for a full investor board. Missing ones stay visible as gaps.
 CRITICAL_SECTIONS = ("quote", "ratios")
 OPTIONAL_SECTIONS = ("candles", "statements", "shareholding", "actions", "news")
 
@@ -40,6 +46,7 @@ def instrument_key(isin: str, exchange: str = "NSE") -> str:
 def read_upstox_token() -> str:
     try:
         import streamlit as st
+
         secrets = st.secrets
         for path in (("upstox", "ACCESS_TOKEN"), ("upstox", "ANALYTICS_TOKEN"), ("UPSTOX_ACCESS_TOKEN",)):
             cur = secrets
@@ -56,6 +63,38 @@ def read_upstox_token() -> str:
     return str(os.environ.get("UPSTOX_ACCESS_TOKEN") or "").strip()
 
 
+def resolve_isin_and_key(
+    isin: str = "",
+    symbol: str = "",
+    exchange: str = "NSE",
+) -> Tuple[str, str]:
+    """Prefer book ISIN; else map trading symbol → instrument_key → ISIN."""
+    code = str(isin or "").strip().upper()
+    if code.startswith("INE") or (len(code) >= 12 and code[:2] in {"IN", "US"}):
+        key = instrument_key(code, exchange)
+        if key:
+            return code, key
+    # Symbol path via NSE instrument master (same map as LTP)
+    try:
+        from lib.market_marks import _load_nse_eq_map, _norm_symbol
+
+        sym = _norm_symbol(symbol)
+        eq_map = _load_nse_eq_map()
+        key = str(eq_map.get(sym) or "").strip()
+        if key and "|" in key:
+            resolved = key.split("|", 1)[1].strip().upper()
+            if resolved:
+                return resolved, key
+        # ISIN may already be in map under ISIN:
+        if code and f"ISIN:{code}" in eq_map:
+            return code, str(eq_map[f"ISIN:{code}"])
+    except Exception:
+        pass
+    if code and len(code) >= 10:
+        return code, instrument_key(code, exchange)
+    return "", ""
+
+
 def _latest(history):
     if not history or not isinstance(history[0], dict):
         return None, None
@@ -63,7 +102,6 @@ def _latest(history):
 
 
 def _payload_status(payload) -> str:
-    """ok | empty | error — distinguish transport failure from genuine empty."""
     if payload is None:
         return "error"
     if not isinstance(payload, dict):
@@ -72,9 +110,120 @@ def _payload_status(payload) -> str:
         return "error"
     data = payload.get("data")
     if data in (None, {}, [], ""):
-        # Empty data with no status is treated as empty, not success.
         return "empty"
     return "ok"
+
+
+def _detail_map(item: dict) -> Dict[str, str]:
+    out: Dict[str, str] = {}
+    for d in item.get("event_details") or []:
+        if isinstance(d, dict) and d.get("name"):
+            out[str(d["name"]).strip().lower()] = str(d.get("value") or "").strip()
+    return out
+
+
+def _parse_actions(actions) -> List[dict]:
+    action_body = (actions or {}).get("data") if isinstance(actions, dict) else None
+    action_list = (
+        action_body
+        if isinstance(action_body, list)
+        else (action_body or {}).get("corporate_actions")
+        if isinstance(action_body, dict)
+        else []
+    )
+    rows = []
+    for item in action_list or []:
+        if not isinstance(item, dict):
+            continue
+        details = _detail_map(item)
+        name = str(item.get("name") or item.get("type") or "").strip()
+        ex = (
+            item.get("expiry_date")
+            or item.get("ex_date")
+            or item.get("date")
+            or details.get("ex dividend date")
+            or details.get("ex-date")
+            or details.get("record date")
+            or ""
+        )
+        amount = item.get("amount")
+        ratio = item.get("ratio")
+        detail_bits = []
+        if amount not in (None, ""):
+            detail_bits.append(str(amount))
+        if ratio not in (None, ""):
+            detail_bits.append(f"ratio {ratio}")
+        for k in ("dividend type", "details", "announcement date"):
+            if details.get(k):
+                detail_bits.append(f"{k}: {details[k]}")
+        if not name and not ex:
+            continue
+        rows.append(
+            {
+                "Action": name,
+                "Ex date": str(ex),
+                "Detail": "; ".join(detail_bits)[:200],
+            }
+        )
+    return rows[:12]
+
+
+def _parse_news(news) -> List[dict]:
+    news_body = (news or {}).get("data") if isinstance(news, dict) else None
+    items: List[Any] = []
+    if isinstance(news_body, list):
+        items = news_body
+    elif isinstance(news_body, dict):
+        for value in news_body.values():
+            if isinstance(value, list):
+                items.extend(value)
+            elif isinstance(value, dict) and (value.get("title") or value.get("headline")):
+                items.append(value)
+    rows = []
+    for item in items[:8]:
+        if not isinstance(item, dict):
+            continue
+        title = item.get("title") or item.get("headline") or ""
+        if not title:
+            continue
+        published = item.get("published_at") or item.get("publishedAt") or item.get("timestamp") or ""
+        if isinstance(published, (int, float)) and published > 1e11:
+            try:
+                published = datetime.fromtimestamp(published / 1000.0, tz=timezone.utc).strftime("%Y-%m-%d")
+            except Exception:
+                published = str(published)
+        rows.append(
+            {
+                "Headline": title,
+                "Published": str(published),
+                "Link": item.get("url") or item.get("link") or item.get("article_url") or "",
+            }
+        )
+    return rows
+
+
+def _parse_statements(*payloads) -> List[dict]:
+    statements = []
+    for payload, key, title in payloads:
+        body = (payload or {}).get("data") if isinstance(payload, dict) else None
+        if not isinstance(body, dict):
+            continue
+        for block in body.get(key) or []:
+            if not isinstance(block, dict):
+                continue
+            value, period = _latest(block.get("history") or [])
+            if value is None:
+                continue
+            statements.append(
+                {
+                    "Statement": title,
+                    "Line": str(block.get("category") or "").replace("_", " ").title(),
+                    "Latest": value,
+                    "Period": period or "",
+                    "Unit": body.get("units_in") or "crore",
+                }
+            )
+    return statements
 
 
 def tape_from_payloads(
@@ -84,11 +233,13 @@ def tape_from_payloads(
     candles=None,
     retrieved_at=None,
     income=None,
+    income_q=None,
     cash_flow=None,
     balance=None,
     holdings=None,
     actions=None,
     news=None,
+    symbol="",
 ):
     quote_rows = []
     ratio_rows = []
@@ -120,7 +271,7 @@ def tape_from_payloads(
         "ROCE": "ROCE",
         "EV/EBITDA": "EV / EBITDA",
     }
-    for item in ((ratios or {}).get("data") or []):
+    for item in (ratios or {}).get("data") or []:
         if not isinstance(item, dict):
             continue
         label = labels.get(str(item.get("name") or "").strip())
@@ -145,81 +296,46 @@ def tape_from_payloads(
         add(tech_rows, "52-week high", _finite(series.iloc[-252:].max()))
         add(tech_rows, "52-week low", _finite(series.iloc[-252:].min()))
 
-    statements = []
-    for payload, key, title in (
-        (income, "income_statement", "Income"),
+    statements = _parse_statements(
+        (income, "income_statement", "Income (Y)"),
+        (income_q, "income_statement", "Income (Q)"),
         (cash_flow, "cash_flow", "Cash flow"),
         (balance, "balance_sheet", "Balance sheet"),
-    ):
-        body = (payload or {}).get("data") if isinstance(payload, dict) else None
-        if not isinstance(body, dict):
-            continue
-        for block in body.get(key) or []:
-            if not isinstance(block, dict):
-                continue
-            value, period = _latest(block.get("history") or [])
-            if value is None:
-                continue
-            statements.append({
-                "Statement": title,
-                "Line": str(block.get("category") or "").replace("_", " ").title(),
-                "Latest": value,
-                "Period": period or "",
-                "Unit": body.get("units_in") or "crore",
-            })
+    )
 
     shareholding = []
     hold_body = (holdings or {}).get("data") if isinstance(holdings, dict) else None
-    hold_rows = hold_body if isinstance(hold_body, list) else (hold_body or {}).get("share_holdings") if isinstance(hold_body, dict) else []
+    hold_rows = (
+        hold_body
+        if isinstance(hold_body, list)
+        else (hold_body or {}).get("share_holdings")
+        if isinstance(hold_body, dict)
+        else []
+    )
     for item in hold_rows or []:
         if not isinstance(item, dict):
             continue
         value, period = _latest(item.get("history") or [])
-        shareholding.append({
-            "Holder": str(item.get("category") or item.get("name") or "").replace("_", " ").title(),
-            "Percent": value if value is not None else item.get("percentage"),
-            "Period": period or "",
-        })
+        shareholding.append(
+            {
+                "Holder": str(item.get("category") or item.get("name") or "").replace("_", " ").title(),
+                "Percent": value if value is not None else item.get("percentage"),
+                "Period": period or "",
+            }
+        )
 
-    action_rows = []
-    action_body = (actions or {}).get("data") if isinstance(actions, dict) else None
-    action_list = action_body if isinstance(action_body, list) else (action_body or {}).get("corporate_actions") if isinstance(action_body, dict) else []
-    for item in (action_list or [])[:8]:
-        if isinstance(item, dict):
-            action_rows.append({
-                "Action": item.get("type") or item.get("name") or "",
-                "Ex date": item.get("ex_date") or item.get("date") or "",
-                "Detail": item.get("amount") or item.get("ratio") or "",
-            })
-
-    news_rows = []
-    news_body = (news or {}).get("data") if isinstance(news, dict) else None
-    items = news_body if isinstance(news_body, list) else []
-    if isinstance(news_body, dict):
-        for value in news_body.values():
-            if isinstance(value, list):
-                items.extend(value)
-    for item in items[:6]:
-        if isinstance(item, dict) and (item.get("title") or item.get("headline")):
-            news_rows.append({
-                "Headline": item.get("title") or item.get("headline"),
-                "Published": item.get("published_at") or "",
-                "Link": item.get("url") or item.get("link") or "",
-            })
+    action_rows = _parse_actions(actions)
+    news_rows = _parse_news(news)
 
     section_status = {
         "quote": "ok" if quote_rows else _payload_status(quote),
         "ratios": "ok" if ratio_rows else _payload_status(ratios),
         "candles": "ok" if tech_rows else _payload_status(candles),
-        "statements": "ok" if statements else (
-            "ok" if any(_payload_status(p) == "ok" for p in (income, cash_flow, balance))
-            and statements else _payload_status(income or cash_flow or balance)
-        ),
+        "statements": "ok" if statements else _payload_status(income or income_q or cash_flow or balance),
         "shareholding": "ok" if shareholding else _payload_status(holdings),
         "actions": "ok" if action_rows else _payload_status(actions),
         "news": "ok" if news_rows else _payload_status(news),
     }
-    # Prefer empty over error when we simply have no parsed rows from a 200 body.
     for key, has_rows in (
         ("quote", bool(quote_rows)),
         ("ratios", bool(ratio_rows)),
@@ -246,18 +362,18 @@ def tape_from_payloads(
         completeness = "empty"
 
     funda_rows = quote_rows + ratio_rows
-    tech_all = [{"label": "Last price", "value": last, "sub": "Upstox"}] + tech_rows if last is not None else tech_rows
+    tech_all = ([{"label": "Last price", "value": last, "sub": "Upstox"}] + tech_rows) if last is not None else tech_rows
 
     error = None
     if completeness == "empty":
-        error = "Upstox returned no usable fields for this ISIN."
+        error = "Upstox returned no usable fields for this instrument (ISIN/symbol)."
     elif completeness == "partial":
         error = (
-            "Upstox partial load — sections present: "
+            "Upstox partial load — present: "
             + ", ".join(loaded)
             + "; missing/failed: "
             + ", ".join(missing)
-            + ". Do not treat this as a full verified board."
+            + ". Missing is not zero."
         )
 
     return {
@@ -268,8 +384,9 @@ def tape_from_payloads(
         "sections_loaded": loaded,
         "sections_missing": missing,
         "source": SOURCE,
-        "ticker": isin,
-        "name": str(node.get("symbol") or ""),
+        "ticker": isin or symbol,
+        "isin": isin,
+        "name": str(node.get("symbol") or symbol or ""),
         "retrieved_at": retrieved_at,
         "history": history,
         "fundamentals": {"rows": funda_rows, "source": SOURCE},
@@ -282,26 +399,33 @@ def tape_from_payloads(
     }
 
 
-def fetch_upstox_equity(isin: str, exchange: str = "NSE") -> dict:
+def fetch_upstox_equity(
+    isin: str = "",
+    exchange: str = "NSE",
+    symbol: str = "",
+) -> dict:
     token = read_upstox_token()
-    key = instrument_key(isin, exchange)
     retrieved = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     if not token:
         return {
             "ok": False,
             "completeness": "empty",
             "source": SOURCE,
-            "error": "Analytics token is not in Streamlit secrets.",
+            "error": "Upstox token is not in Streamlit secrets (UPSTOX_ACCESS_TOKEN / upstox.ACCESS_TOKEN).",
             "retrieved_at": retrieved,
             "sections": {},
             "section_status": {},
         }
+    code, key = resolve_isin_and_key(isin=isin, symbol=symbol, exchange=exchange)
     if not key:
         return {
             "ok": False,
             "completeness": "empty",
             "source": SOURCE,
-            "error": "This line has no ISIN, so Upstox cannot be queried.",
+            "error": (
+                "Could not resolve an Upstox instrument key. "
+                "Need a valid ISIN on the book line or a known NSE trading symbol."
+            ),
             "retrieved_at": retrieved,
             "sections": {},
             "section_status": {},
@@ -313,13 +437,12 @@ def fetch_upstox_equity(isin: str, exchange: str = "NSE") -> dict:
         "Authorization": "Bearer " + token,
         "User-Agent": "NorthlineFamilyDesk/1.0",
     }
-    code = isin.strip().upper()
     to_date = datetime.now(timezone.utc).date()
     from_date = to_date - timedelta(days=400)
 
     def get(url, params=None):
         try:
-            response = requests.get(url, headers=headers, params=params, timeout=20)
+            response = requests.get(url, headers=headers, params=params, timeout=25)
             if response.status_code != 200:
                 return {"data": None, "_http_error": response.status_code}
             body = response.json()
@@ -331,7 +454,7 @@ def fetch_upstox_equity(isin: str, exchange: str = "NSE") -> dict:
 
     root = BASE + "/fundamentals/" + code
     return tape_from_payloads(
-        isin,
+        code,
         quote=get(BASE + "/market-quote/quotes", {"instrument_key": key}),
         ratios=get(root + "/key-ratios"),
         candles=get(
@@ -344,10 +467,15 @@ def fetch_upstox_equity(isin: str, exchange: str = "NSE") -> dict:
             + from_date.isoformat()
         ),
         income=get(root + "/income-statement", {"type": "consolidated", "time_period": "yearly"}),
+        income_q=get(root + "/income-statement", {"type": "consolidated", "time_period": "quarterly"}),
         cash_flow=get(root + "/cash-flow", {"type": "consolidated"}),
         balance=get(root + "/balance-sheet", {"type": "consolidated"}),
         holdings=get(root + "/share-holdings"),
         actions=get(root + "/corporate-actions"),
-        news=get(BASE + "/news", {"category": "instrument_keys", "instrument_keys": key, "page_size": 5}),
+        news=get(
+            BASE + "/news",
+            {"category": "instrument_keys", "instrument_keys": key, "page_size": 8},
+        ),
         retrieved_at=retrieved,
+        symbol=symbol,
     )
