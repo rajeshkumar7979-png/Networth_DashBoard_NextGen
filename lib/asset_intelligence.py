@@ -248,7 +248,9 @@ def _family_overlap(isin, session_holdings, books=None):
         return []
     cache = load_holdings_cache()
     family = _family_scheme_index(session_holdings, books)
-    schemes = list(family.keys()) if family else list(cache.keys())
+    if not family:
+        return []
+    schemes = list(family.keys())
     out = []
     seen = set()
     for scheme in schemes:
