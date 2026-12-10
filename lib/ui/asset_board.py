@@ -46,12 +46,17 @@ def _weight(pack):
 
 
 def _verdict(pack, tape):
+    # pack.red comes from metric_tone on loaded ratios — preferred hard signal
+    if pack.red:
+        return "RED", "Rule band: elevated on loaded inputs. Not a sell."
     pe = _num(_row(tape, "Trailing P/E"))
     sector = _num(_row(tape, "Trailing P/E sector"))
-    premium = pe / sector if pe and sector else None
-    if pack.red or (premium and premium >= 2):
-        return "RED", "Rule band: elevated on loaded inputs. Not a sell."
-    if pack.watch or (premium and premium >= 1.3):
+    # Upstox sector_value is a broad sector benchmark, not a curated peer median.
+    # Never treat it as a hard RED by itself — only soft watch.
+    premium = pe / sector if pe and sector and sector > 0 else None
+    if pack.watch or (premium and premium >= 1.5):
+        if premium and premium >= 1.5:
+            return "AMBER", "Rule band: watch — P/E elevated vs Upstox sector benchmark (not peer-median). Not an order."
         return "AMBER", "Rule band: watch. Not an order."
     return "GREEN", "Rule band: no elevated input. Not a buy."
 
@@ -91,7 +96,7 @@ def _reading(pack, tape, rec):
         )
     bits = [
         "%s is %s of published family assets." % (pack.symbol or pack.name, weight),
-        "Trailing P/E is %s against a sector %s." % (pe, sector),
+        "Trailing P/E is %s against Upstox sector benchmark %s (not a peer median)." % (pe, sector),
     ]
     if profit:
         bits.append(
@@ -167,7 +172,7 @@ def render_stock_board(st, pack, tape, rec, ai_assessment=None):
     sector = _row(tape, "Trailing P/E sector")
     premium = ""
     if _num(pe) and _num(sector):
-        premium = "%.1fx sector" % (_num(pe) / _num(sector))
+        premium = "%.1fx Upstox sector" % (_num(pe) / _num(sector))
     completeness = str(tape.get("completeness") or "unknown").upper()
     loaded = tape.get("sections_loaded") or []
     missing = tape.get("sections_missing") or []
@@ -331,8 +336,8 @@ def render_stock_board(st, pack, tape, rec, ai_assessment=None):
         st.caption("No family fund in the holdings cache discloses this ISIN.")
 
     st.markdown("<div class='ni-sec'>News & developments</div>", unsafe_allow_html=True)
-    news_rows = tape.get("news") or []
-    dev_rows = pack.developments or []
+    news_rows = [r for r in (tape.get("news") or []) if isinstance(r, dict) and any(r.values())]
+    dev_rows = [r for r in (pack.developments or []) if isinstance(r, dict) and any(r.values())]
     if news_rows:
         st.dataframe(pd.DataFrame(news_rows), hide_index=True, use_container_width=True)
     if dev_rows:
