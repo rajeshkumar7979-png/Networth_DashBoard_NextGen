@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T20:02:16+00:00",
+  "fetched_at": "2026-12-10T21:59:27+00:00",
   "rows": [
     {
       "scheme_code": "135762",
@@ -6766,7 +6766,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K012D2",
       "scheme_name": "Tata Liquid Fund - Direct Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1001.6761,
+      "nav": 1001.5187,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
@@ -6786,7 +6786,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K011D4",
       "scheme_name": "Tata Liquid Fund - Regular Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1001.6685,
+      "nav": 1001.5157,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
@@ -9056,7 +9056,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K011C6",
       "scheme_name": "Tata Money Market Fund - Direct Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1114.6624,
+      "nav": 1114.52,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
@@ -9076,7 +9076,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K014C0",
       "scheme_name": "Tata Money Market Fund - Regular Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1114.6544,
+      "nav": 1114.52,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
@@ -11166,7 +11166,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K019T3",
       "scheme_name": "Tata Overnight Fund - Direct Plan - Daily Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 1000.1488,
+      "nav": 1000.0,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
@@ -11176,7 +11176,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K017T7",
       "scheme_name": "Tata Overnight Fund - Regular Plan - Daily Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 1000.1419,
+      "nav": 1000.0,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
@@ -13376,7 +13376,7 @@
       "isin_primary": "INF277K015Z8",
       "isin_secondary": "",
       "scheme_name": "Tata Dividend Yield Fund - Direct Plan - Growth Option",
-      "nav": 22.1274,
+      "nav": 22.1318,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -13386,7 +13386,7 @@
       "isin_primary": "INF277K017Z4",
       "isin_secondary": "",
       "scheme_name": "Tata Dividend Yield Fund - Direct Plan - IDCW Payout Option",
-      "nav": 22.1274,
+      "nav": 22.1318,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -13396,7 +13396,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K016Z6",
       "scheme_name": "Tata Dividend Yield Fund - Direct Plan - IDCW Reinvestment Option",
-      "nav": 22.1274,
+      "nav": 22.1318,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -13406,7 +13406,7 @@
       "isin_primary": "INF277K018Z2",
       "isin_secondary": "",
       "scheme_name": "Tata Dividend Yield Fund - Regular Plan - Growth Option",
-      "nav": 20.1083,
+      "nav": 20.1123,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -13416,7 +13416,7 @@
       "isin_primary": "INF277KA1018",
       "isin_secondary": "",
       "scheme_name": "Tata Dividend Yield Fund - Regular Plan - IDCW Payout Option",
-      "nav": 20.1083,
+      "nav": 20.1123,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -13426,7 +13426,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K019Z0",
       "scheme_name": "Tata Dividend Yield Fund - Regular Plan - IDCW Reinvestment Option",
-      "nav": 20.1083,
+      "nav": 20.1123,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Dividend Yield Fund)"
@@ -14216,8 +14216,8 @@
       "isin_primary": "INF966L01986",
       "isin_secondary": "",
       "scheme_name": "Quant ELSS Tax Saver Fund - Direct Plan - Growth Option",
-      "nav": 469.7828,
-      "nav_date": "09-Dec-2026",
+      "nav": 468.3356,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - ELSS)"
     },
@@ -14226,8 +14226,8 @@
       "isin_primary": "INF966L01135",
       "isin_secondary": "",
       "scheme_name": "Quant ELSS Tax Saver Fund - Regular Plan - Growth Option",
-      "nav": 414.224,
-      "nav_date": "09-Dec-2026",
+      "nav": 412.9393,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - ELSS)"
     },
@@ -14236,8 +14236,8 @@
       "isin_primary": "INF966L01960",
       "isin_secondary": "INF966L01127",
       "scheme_name": "Quant ELSS Tax Saver Fund - Direct Plan - IDCW Option",
-      "nav": 62.6239,
-      "nav_date": "09-Dec-2026",
+      "nav": 62.431,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - ELSS)"
     },
@@ -14246,8 +14246,8 @@
       "isin_primary": "INF966L01119",
       "isin_secondary": "",
       "scheme_name": "Quant ELSS Tax Saver Fund - Regular Plan - IDCW Option",
-      "nav": 57.5198,
-      "nav_date": "09-Dec-2026",
+      "nav": 57.3414,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - ELSS)"
     },
@@ -15356,8 +15356,8 @@
       "isin_primary": "INF966L01457",
       "isin_secondary": "",
       "scheme_name": "Quant Flexi Cap Fund - Regular Plan - Growth Option",
-      "nav": 106.7467,
-      "nav_date": "09-Dec-2026",
+      "nav": 106.0442,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
     },
@@ -15366,8 +15366,8 @@
       "isin_primary": "INF966L01911",
       "isin_secondary": "",
       "scheme_name": "Quant Flexi Cap Fund - Direct Plan - Growth Option",
-      "nav": 120.5141,
-      "nav_date": "09-Dec-2026",
+      "nav": 119.7243,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
     },
@@ -15376,8 +15376,8 @@
       "isin_primary": "INF966L01895",
       "isin_secondary": "INF966L01903",
       "scheme_name": "Quant Flexi Cap Fund - Direct Plan - IDCW Option",
-      "nav": 81.9185,
-      "nav_date": "09-Dec-2026",
+      "nav": 81.3816,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
     },
@@ -15386,8 +15386,8 @@
       "isin_primary": "INF966L01432",
       "isin_secondary": "INF966L01440",
       "scheme_name": "Quant Flexi Cap Fund - Regular Plan - IDCW Option",
-      "nav": 76.2947,
-      "nav_date": "09-Dec-2026",
+      "nav": 75.7926,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
     },
@@ -17286,8 +17286,8 @@
       "isin_primary": "INF966L01341",
       "isin_secondary": "",
       "scheme_name": "Quant Large & Mid Cap Fund - Regular Plan - Growth Option",
-      "nav": 125.0656,
-      "nav_date": "09-Dec-2026",
+      "nav": 124.5241,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Large & Mid Cap Fund)"
     },
@@ -17296,8 +17296,8 @@
       "isin_primary": "INF966L01648",
       "isin_secondary": "",
       "scheme_name": "Quant Large & Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 139.2384,
-      "nav_date": "09-Dec-2026",
+      "nav": 138.6396,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Large & Mid Cap Fund)"
     },
@@ -17306,8 +17306,8 @@
       "isin_primary": "INF966L01622",
       "isin_secondary": "INF966L01630",
       "scheme_name": "Quant Large & Mid Cap Fund - Direct Plan - IDCW Option",
-      "nav": 64.8319,
-      "nav_date": "09-Dec-2026",
+      "nav": 64.5531,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Large & Mid Cap Fund)"
     },
@@ -17316,8 +17316,8 @@
       "isin_primary": "INF966L01325",
       "isin_secondary": "INF966L01333",
       "scheme_name": "Quant Large & Mid Cap Fund - Regular Plan - IDCW Option",
-      "nav": 76.339,
-      "nav_date": "09-Dec-2026",
+      "nav": 76.0085,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Large & Mid Cap Fund)"
     },
@@ -19176,8 +19176,8 @@
       "isin_primary": "INF966L01887",
       "isin_secondary": "",
       "scheme_name": "Quant Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 244.7173,
-      "nav_date": "09-Dec-2026",
+      "nav": 243.4505,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Mid Cap Fund)"
     },
@@ -19186,8 +19186,8 @@
       "isin_primary": "INF966L01176",
       "isin_secondary": "",
       "scheme_name": "Quant Mid Cap Fund - Regular Plan - Growth Option",
-      "nav": 215.0456,
-      "nav_date": "09-Dec-2026",
+      "nav": 213.9271,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Mid Cap Fund)"
     },
@@ -19196,8 +19196,8 @@
       "isin_primary": "INF966L01861",
       "isin_secondary": "INF966L01879",
       "scheme_name": "Quant Mid Cap Fund - Direct Plan - IDCW Option",
-      "nav": 85.9539,
-      "nav_date": "09-Dec-2026",
+      "nav": 85.5089,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Mid Cap Fund)"
     },
@@ -19206,8 +19206,8 @@
       "isin_primary": "INF966L01150",
       "isin_secondary": "INF966L01168",
       "scheme_name": "Quant Mid Cap Fund - Regular Plan - IDCW Option",
-      "nav": 76.4492,
-      "nav_date": "09-Dec-2026",
+      "nav": 76.0516,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Mid Cap Fund)"
     },
@@ -19956,8 +19956,8 @@
       "isin_primary": "INF966L01234",
       "isin_secondary": "",
       "scheme_name": "Quant Multi Cap Fund - Regular Plan - Growth Option",
-      "nav": 654.1336,
-      "nav_date": "09-Dec-2026",
+      "nav": 648.2693,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Multi Cap Fund)"
     },
@@ -19966,8 +19966,8 @@
       "isin_primary": "INF966L01614",
       "isin_secondary": "",
       "scheme_name": "Quant Multi Cap Fund - Direct Plan - Growth Option",
-      "nav": 723.9599,
-      "nav_date": "09-Dec-2026",
+      "nav": 717.4881,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Multi Cap Fund)"
     },
@@ -19976,8 +19976,8 @@
       "isin_primary": "INF966L01598",
       "isin_secondary": "INF966L01606",
       "scheme_name": "Quant Multi Cap Fund - Direct Plan - IDCW Option",
-      "nav": 83.8403,
-      "nav_date": "09-Dec-2026",
+      "nav": 83.0908,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Multi Cap Fund)"
     },
@@ -19986,8 +19986,8 @@
       "isin_primary": "INF966L01218",
       "isin_secondary": "INF966L01226",
       "scheme_name": "Quant Multi Cap Fund - Regular Plan - IDCW Option",
-      "nav": 74.8078,
-      "nav_date": "09-Dec-2026",
+      "nav": 74.1371,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Multi Cap Fund)"
     },
@@ -25176,8 +25176,8 @@
       "isin_primary": "INF966L01CZ3",
       "isin_secondary": "",
       "scheme_name": "quant Momentum Fund - Direct Plan - Growth Option",
-      "nav": 14.9778,
-      "nav_date": "09-Dec-2026",
+      "nav": 14.8697,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25186,8 +25186,8 @@
       "isin_primary": "INF966L01CW0",
       "isin_secondary": "",
       "scheme_name": "quant Momentum Fund - Regular Plan - Growth Option",
-      "nav": 14.4118,
-      "nav_date": "09-Dec-2026",
+      "nav": 14.3074,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25196,8 +25196,8 @@
       "isin_primary": "INF966L01DA4",
       "isin_secondary": "INF966L01DB2",
       "scheme_name": "quant Momentum Fund - Direct Plan - IDCW Option",
-      "nav": 14.9623,
-      "nav_date": "09-Dec-2026",
+      "nav": 14.8543,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25206,8 +25206,8 @@
       "isin_primary": "INF966L01CX8",
       "isin_secondary": "INF966L01CY6",
       "scheme_name": "quant Momentum Fund - Regular Plan - IDCW Option",
-      "nav": 14.3666,
-      "nav_date": "09-Dec-2026",
+      "nav": 14.2625,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25256,8 +25256,8 @@
       "isin_primary": "INF966L01AK9",
       "isin_secondary": "",
       "scheme_name": "quant Quantamental Fund - Direct Plan - Growth Option",
-      "nav": 26.1876,
-      "nav_date": "09-Dec-2026",
+      "nav": 26.0299,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25266,8 +25266,8 @@
       "isin_primary": "INF966L01AH5",
       "isin_secondary": "",
       "scheme_name": "quant Quantamental Fund - Regular Plan - Growth Option",
-      "nav": 24.0709,
-      "nav_date": "09-Dec-2026",
+      "nav": 23.9252,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25276,8 +25276,8 @@
       "isin_primary": "INF966L01AL7",
       "isin_secondary": "INF966L01AM5",
       "scheme_name": "quant Quantamental Fund - Direct Plan - IDCW Option",
-      "nav": 26.3311,
-      "nav_date": "09-Dec-2026",
+      "nav": 26.1725,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25286,8 +25286,8 @@
       "isin_primary": "INF966L01AI3",
       "isin_secondary": "INF966L01AJ1",
       "scheme_name": "quant Quantamental Fund - Regular Plan - IDCW Option",
-      "nav": 24.0989,
-      "nav_date": "09-Dec-2026",
+      "nav": 23.953,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -26556,7 +26556,7 @@
       "isin_primary": "INF277KA1513",
       "isin_secondary": "",
       "scheme_name": "TATA HOUSING OPPORTUNITIES FUND - Direct Plan - IDCW Payout Option",
-      "nav": 16.3784,
+      "nav": 16.3783,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
@@ -26566,7 +26566,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1505",
       "scheme_name": "TATA HOUSING OPPORTUNITIES FUND - Direct Plan - IDCW Reinvestment Option",
-      "nav": 16.3784,
+      "nav": 16.3783,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
@@ -28806,8 +28806,8 @@
       "isin_primary": "INF966L01AN3",
       "isin_secondary": "",
       "scheme_name": "Quant Value Fund - Direct Plan - Growth Option",
-      "nav": 21.9925,
-      "nav_date": "09-Dec-2026",
+      "nav": 21.9588,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28816,8 +28816,8 @@
       "isin_primary": "INF966L01AQ6",
       "isin_secondary": "",
       "scheme_name": "Quant Value Fund - Regular Plan - Growth Option",
-      "nav": 20.2663,
-      "nav_date": "09-Dec-2026",
+      "nav": 20.2344,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28826,8 +28826,8 @@
       "isin_primary": "INF966L01AO1",
       "isin_secondary": "INF966L01AP8",
       "scheme_name": "Quant Value Fund - Direct Plan - IDCW Option",
-      "nav": 20.8954,
-      "nav_date": "09-Dec-2026",
+      "nav": 20.8633,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28836,8 +28836,8 @@
       "isin_primary": "INF966L01AR4",
       "isin_secondary": "INF966L01AS2",
       "scheme_name": "Quant Value Fund - Regular Plan - IDCW Option",
-      "nav": 20.3774,
-      "nav_date": "09-Dec-2026",
+      "nav": 20.3454,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -41646,7 +41646,7 @@
       "isin_primary": "INF277KA1EX2",
       "isin_secondary": "",
       "scheme_name": "Tata Multi Sector Passive FOF - Direct Plan - IDCW Payout Option",
-      "nav": 10.4841,
+      "nav": 10.4842,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
@@ -41656,7 +41656,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1EW4",
       "scheme_name": "Tata Multi Sector Passive FOF - Direct Plan - IDCW Reinvestment Option",
-      "nav": 10.4841,
+      "nav": 10.4842,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
@@ -42496,8 +42496,8 @@
       "isin_primary": "INF966L01267",
       "isin_secondary": "",
       "scheme_name": "Quant Aggressive Hybrid Fund - Regular Plan - Growth Option",
-      "nav": 460.116,
-      "nav_date": "09-Dec-2026",
+      "nav": 458.4198,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Aggressive Hybrid Fund)"
     },
@@ -42506,8 +42506,8 @@
       "isin_primary": "INF966L01556",
       "isin_secondary": "",
       "scheme_name": "Quant Aggressive Hybrid Fund - Direct Plan - Growth Option",
-      "nav": 510.1829,
-      "nav_date": "09-Dec-2026",
+      "nav": 508.3178,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Aggressive Hybrid Fund)"
     },
@@ -42516,8 +42516,8 @@
       "isin_primary": "INF966L01242",
       "isin_secondary": "INF966L01259",
       "scheme_name": "Quant Aggressive Hybrid Fund - Regular Plan - IDCW Option",
-      "nav": 63.4624,
-      "nav_date": "09-Dec-2026",
+      "nav": 63.2285,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Aggressive Hybrid Fund)"
     },
@@ -42526,8 +42526,8 @@
       "isin_primary": "INF966L01531",
       "isin_secondary": "INF966L01549",
       "scheme_name": "Quant Aggressive Hybrid Fund - Direct Plan - IDCW Option",
-      "nav": 70.6611,
-      "nav_date": "09-Dec-2026",
+      "nav": 70.4027,
+      "nav_date": "10-Dec-2026",
       "amc": "quant Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Aggressive Hybrid Fund)"
     },
@@ -43776,7 +43776,7 @@
       "isin_primary": "INF277K018Q1",
       "isin_secondary": "",
       "scheme_name": "Tata Arbitrage Fund - Direct Plan - Monthly Payout of Income Distribution cum capital withdrawal option",
-      "nav": 15.9078,
+      "nav": 15.9081,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -43786,7 +43786,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K019Q9",
       "scheme_name": "Tata Arbitrage Fund - Direct Plan - Monthly Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 15.9078,
+      "nav": 15.9081,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -43796,7 +43796,7 @@
       "isin_primary": "INF277K016Q5",
       "isin_secondary": "",
       "scheme_name": "Tata Arbitrage Fund - Regular Plan - Monthly Payout of Income Distribution cum capital withdrawal option",
-      "nav": 14.8808,
+      "nav": 14.8811,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -43806,7 +43806,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K010R6",
       "scheme_name": "Tata Arbitrage Fund - Regular Plan - Monthly Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 14.8808,
+      "nav": 14.8811,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -43816,7 +43816,7 @@
       "isin_primary": "INF277K017Q3",
       "isin_secondary": "",
       "scheme_name": "Tata Arbitrage Fund - Direct Plan - Growth Option",
-      "nav": 16.5589,
+      "nav": 16.5592,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -43826,7 +43826,7 @@
       "isin_primary": "INF277K015Q7",
       "isin_secondary": "",
       "scheme_name": "Tata Arbitrage Fund - Regular Plan - Growth Option",
-      "nav": 15.5672,
+      "nav": 15.5675,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Scheme - Arbitrage Fund)"
@@ -60196,7 +60196,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1141",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Monthly Dividend Reinvestment Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -60206,7 +60206,7 @@
       "isin_primary": "INF277KA1117",
       "isin_secondary": "",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Monthly Payout Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -60216,7 +60216,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1133",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Periodic Dividend Reinvestment Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -60226,7 +60226,7 @@
       "isin_primary": "INF277KA1109",
       "isin_secondary": "",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Periodic Payout Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -60236,7 +60236,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1158",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Quarterly Dividend Reinvestment Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -60246,7 +60246,7 @@
       "isin_primary": "INF277KA1125",
       "isin_secondary": "",
       "scheme_name": "Tata Floating Interest Rates Fund - Regular Plan - IDCW Quarterly Payout Option",
-      "nav": 13.7664,
+      "nav": 13.7663,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Floating Interest Rates Fund)"
@@ -74656,7 +74656,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K018B3",
       "scheme_name": "Tata Ultra Short to Short Term Fund - Direct Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1003.5591,
+      "nav": 1003.5316,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short to Short Term Fund)"
@@ -74686,7 +74686,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277K01LZ8",
       "scheme_name": "Tata Ultra Short to Short Term Fund - Regular Plan - Daily Reinvestment of IDCW Option",
-      "nav": 1003.547,
+      "nav": 1003.5288,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Ultra Short to Short Term Fund)"
@@ -75626,7 +75626,7 @@
       "isin_primary": "INF277KA1FC3",
       "isin_secondary": "",
       "scheme_name": "Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Direct Plan - IDCW Payout",
-      "nav": 10.1247,
+      "nav": 10.1248,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Debt Funds)"
@@ -75636,7 +75636,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1FD1",
       "scheme_name": "Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Direct Plan - IDCW Reinvestment",
-      "nav": 10.1247,
+      "nav": 10.1248,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Debt Funds)"
@@ -81886,7 +81886,7 @@
       "isin_primary": "INF277KA1DT2",
       "isin_secondary": "",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Direct Plan - Growth Option",
-      "nav": 10.8022,
+      "nav": 10.8023,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -81896,7 +81896,7 @@
       "isin_primary": "INF277KA1DV8",
       "isin_secondary": "",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Direct Plan - IDCW Payout Option",
-      "nav": 10.8022,
+      "nav": 10.8023,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -81906,7 +81906,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1DU0",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Direct Plan - IDCW Reinvestment Option",
-      "nav": 10.8022,
+      "nav": 10.8023,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -81916,7 +81916,7 @@
       "isin_primary": "INF277KA1DQ8",
       "isin_secondary": "",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Regular Plan - Growth Option",
-      "nav": 10.7132,
+      "nav": 10.7133,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -81926,7 +81926,7 @@
       "isin_primary": "INF277KA1DS4",
       "isin_secondary": "",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Regular Plan - IDCW Payout Option",
-      "nav": 10.7132,
+      "nav": 10.7133,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -81936,7 +81936,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1DR6",
       "scheme_name": "Tata Income Plus Arbitrage Active FOF - Regular Plan - IDCW Reinvestment Option",
-      "nav": 10.7132,
+      "nav": 10.7133,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -82046,7 +82046,7 @@
       "isin_primary": "INF277KA1935",
       "isin_secondary": "",
       "scheme_name": "Tata Silver ETF Fund of Fund - Regular Plan - IDCW Payout Option",
-      "nav": 20.1661,
+      "nav": 20.166,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -82056,7 +82056,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1927",
       "scheme_name": "Tata Silver ETF Fund of Fund - Regular Plan - IDCW Reinvestment Option",
-      "nav": 20.1661,
+      "nav": 20.166,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -92956,7 +92956,7 @@
       "isin_primary": "INF277KA1810",
       "isin_secondary": "",
       "scheme_name": "Tata Nifty G-Sec Dec 2026 Index Fund - Direct Plan - IDCW Payout Option",
-      "nav": 13.0308,
+      "nav": 13.0307,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -92966,7 +92966,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1802",
       "scheme_name": "Tata Nifty G-Sec Dec 2026 Index Fund - Direct Plan - IDCW Reinvestment Option",
-      "nav": 13.0308,
+      "nav": 13.0307,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93016,7 +93016,7 @@
       "isin_primary": "INF277KA1752",
       "isin_secondary": "",
       "scheme_name": "Tata Nifty G-Sec Dec 2029 Index Fund - Direct Plan - IDCW Payout Option",
-      "nav": 13.1601,
+      "nav": 13.16,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93026,7 +93026,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1745",
       "scheme_name": "Tata Nifty G-Sec Dec 2029 Index Fund - Direct Plan - IDCW Reinvestment Option",
-      "nav": 13.1601,
+      "nav": 13.16,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93046,7 +93046,7 @@
       "isin_primary": "INF277KA1786",
       "isin_secondary": "",
       "scheme_name": "Tata Nifty G-Sec Dec 2029 Index Fund - Regular Plan - IDCW Payout Option",
-      "nav": 12.9926,
+      "nav": 12.9925,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93056,7 +93056,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1778",
       "scheme_name": "Tata Nifty G-Sec Dec 2029 Index Fund - Regular Plan - IDCW Reinvestment Option",
-      "nav": 12.9926,
+      "nav": 12.9925,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93136,7 +93136,7 @@
       "isin_primary": "INF277KA1EB8",
       "isin_secondary": "",
       "scheme_name": "Tata Nifty Midcap 150 Index Fund - Direct Plan - IDCW Payout Option",
-      "nav": 10.8572,
+      "nav": 10.8571,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
@@ -93146,7 +93146,7 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1EA0",
       "scheme_name": "Tata Nifty Midcap 150 Index Fund - Direct Plan - IDCW Reinvestment Option",
-      "nav": 10.8572,
+      "nav": 10.8571,
       "nav_date": "10-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Index Funds)"
