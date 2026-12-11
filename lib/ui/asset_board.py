@@ -46,18 +46,11 @@ def _weight(pack):
 
 
 def _verdict(pack, tape):
-    # pack.red comes from metric_tone on loaded ratios — preferred hard signal
+    """Band from deterministic pack flags only. No PE/sector ratios computed here."""
     if pack.red:
-        return "RED", "Rule band: elevated on loaded inputs. Not a sell."
-    pe = _num(_row(tape, "Trailing P/E"))
-    sector = _num(_row(tape, "Trailing P/E sector"))
-    # Upstox sector_value is a broad sector benchmark, not a curated peer median.
-    # Never treat it as a hard RED by itself — only soft watch.
-    premium = pe / sector if pe and sector and sector > 0 else None
-    if pack.watch or (premium and premium >= 1.5):
-        if premium and premium >= 1.5:
-            return "AMBER", "Rule band: watch — P/E elevated vs Upstox sector benchmark (not peer-median). Not an order."
-        return "AMBER", "Rule band: watch. Not an order."
+        return "RED", "Rule band: elevated flags on loaded inputs. Not a sell."
+    if pack.watch:
+        return "AMBER", "Rule band: watch flags on loaded inputs. Not an order."
     return "GREEN", "Rule band: no elevated input. Not a buy."
 
 
@@ -81,35 +74,32 @@ def _metric_cards(items):
 
 
 def _reading(pack, tape, rec):
+    """Restate verified source rows only. Never compute premiums or peer spreads."""
     tone, line = _verdict(pack, tape)
+    weight = _fmt(_weight(pack), "pct")
     pe = _fmt(_row(tape, "Trailing P/E"))
     sector = _fmt(_row(tape, "Trailing P/E sector"))
-    weight = _fmt(_weight(pack), "pct")
+    pb = _fmt(_row(tape, "Price / Book"))
+    bits = [
+        "%s · weight %s of published family assets." % (pack.symbol or pack.name, weight),
+        "Trailing P/E %s (source)." % pe,
+        "Sector P/E %s (source)." % sector,
+        "P/B %s (source)." % pb,
+    ]
     profit = next(
         (r for r in (tape.get("statements") or []) if "operating profit" in str(r.get("Line") or "").lower()),
         None,
     )
-    if profit is None:
-        profit = next(
-            (r for r in (tape.get("statements") or []) if "profit" in str(r.get("Line") or "").lower()),
-            None,
-        )
-    bits = [
-        "%s is %s of published family assets." % (pack.symbol or pack.name, weight),
-        "Trailing P/E is %s against Upstox sector benchmark %s (not a peer median)." % (pe, sector),
-    ]
     if profit:
         bits.append(
-            "Latest %s is %s %s (%s)."
+            "Latest %s %s %s (%s) (source)."
             % (profit.get("Line"), profit.get("Latest"), profit.get("Unit") or "", profit.get("Period") or "")
         )
     if not tape.get("news"):
-        bits.append("No instrument news was returned for the last 7 days.")
+        bits.append("No instrument news on this tape.")
     completeness = str(tape.get("completeness") or "").lower()
     if completeness == "partial":
-        bits.append("Tape is partial — missing sections are not assumed zero.")
-    elif completeness == "empty":
-        bits.append("Tape is empty — no Upstox fields loaded.")
+        bits.append("Tape partial — missing sections are not zero.")
     bits.append(line)
     return tone, " ".join(bits)
 
@@ -163,6 +153,31 @@ def _ai_block(ai_assessment):
     return "".join(parts)
 
 
+def render_ai_assessment(st, ai_assessment):
+    """Shared AI dossier card grid — stocks and MF use the same look."""
+    html_block = _ai_block(ai_assessment)
+    if not html_block:
+        return False
+    st.markdown(
+        """
+        <style>
+        .ni-sec { margin:1.1rem 0 0.45rem; font-size:0.72rem; letter-spacing:0.08em; color:#8b95a1; text-transform:uppercase; }
+        .ni-tag { letter-spacing:0.04em; color:#6b9eff; font-size:0.68rem; margin-left:0.4rem; text-transform:none; }
+        .ni-ai { background:#121820; border:1px solid #243041; border-radius:12px; padding:0.9rem 1rem; margin:0.3rem 0 0.6rem; }
+        .ni-ai-overall { font-size:0.95rem; line-height:1.5; margin-bottom:0.7rem; color:#d5dde6; }
+        .ni-ai-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:0.5rem; }
+        .ni-ai-card { background:#0e141c; border:1px solid #243041; border-radius:8px; padding:0.55rem 0.7rem; }
+        .ni-ai-title { font-size:0.72rem; letter-spacing:0.05em; color:#6b9eff; margin-bottom:0.25rem; text-transform:uppercase; }
+        .ni-ai-body { font-size:0.86rem; line-height:1.4; color:#c8d0d8; }
+        .ni-ai-foot { margin-top:0.65rem; font-size:0.72rem; color:#8b95a1; }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+    st.markdown(html_block, unsafe_allow_html=True)
+    return True
+
+
 def render_stock_board(st, pack, tape, rec, ai_assessment=None):
     tape = tape or {}
     rec = rec or {}
@@ -170,9 +185,6 @@ def render_stock_board(st, pack, tape, rec, ai_assessment=None):
     tone_cls = {"GREEN": "ni-green", "AMBER": "ni-amber", "RED": "ni-red"}[tone]
     pe = _row(tape, "Trailing P/E")
     sector = _row(tape, "Trailing P/E sector")
-    premium = ""
-    if _num(pe) and _num(sector):
-        premium = "%.1fx Upstox sector" % (_num(pe) / _num(sector))
     completeness = str(tape.get("completeness") or "unknown").upper()
     loaded = tape.get("sections_loaded") or []
     missing = tape.get("sections_missing") or []
@@ -230,7 +242,7 @@ def render_stock_board(st, pack, tape, rec, ai_assessment=None):
         _metric_cards(
             [
                 ("Last", _fmt(_row(tape, "Last price"), "px")),
-                ("Trailing P/E", _fmt(pe) + ((" · " + html.escape(premium)) if premium else "")),
+                ("Trailing P/E", _fmt(pe)),
                 ("Sector P/E", _fmt(sector)),
                 ("P/B", _fmt(_row(tape, "Price / Book"))),
                 ("P/B sector", _fmt(_row(tape, "Price / Book sector"))),
