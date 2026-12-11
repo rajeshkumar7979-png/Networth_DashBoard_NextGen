@@ -15,7 +15,7 @@ from lib.register import canonical_instrument_key
 from lib.roster import build_roster, member_filter_options
 from lib.theme import inject_css
 from lib.ui import caption, empty_state, nav_shell, page_header_html, section_header_html
-from lib.ui.asset_board import render_stock_board
+from lib.ui.asset_board import render_stock_board, render_ai_assessment
 
 inject_css()
 nav_shell("asset-intelligence")
@@ -250,6 +250,24 @@ else:
         if pack.gaps:
             st.dataframe(_flag_frame(pack.gaps), hide_index=True, use_container_width=True)
 
+if not stock_board:
+    st.markdown(
+        """
+        <style>
+        .ni-sec { margin:1.1rem 0 0.45rem; font-size:0.72rem; letter-spacing:0.08em; color:#8b95a1; text-transform:uppercase; }
+        .ni-tag { letter-spacing:0.04em; color:#6b9eff; font-size:0.68rem; margin-left:0.4rem; text-transform:none; }
+        .ni-ai { background:#121820; border:1px solid #243041; border-radius:12px; padding:0.9rem 1rem; margin:0.3rem 0 0.6rem; }
+        .ni-ai-overall { font-size:0.95rem; line-height:1.5; margin-bottom:0.7rem; color:#d5dde6; }
+        .ni-ai-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:0.5rem; }
+        .ni-ai-card { background:#0e141c; border:1px solid #243041; border-radius:8px; padding:0.55rem 0.7rem; }
+        .ni-ai-title { font-size:0.72rem; letter-spacing:0.05em; color:#6b9eff; margin-bottom:0.25rem; text-transform:uppercase; }
+        .ni-ai-body { font-size:0.86rem; line-height:1.4; color:#c8d0d8; }
+        .ni-ai-foot { margin-top:0.65rem; font-size:0.72rem; color:#8b95a1; }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
 st.markdown(section_header_html("AI dossier reading", "opt-in · never on load · embeds into Investor Intelligence"), unsafe_allow_html=True)
 try:
     ai_cfg = load_ai_config()
@@ -265,7 +283,7 @@ if run_ai:
         store = st.session_state.setdefault("asset_intel_ai_hour", {})
         ck = "|".join(
             (
-                "asset-intel-v8",
+                "asset-intel-v9",
                 pack.key,
                 str((tape or {}).get("retrieved_at") or ""),
                 str(getattr(ai_cfg, "provider", "") or ""),
@@ -279,14 +297,14 @@ if run_ai:
             question = (
                 pack_prompt_extras(pack)
                 + _upstox_prompt(tape)
-                + "\nWrite a senior-analyst dossier ONLY about this single instrument (%s / %s). "
-                "Structure findings with explicit labels: Position, Fundamentals, Events, Sentiment, Uncertainty, Bottom line. "
-                "Each finding must start with one of those labels. "
-                "Cite only verified parameters and Upstox rows for THIS instrument. "
-                "Do not list other family holdings, other schemes, or mutual-fund NAVs unless this line is that scheme. "
-                "Do not invent PE, dividend yield, targets, XIRR, or catalysts. "
-                "If a ratio cell is missing (—), say missing — never derive it from a corporate-action rupee amount. "
-                "Do not recommend buy/sell/rebalance."
+                + "\nDossier for ONE instrument only: %s (%s). "
+                "Output findings that each start with exactly one label: "
+                "Position, Fundamentals, Events, Sentiment, Uncertainty, Bottom line. "
+                "RESTATE only numbers that appear in Verified parameters / Upstox dossier facts above. "
+                "Do not compute multiples, premiums, yields, XIRR, ROI, or peer spreads. "
+                "Do not invent PE, sector PE, dividend yield, or catalysts. "
+                "If a field is missing, write 'missing on tape' — never back-solve from another field. "
+                "No buy/sell/rebalance language."
                 % (pack.symbol or pack.name or "instrument", pack.kind or "")
             )
             with st.spinner("AI is reading the Asset Intelligence pack…"):
@@ -305,13 +323,8 @@ stored = st.session_state.get(out_key)
 if stock_board and stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
     st.caption("AI reading is embedded in Investor Intelligence above. Decision-support only. Not an order.")
 elif stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
-    ass = stored.assessment
-    overall = str(getattr(ass, "overall_assessment", "") or "")
-    if overall:
-        st.markdown(caption(overall), unsafe_allow_html=True)
-    for finding in (getattr(ass, "findings", None) or [])[:8]:
-        st.markdown(caption("· " + str(getattr(finding, "text", finding))), unsafe_allow_html=True)
-    st.markdown(caption("Decision-support only. Not an order."), unsafe_allow_html=True)
+    render_ai_assessment(st, stored.assessment)
+    st.caption("Decision-support only. Not an order. Cite only verified rows.")
 elif stored is not None:
     reason = str(getattr(stored, "reason", "") or "").strip()
     line = "AI did not produce a grounded reading — no verdict is shown."
