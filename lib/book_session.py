@@ -142,28 +142,23 @@ def build_published_frames(fd, mf, stocks, amfi_navs=None, amfi_codes=None, save
             "current": row.get("Current Value"),
             "Current Value": row.get("Current Value"),
             "Weight %": row.get("Weight %"),
-            "1Y %": None,
-            "3Y %": None,
-            "5Y %": None,
-            "Current NAV": row.get("Current NAV"),
         })
 
-    assets_total = (
-        (pd.to_numeric(mf_valid["Current Value"], errors="coerce").fillna(0).sum() if not mf_valid.empty else 0)
-        + (pd.to_numeric(stocks_valid["Current Value"], errors="coerce").fillna(0).sum() if not stocks_valid.empty else 0)
-        + (pd.to_numeric(fd_valid["Current Value"], errors="coerce").fillna(0).sum() if not fd_valid.empty else 0)
-    )
+    gold_valid = pd.DataFrame(columns=["Owner", "Item", "Current Value"])
+    assets = {
+        "MF": float(mf_valid["Current Value"].sum()) if not mf_valid.empty else 0.0,
+        "Stocks": float(stocks_valid["Current Value"].sum()) if not stocks_valid.empty else 0.0,
+        "Gold": 0.0,
+        "FD": float(fd_valid["Current Value"].sum()) if not fd_valid.empty else 0.0,
+    }
     return {
         "mf": mf_valid,
         "stocks": stocks_valid,
-        "gold": pd.DataFrame(),
+        "gold": gold_valid,
         "fd": fd_valid,
         "holdings": holdings,
-        "assets": {
-            "total": float(assets_total),
-            "source": SOURCE,
-            "as_of": saved_at or datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"),
-        },
+        "assets": assets,
+        "saved_at": saved_at,
     }
 
 
@@ -179,10 +174,18 @@ def ensure_published_book():
     book_path = resolve_book_path()
     # Honest book-mode flag for UI banners (sample vs private).
     try:
+        from lib.config import last_book_source
+        src = last_book_source()
         resolved = book_path.resolve()
         sample = EXCEL_PATH.resolve()
-        st.session_state["book_mode"] = "sample" if resolved == sample else "private"
+        if src in ("sample", "committed") or resolved == sample:
+            st.session_state["book_mode"] = "sample"
+        elif src in ("private", "path", "b64", "url", "sidecar"):
+            st.session_state["book_mode"] = "private"
+        else:
+            st.session_state["book_mode"] = "sample" if resolved == sample else "private"
         st.session_state["book_path_display"] = str(book_path)
+        st.session_state["book_source"] = src
     except Exception:
         st.session_state["book_mode"] = "unknown"
     if not book_path.exists():
@@ -219,16 +222,20 @@ def ensure_published_book():
     st.session_state["cc_assets"] = published["assets"]
     st.session_state["mf_holdings_for_health"] = published["holdings"]
     st.session_state["cc_book_source"] = SOURCE
-    label = (
-        "Public sample book"
-        if "Member A" in str(published["mf"].get("Owner", pd.Series(dtype=str)).head(1).tolist())
-        else "Book"
-    )
+    mode = str(st.session_state.get("book_mode") or "")
+    if mode == "sample":
+        label = "Public sample book (demo totals — not private family)"
+    else:
+        label = "Private family book"
     st.session_state["cc_book_note"] = (
-        f"{label} from {book_path.name}. Fund marks use the AMFI cache"
+        f"{label} · file {book_path.name}. Fund marks use the AMFI cache"
         + (f" saved {saved_at}." if saved_at else ".")
         + " Stock marks are invested amount until Command Center applies a live price."
         + " Trailing 1Y/3Y/5Y are not invented here."
-        + " Do not commit a real family book to the public repository."
+        + (
+            " Set secrets [book].path or NORTHLINE_BOOK_PATH to use the private workbook."
+            if mode == "sample"
+            else " Private path is active."
+        )
     )
     return True
