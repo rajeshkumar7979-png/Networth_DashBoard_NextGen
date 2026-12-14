@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T20:56:11+00:00",
+  "fetched_at": "2026-12-14T04:44:14+00:00",
   "rows": [
     {
       "scheme_code": "135762",
@@ -31126,8 +31126,8 @@
       "isin_primary": "INF846K01J46",
       "isin_secondary": "",
       "scheme_name": "Axis Large & Mid Cap Fund - Direct Plan - Growth Option",
-      "nav": 40.8,
-      "nav_date": "10-Dec-2026",
+      "nav": 41.01,
+      "nav_date": "11-Dec-2026",
       "amc": "Axis Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -31136,8 +31136,8 @@
       "isin_primary": "INF846K01J53",
       "isin_secondary": "INF846K01J61",
       "scheme_name": "Axis Large & Mid Cap Fund - Direct Plan - IDCW Option",
-      "nav": 27.37,
-      "nav_date": "10-Dec-2026",
+      "nav": 27.52,
+      "nav_date": "11-Dec-2026",
       "amc": "Axis Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -31146,8 +31146,8 @@
       "isin_primary": "INF846K01J79",
       "isin_secondary": "",
       "scheme_name": "Axis Large & Mid Cap Fund - Regular Plan - Growth Option",
-      "nav": 36.48,
-      "nav_date": "10-Dec-2026",
+      "nav": 36.67,
+      "nav_date": "11-Dec-2026",
       "amc": "Axis Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -31156,8 +31156,8 @@
       "isin_primary": "INF846K01J87",
       "isin_secondary": "INF846K01J95",
       "scheme_name": "Axis Large & Mid Cap Fund - Regular Plan - IDCW Option",
-      "nav": 21.28,
-      "nav_date": "10-Dec-2026",
+      "nav": 21.39,
+      "nav_date": "11-Dec-2026",
       "amc": "Axis Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -82526,8 +82526,8 @@
       "isin_primary": "INF251K01QT5",
       "isin_secondary": "",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - Growth Option",
-      "nav": 15.8911,
-      "nav_date": "10-Dec-2026",
+      "nav": 15.9671,
+      "nav_date": "11-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82536,8 +82536,8 @@
       "isin_primary": "INF251K01QU3",
       "isin_secondary": "INF251K01QV1",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - IDCW Option",
-      "nav": 15.8911,
-      "nav_date": "10-Dec-2026",
+      "nav": 15.9671,
+      "nav_date": "11-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82546,8 +82546,8 @@
       "isin_primary": "INF251K01QR9",
       "isin_secondary": "INF251K01QS7",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Regular Plan - IDCW Option",
-      "nav": 14.9807,
-      "nav_date": "10-Dec-2026",
+      "nav": 15.052,
+      "nav_date": "11-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82556,8 +82556,8 @@
       "isin_primary": "INF251K01QQ1",
       "isin_secondary": "",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Regular Plan - Growth Option",
-      "nav": 14.9807,
-      "nav_date": "10-Dec-2026",
+      "nav": 15.052,
+      "nav_date": "11-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
