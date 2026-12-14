@@ -15,7 +15,7 @@ from lib.register import canonical_instrument_key
 from lib.roster import build_roster, member_filter_options
 from lib.theme import inject_css
 from lib.ui import caption, empty_state, nav_shell, page_header_html, section_header_html
-from lib.ui.asset_board import render_stock_board, render_ai_assessment
+from lib.ui.asset_board import render_stock_board, render_mf_board, render_ai_assessment
 
 inject_css()
 nav_shell("asset-intelligence")
@@ -271,8 +271,12 @@ if _stored_pre is not None and getattr(_stored_pre, "status", "") == "ok":
     _ai_ass = getattr(_stored_pre, "assessment", None)
 
 stock_board = str(row.get("Kind")) == "Stocks" and isinstance(tape, dict) and tape.get("ok")
+mf_board = str(row.get("Kind")) == "MF"
+intel_board = stock_board or mf_board
 if stock_board:
     render_stock_board(st, pack, tape, rec, ai_assessment=_ai_ass)
+elif mf_board:
+    render_mf_board(st, pack, rec, ai_assessment=_ai_ass)
 else:
     st.markdown(section_header_html(pack.name or "Instrument", pack.kind), unsafe_allow_html=True)
     st.markdown(
@@ -291,8 +295,6 @@ else:
             )
             view.append({"Parameter": label, "Value": shown, "Source": item.get("Source")})
         st.dataframe(pd.DataFrame(view), hide_index=True, use_container_width=True)
-    if pack.lookthrough:
-        st.dataframe(pd.DataFrame(pack.lookthrough), hide_index=True, use_container_width=True)
     row1_l, row1_r = st.columns(2)
     with row1_l:
         if pack.green:
@@ -300,24 +302,6 @@ else:
     with row1_r:
         if pack.gaps:
             st.dataframe(_flag_frame(pack.gaps), hide_index=True, use_container_width=True)
-
-if not stock_board:
-    st.markdown(
-        """
-        <style>
-        .ni-sec { margin:1.1rem 0 0.45rem; font-size:0.72rem; letter-spacing:0.08em; color:#8b95a1; text-transform:uppercase; }
-        .ni-tag { letter-spacing:0.04em; color:#6b9eff; font-size:0.68rem; margin-left:0.4rem; text-transform:none; }
-        .ni-ai { background:#121820; border:1px solid #243041; border-radius:12px; padding:0.9rem 1rem; margin:0.3rem 0 0.6rem; }
-        .ni-ai-overall { font-size:0.95rem; line-height:1.5; margin-bottom:0.7rem; color:#d5dde6; }
-        .ni-ai-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:0.5rem; }
-        .ni-ai-card { background:#0e141c; border:1px solid #243041; border-radius:8px; padding:0.55rem 0.7rem; }
-        .ni-ai-title { font-size:0.72rem; letter-spacing:0.05em; color:#6b9eff; margin-bottom:0.25rem; text-transform:uppercase; }
-        .ni-ai-body { font-size:0.86rem; line-height:1.4; color:#c8d0d8; }
-        .ni-ai-foot { margin-top:0.65rem; font-size:0.72rem; color:#8b95a1; }
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
 
 st.markdown(section_header_html("AI dossier reading", "opt-in · never on load · embeds into Investor Intelligence"), unsafe_allow_html=True)
 try:
@@ -393,7 +377,7 @@ if run_ai:
         st.rerun()
 
 stored = st.session_state.get(out_key)
-if stock_board and stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
+if intel_board and stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
     st.caption("AI reading is embedded in Investor Intelligence above. Decision-support only. Not an order.")
 elif stored is not None and getattr(stored, "status", "") == "ok" and getattr(stored, "assessment", None) is not None:
     render_ai_assessment(st, stored.assessment)
