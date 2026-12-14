@@ -5,7 +5,7 @@ import time
 import pandas as pd
 import streamlit as st
 
-from lib.asset_intelligence import build_asset_pack, pack_prompt_extras
+from lib.asset_intelligence import build_asset_pack
 from lib.company_tape import fetch_yahoo_equity, format_tape_value, yahoo_ticker
 from lib.upstox_tape import fetch_upstox_equity, read_upstox_token
 from lib.intelligence import ai as intel_ai
@@ -54,54 +54,105 @@ def _flag_frame(items):
 
 
 def _upstox_prompt(tape):
+    """Short evidence block for the model — hard caps to stay under provider TPM."""
     if not isinstance(tape, dict):
         return ""
-    lines = []
-    lines.append(
-        "Structure the reading as: (1) Position in book (2) Fundamentals/quality "
-        "(3) Events/corp-actions (4) Sentiment/news (5) Uncertainty (6) Bottom line. No buy/sell."
-    )
-    lines.append(
-        "Tape completeness: %s · sections ok: %s · missing: %s"
+    lines = [
+        "Tape: %s · loaded: %s · missing: %s"
         % (
-            tape.get("completeness"),
-            ", ".join(tape.get("sections_loaded") or []) or "none",
-            ", ".join(tape.get("sections_missing") or []) or "none",
+            tape.get("completeness") or "unknown",
+            ", ".join((tape.get("sections_loaded") or [])[:8]) or "none",
+            ", ".join((tape.get("sections_missing") or [])[:8]) or "none",
         )
-    )
+    ]
     for section in ("fundamentals", "technicals"):
-        for row in ((tape.get(section) or {}).get("rows") or [])[:16]:
+        for row in ((tape.get(section) or {}).get("rows") or [])[:10]:
             if isinstance(row, dict) and row.get("label") is not None:
-                lines.append("%s: %s %s" % (row.get("label"), row.get("value"), row.get("sub") or ""))
-    for row in (tape.get("statements") or [])[:10]:
+                lines.append("%s=%s" % (row.get("label"), row.get("value")))
+    for row in (tape.get("statements") or [])[:6]:
         lines.append(
-            "%s | %s = %s %s (%s)"
+            "%s %s=%s %s %s"
             % (
-                row.get("Statement"),
-                row.get("Line"),
+                row.get("Statement") or "",
+                row.get("Line") or "",
                 row.get("Latest"),
                 row.get("Unit") or "",
                 row.get("Period") or "",
             )
         )
-    for row in (tape.get("shareholding") or [])[:6]:
+    for row in (tape.get("shareholding") or [])[:4]:
+        lines.append("Hold %s=%s" % (row.get("Holder"), row.get("Percent")))
+    for row in (tape.get("actions") or [])[:4]:
         lines.append(
-            "Shareholding %s: %s (%s)"
-            % (row.get("Holder"), row.get("Percent"), row.get("Period") or "")
+            "Action %s ex %s %s"
+            % (row.get("Action"), row.get("Ex date"), str(row.get("Detail") or "")[:80])
         )
-    for row in (tape.get("actions") or [])[:8]:
-        lines.append(
-            "Corp action %s | ex %s | %s"
-            % (row.get("Action"), row.get("Ex date"), row.get("Detail"))
-        )
-    for row in (tape.get("news") or [])[:6]:
-        lines.append("News [%s]: %s" % (row.get("Published") or "?", row.get("Headline")))
-    if len(lines) <= 2:
+    for row in (tape.get("news") or [])[:3]:
+        lines.append("News: %s" % str(row.get("Headline") or "")[:100])
+    if len(lines) <= 1:
+        return "\nUpstox tape thin — say so; do not invent PE or results.\n"
+    body = "\n".join(lines)
+    if len(body) > 2800:
+        body = body[:2800] + "\n…"
+    return "\nVerified Upstox facts (cite only these):\n" + body
+
+
+def _slim_pack_prompt(pack):
+    """Flags + parameters only — no long essays. Caps keep TPM down."""
+    lines = [
+        "Restate verified numbers only. No buy/sell. No invented PE/yield/XIRR.",
+        "Instrument: %s | kind: %s | member: %s"
+        % (pack.symbol or pack.name or "—", pack.kind or "—", pack.member or "—"),
+    ]
+    for group, title in (
+        (pack.green, "GREEN"),
+        (pack.red, "RED"),
+        (pack.watch, "WATCH"),
+        (pack.gaps, "GAPS"),
+    ):
+        if not group:
+            continue
+        lines.append(title + ":")
+        for flag in list(group)[:4]:
+            lines.append("- %s: %s" % (flag.label, flag.text))
+    if pack.parameters:
+        lines.append("Parameters:")
+        for item in list(pack.parameters)[:14]:
+            lines.append(
+                "- %s: %s %s"
+                % (item.get("Parameter"), item.get("Value"), item.get("Unit") or "")
+            )
+    body = "\n".join(lines)
+    if len(body) > 2200:
+        body = body[:2200] + "\n…"
+    return body
+
+
+def _ai_fail_message(out, ai_ready):
+    """Human-readable fail-soft copy. Deterministic board stays authoritative."""
+    reason = str(getattr(out, "reason", "") or "").strip()
+    low = reason.lower()
+    if any(x in low for x in ("rate limit", "tokens per minute", "tpm", "429", "quota")):
         return (
-            "\nUpstox tape loaded but no statement/ratio/news rows — "
-            "say evidence is thin; do not invent PE or results.\n"
+            "AI paused — provider rate limit. Deterministic flags above remain valid. "
+            "Wait about a minute, then try Interpret again."
         )
-    return "\nVerified Upstox dossier facts (cite only these; never invent):\n" + "\n".join(lines)
+    if any(x in low for x in ("json", "malformed", "failed to validate", "not a recoverable")):
+        return (
+            "AI returned unreadable output — no dossier shown. "
+            "Deterministic flags above remain valid. Try Interpret once more."
+        )
+    if any(x in low for x in ("timeout", "unavailable", "connection")):
+        return (
+            "AI provider unreachable — no dossier shown. "
+            "Deterministic flags above remain valid."
+        )
+    line = "AI did not produce a grounded reading — no verdict is shown."
+    if reason:
+        line += " " + (reason[:220] + ("…" if len(reason) > 220 else ""))
+    if not ai_ready:
+        line += " Configure [ai] AI_API_KEY / AI_PROVIDER in Streamlit secrets if you want a reading."
+    return line
 
 
 books = st.session_state.get("cc_books")
@@ -283,39 +334,61 @@ if run_ai:
         store = st.session_state.setdefault("asset_intel_ai_hour", {})
         ck = "|".join(
             (
-                "asset-intel-v9",
+                "asset-intel-v10",
                 pack.key,
                 str((tape or {}).get("retrieved_at") or ""),
                 str(getattr(ai_cfg, "provider", "") or ""),
             )
         )
         hit = store.get(ck) if isinstance(store, dict) else None
+        fail_hit = store.get(ck + "|fail") if isinstance(store, dict) else None
         reuse = isinstance(hit, dict) and (time.time() - float(hit.get("ts") or 0) < 3600)
+        recent_fail = (
+            isinstance(fail_hit, dict)
+            and (time.time() - float(fail_hit.get("ts") or 0) < 90)
+        )
         if reuse:
             out = hit["out"]
+        elif recent_fail:
+            out = fail_hit["out"]
+            st.info("AI was rate-limited or failed recently — waiting before another call. Deterministic board is still valid.")
         else:
             question = (
-                pack_prompt_extras(pack)
+                _slim_pack_prompt(pack)
                 + _upstox_prompt(tape)
-                + "\nDossier for ONE instrument only: %s (%s). "
-                "Output findings that each start with exactly one label: "
-                "Position, Fundamentals, Events, Sentiment, Uncertainty, Bottom line. "
-                "RESTATE only numbers that appear in Verified parameters / Upstox dossier facts above. "
-                "Do not compute multiples, premiums, yields, XIRR, ROI, or peer spreads. "
-                "Do not invent PE, sector PE, dividend yield, or catalysts. "
-                "If a field is missing, write 'missing on tape' — never back-solve from another field. "
-                "No buy/sell/rebalance language."
+                + "\nONE instrument: %s (%s). "
+                "Findings must start with: Position | Fundamentals | Events | "
+                "Sentiment | Uncertainty | Bottom line. "
+                "Restate numbers from the verified lists above only. "
+                "No invented PE/yield/XIRR. No buy/sell."
                 % (pack.symbol or pack.name or "instrument", pack.kind or "")
             )
+            if len(question) > 4500:
+                question = question[:4500] + "\n…"
             with st.spinner("AI is reading the Asset Intelligence pack…"):
                 out = intel_ai.run_ai_research(
                     brief=pack.brief,
-                    facts=getattr(briefing, "facts", ()) or (),
-                    evidence=getattr(briefing, "evidence", ()) or (),
+                    facts=(),
+                    evidence=(),
                     question=question,
                 )
-            if str(getattr(out, "status", "") or "") == "ok":
+            status = str(getattr(out, "status", "") or "")
+            reason_l = str(getattr(out, "reason", "") or "").lower()
+            if status not in ("ok",) and any(
+                x in reason_l for x in ("json", "malformed", "failed to validate", "not a recoverable")
+            ):
+                with st.spinner("AI output was malformed — one retry…"):
+                    out = intel_ai.run_ai_research(
+                        brief=pack.brief,
+                        facts=(),
+                        evidence=(),
+                        question=question,
+                    )
+                    status = str(getattr(out, "status", "") or "")
+            if status == "ok":
                 store[ck] = {"ts": time.time(), "out": out}
+            else:
+                store[ck + "|fail"] = {"ts": time.time(), "out": out}
         st.session_state[out_key] = out
         st.rerun()
 
@@ -326,14 +399,8 @@ elif stored is not None and getattr(stored, "status", "") == "ok" and getattr(st
     render_ai_assessment(st, stored.assessment)
     st.caption("Decision-support only. Not an order. Cite only verified rows.")
 elif stored is not None:
-    reason = str(getattr(stored, "reason", "") or "").strip()
-    line = "AI did not produce a grounded reading — no verdict is shown."
-    if reason:
-        line += " " + reason
-    if not ai_ready:
-        line += " Configure [ai] AI_API_KEY / AI_PROVIDER=groq in Streamlit secrets if you want a reading."
-    st.warning(line)
+    st.warning(_ai_fail_message(stored, ai_ready))
     st.caption(
-        "Deterministic green/red/watch flags above remain valid without AI. "
-        "Never treat a failed AI call as a neutral or positive assessment."
+        "Deterministic green / red / watch flags above remain valid without AI. "
+        "A failed AI call is never a neutral or positive assessment."
     )
