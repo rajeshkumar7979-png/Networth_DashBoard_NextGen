@@ -1,4 +1,4 @@
-# Northline daily self-audit — 2026-12-16T01:15:15Z
+# Northline daily self-audit — 2026-12-16T16:00:00Z
 
 - Critical: **0**
 - Warning: **2**
@@ -13,7 +13,7 @@
 - `info` **HOLDINGS_ASOF**: Holdings as_of values: ['2026-10-31', '2026-11-15']
 - `info` **HOLDINGS_ASOF_DIST**: Holdings as_of distribution: 2026-10-31:19, 2026-11-15:2
 - `warning` **HOLDINGS_STALE**: 19 fund(s) as_of >40d. UTI NIFTY NEXT 50 INDEX FUND - DIRECT GR (2026-10-31, 46d); SBI Contra Direct Plan Growth (2026-10-31, 46d); Quant Small Cap Fund Direct Plan Growth (2026-10-31, 46d); PARAG PARIKH FLEXI CAP FUND - DIRECT PLA (2026-10-31, 46d); Kotak Infrastructure & Economic Reform F (2026-10-31, 46d)
-- `info` **AMFI_SAVED**: AMFI cache saved_at=2026-12-16 00:39
+- `info` **AMFI_SAVED**: AMFI cache saved_at=2026-12-16 15:34
 - `info` **WORKFLOW_BOOK_GUARD**: Holdings workflow has committed-book size guard
 - `info` **GUARD_OK**: check_critical_files.py passed
 
