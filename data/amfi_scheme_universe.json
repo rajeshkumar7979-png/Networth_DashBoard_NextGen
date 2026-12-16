@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T06:51:37+00:00",
+  "fetched_at": "2026-12-16T15:34:54+00:00",
   "rows": [
     {
       "scheme_code": "135762",
@@ -8682,166 +8682,6 @@
       "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
     },
     {
-      "scheme_code": "145054",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FU0",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.062,
-      "nav_date": "28-Jun-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145053",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FW6",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.3782,
-      "nav_date": "26-Jun-2023",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145050",
-      "isin_primary": "INF903JA1FR6",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - GROWTH",
-      "nav": 16.5674,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145051",
-      "isin_primary": "INF903JA1FS4",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.952,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145056",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FX4",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.952,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145055",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FV8",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.4933,
-      "nav_date": "08-Sep-2023",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145052",
-      "isin_primary": "INF903JA1FT2",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.7426,
-      "nav_date": "27-Jun-2025",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145057",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FY2",
-      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.7426,
-      "nav_date": "27-Jun-2025",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145043",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FM7",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.062,
-      "nav_date": "28-Jun-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145048",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FO3",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 11.232,
-      "nav_date": "06-Jun-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145042",
-      "isin_primary": "INF903JA1FJ3",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - GROWTH",
-      "nav": 16.4193,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145045",
-      "isin_primary": "INF903JA1FL9",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.6568,
-      "nav_date": "27-Jun-2025",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145047",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FN5",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.4944,
-      "nav_date": "28-Jun-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145046",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FQ8",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.6568,
-      "nav_date": "27-Jun-2025",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145049",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FP0",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.8998,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
-      "scheme_code": "145044",
-      "isin_primary": "INF903JA1FK1",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.8998,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Money Market Fund)"
-    },
-    {
       "scheme_code": "119421",
       "isin_primary": "",
       "isin_secondary": "INF277K011C6",
@@ -10709,126 +10549,6 @@
       "nav": 1433.0702,
       "nav_date": "15-Dec-2026",
       "amc": "SBI Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146964",
-      "isin_primary": "INF903JA1HJ9",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1000.03,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146956",
-      "isin_primary": "INF903JA1HL5",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1067.4522,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146963",
-      "isin_primary": "INF903JA1HG5",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - GROWTH",
-      "nav": 1484.2408,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146962",
-      "isin_primary": "INF903JA1HH3",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1019.2982,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146957",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1HM3",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1019.2982,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146955",
-      "isin_primary": "INF903JA1HK7",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1049.5696,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146953",
-      "isin_primary": "INF903JA1HC4",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1000.03,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146958",
-      "isin_primary": "INF903JA1HE0",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1068.8381,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146959",
-      "isin_primary": "INF903JA1GZ7",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - GROWTH",
-      "nav": 1473.0906,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146960",
-      "isin_primary": "INF903JA1HA8",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1013.7931,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146961",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1HF7",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1013.7931,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
-    },
-    {
-      "scheme_code": "146954",
-      "isin_primary": "INF903JA1HD2",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 1048.3636,
-      "nav_date": "13-Sep-2024",
-      "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
     },
     {
@@ -15142,66 +14862,6 @@
       "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
     },
     {
-      "scheme_code": "150571",
-      "isin_primary": "INF903JA1LE2",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Flexicap Fund - Direct Plan - GROWTH",
-      "nav": 15.989,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
-      "scheme_code": "150573",
-      "isin_primary": "INF903JA1LF9",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 13.2301,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
-      "scheme_code": "150572",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LG7",
-      "scheme_name": "Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 13.2301,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
-      "scheme_code": "150568",
-      "isin_primary": "INF903JA1LB8",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - GROWTH",
-      "nav": 14.9992,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
-      "scheme_code": "150569",
-      "isin_primary": "INF903JA1LC6",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.4006,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
-      "scheme_code": "150570",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LD4",
-      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.4006,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Flexi Cap Fund)"
-    },
-    {
       "scheme_code": "144547",
       "isin_primary": "INF277K017K6",
       "isin_secondary": "",
@@ -18109,66 +17769,6 @@
       "nav": 99.1589,
       "nav_date": "15-Dec-2026",
       "amc": "SBI Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148509",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1JE6",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 16.8629,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148505",
-      "isin_primary": "INF903JA1JA4",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 15.4108,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148508",
-      "isin_primary": "INF903JA1JD8",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 16.8629,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148506",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1JB2",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 15.4108,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148507",
-      "isin_primary": "INF903JA1JC0",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH",
-      "nav": 24.4275,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
-    },
-    {
-      "scheme_code": "148504",
-      "isin_primary": "INF903JA1IZ3",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - GROWTH",
-      "nav": 22.3597,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Large Cap Fund)"
     },
     {
@@ -23346,8 +22946,8 @@
       "isin_primary": "INF174KA1EZ1",
       "isin_secondary": "",
       "scheme_name": "Kotak Pioneer Fund - Direct Plan - Growth",
-      "nav": 40.104,
-      "nav_date": "14-Dec-2026",
+      "nav": 40.115,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -23356,8 +22956,8 @@
       "isin_primary": "INF174KA1EW8",
       "isin_secondary": "",
       "scheme_name": "Kotak Pioneer Fund - Regular Plan - Growth",
-      "nav": 35.953,
-      "nav_date": "14-Dec-2026",
+      "nav": 35.961,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -23366,8 +22966,8 @@
       "isin_primary": "INF174KA1EU2",
       "isin_secondary": "INF174KA1EV0",
       "scheme_name": "Kotak Pioneer Fund - Regular Plan - Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 35.969,
-      "nav_date": "14-Dec-2026",
+      "nav": 35.978,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -23376,8 +22976,8 @@
       "isin_primary": "INF174KA1EX6",
       "isin_secondary": "INF174KA1EY4",
       "scheme_name": "Kotak Pioneer Fund - Direct Plan - Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 40.099,
-      "nav_date": "14-Dec-2026",
+      "nav": 40.11,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -25542,66 +25142,6 @@
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
     {
-      "scheme_code": "152677",
-      "isin_primary": "INF903JA1LQ6",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Business Cycle Fund - Direct Plan - GROWTH",
-      "nav": 11.3248,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "152676",
-      "isin_primary": "INF903JA1LR4",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 11.3248,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "152673",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LS2",
-      "scheme_name": "Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 11.3248,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "152678",
-      "isin_primary": "INF903JA1LN3",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Business Cycle Fund - Regular Plan - GROWTH",
-      "nav": 10.901,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "152674",
-      "isin_primary": "INF903JA1LO1",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.901,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "152675",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LP8",
-      "scheme_name": "Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.901,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
       "scheme_code": "119595",
       "isin_primary": "INF903J01NH5",
       "isin_secondary": "",
@@ -25747,126 +25287,6 @@
       "isin_secondary": "INF903J01F84",
       "scheme_name": "Sundaram Infrastructure Advantage Fund (Erstwhile Sundaram Capex Opportunities) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
       "nav": 52.5083,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153669",
-      "isin_primary": "INF903JA1LV6",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - GROWTH",
-      "nav": 10.2154,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153670",
-      "isin_primary": "INF903JA1LU8",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.2154,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153666",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LT0",
-      "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 10.2154,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153667",
-      "isin_primary": "INF903JA1LY0",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - GROWTH",
-      "nav": 9.9927,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153671",
-      "isin_primary": "INF903JA1LX2",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 9.9927,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "153668",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LW4",
-      "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 9.9927,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144835",
-      "isin_primary": "INF903JA1FA2",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Services Fund - Direct Plan - GROWTH",
-      "nav": 41.4828,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144836",
-      "isin_primary": "INF903JA1FB0",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 24.7062,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144837",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1FC8",
-      "scheme_name": "Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 24.7062,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144838",
-      "isin_primary": "INF903JA1EX7",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Services Fund - Regular Plan - GROWTH",
-      "nav": 37.7168,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144839",
-      "isin_primary": "INF903JA1EY5",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 22.4208,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
-    },
-    {
-      "scheme_code": "144834",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1EZ2",
-      "scheme_name": "Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 22.4208,
       "nav_date": "15-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
@@ -28076,8 +27496,8 @@
       "isin_primary": "INF740KA1PP3",
       "isin_secondary": "",
       "scheme_name": "DSP Value Fund - Direct Plan - Growth",
-      "nav": 25.969,
-      "nav_date": "14-Dec-2026",
+      "nav": 25.92,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28086,8 +27506,8 @@
       "isin_primary": "INF740KA1PQ1",
       "isin_secondary": "INF740KA1PR9",
       "scheme_name": "DSP Value Fund - Direct Plan - IDCW",
-      "nav": 19.669,
-      "nav_date": "14-Dec-2026",
+      "nav": 19.632,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28096,8 +27516,8 @@
       "isin_primary": "INF740KA1PM0",
       "isin_secondary": "",
       "scheme_name": "DSP Value Fund - Regular Plan - Growth",
-      "nav": 24.776,
-      "nav_date": "14-Dec-2026",
+      "nav": 24.729,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -28106,8 +27526,8 @@
       "isin_primary": "INF740KA1PN8",
       "isin_secondary": "INF740KA1PO6",
       "scheme_name": "DSP Value Fund - Regular Plan - IDCW",
-      "nav": 17.317,
-      "nav_date": "14-Dec-2026",
+      "nav": 17.284,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Value Fund)"
     },
@@ -30232,6 +29652,56 @@
       "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
     },
     {
+      "scheme_code": "150571",
+      "isin_primary": "INF903JA1LE2",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Flexicap Fund - Direct Plan - GROWTH",
+      "nav": 15.989,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
+    },
+    {
+      "scheme_code": "150573",
+      "isin_primary": "INF903JA1LF9",
+      "isin_secondary": "INF903JA1LG7",
+      "scheme_name": "Sundaram Flexicap Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 13.2301,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
+    },
+    {
+      "scheme_code": "150568",
+      "isin_primary": "INF903JA1LB8",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - GROWTH",
+      "nav": 14.9992,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
+    },
+    {
+      "scheme_code": "150569",
+      "isin_primary": "INF903JA1LC6",
+      "isin_secondary": "INF903JA1LD4",
+      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.4006,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
+    },
+    {
+      "scheme_code": "150570",
+      "isin_primary": "",
+      "isin_secondary": "INF903TT1LD4",
+      "scheme_name": "Sundaram Flexicap Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.4006,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Flexi Cap Fund)"
+    },
+    {
       "scheme_code": "150349",
       "isin_primary": "INF03VN01555",
       "isin_secondary": "INF03VN01548",
@@ -30796,8 +30266,8 @@
       "isin_primary": "INF2KCX01103",
       "isin_secondary": "",
       "scheme_name": "Choice Large & Mid Cap Fund - Direct Plan - Growth",
-      "nav": 10.4526,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.4542,
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -30806,8 +30276,8 @@
       "isin_primary": "INF2KCX01111",
       "isin_secondary": "",
       "scheme_name": "Choice Large & Mid Cap Fund - Regular Plan - Growth",
-      "nav": 10.4327,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.4338,
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large & Mid Cap Fund)"
     },
@@ -31689,6 +31159,46 @@
       "nav": 9.52,
       "nav_date": "15-Dec-2026",
       "amc": "Samco Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)"
+    },
+    {
+      "scheme_code": "148505",
+      "isin_primary": "INF903JA1JA4",
+      "isin_secondary": "INF903JA1JB2",
+      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 15.4108,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)"
+    },
+    {
+      "scheme_code": "148508",
+      "isin_primary": "INF903JA1JD8",
+      "isin_secondary": "INF903JA1JE6",
+      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 16.8629,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)"
+    },
+    {
+      "scheme_code": "148507",
+      "isin_primary": "INF903JA1JC0",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Direct Plan - GROWTH",
+      "nav": 24.4275,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)"
+    },
+    {
+      "scheme_code": "148504",
+      "isin_primary": "INF903JA1IZ3",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund) - Regular Plan - GROWTH",
+      "nav": 22.3597,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Equity Schemes - Large Cap Fund)"
     },
     {
@@ -36402,6 +35912,126 @@
       "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
     },
     {
+      "scheme_code": "152677",
+      "isin_primary": "INF903JA1LQ6",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Business Cycle Fund - Direct Plan - GROWTH",
+      "nav": 11.3248,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "152676",
+      "isin_primary": "INF903JA1LR4",
+      "isin_secondary": "INF903JA1LS2",
+      "scheme_name": "Sundaram Business Cycle Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 11.3248,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "152678",
+      "isin_primary": "INF903JA1LN3",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Business Cycle Fund - Regular Plan - GROWTH",
+      "nav": 10.901,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "152674",
+      "isin_primary": "INF903JA1LO1",
+      "isin_secondary": "INF903JA1LP8",
+      "scheme_name": "Sundaram Business Cycle Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.901,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "153669",
+      "isin_primary": "INF903JA1LV6",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - GROWTH",
+      "nav": 10.2154,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "153670",
+      "isin_primary": "INF903JA1LU8",
+      "isin_secondary": "INF903JA1LT0",
+      "scheme_name": "Sundaram Multi-Factor Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.2154,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "153667",
+      "isin_primary": "INF903JA1LY0",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - GROWTH",
+      "nav": 9.9927,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "153671",
+      "isin_primary": "INF903JA1LX2",
+      "isin_secondary": "INF903JA1LW4",
+      "scheme_name": "Sundaram Multi-Factor Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 9.9927,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "144835",
+      "isin_primary": "INF903JA1FA2",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Services Fund - Direct Plan - GROWTH",
+      "nav": 41.4828,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "144836",
+      "isin_primary": "INF903JA1FB0",
+      "isin_secondary": "INF903JA1FC8",
+      "scheme_name": "Sundaram Services Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 24.7062,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "144838",
+      "isin_primary": "INF903JA1EX7",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Services Fund - Regular Plan - GROWTH",
+      "nav": 37.7168,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
+      "scheme_code": "144839",
+      "isin_primary": "INF903JA1EY5",
+      "isin_secondary": "INF903JA1EZ2",
+      "scheme_name": "Sundaram Services Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 22.4208,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Equity Schemes - Thematic Fund)"
+    },
+    {
       "scheme_code": "120780",
       "isin_primary": "INF789F01VF3",
       "isin_secondary": "",
@@ -37316,8 +36946,8 @@
       "isin_primary": "INF1J2R01064",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY 50 ETF - Direct Plan",
-      "nav": 10.7147,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.618,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Equity ETF)"
     },
@@ -37326,8 +36956,8 @@
       "isin_primary": "INF1J2R01015",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET ETF - Direct Plan",
-      "nav": 12.3442,
-      "nav_date": "15-Dec-2026",
+      "nav": 12.2435,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Equity ETF)"
     },
@@ -37336,8 +36966,8 @@
       "isin_primary": "INF1J2R01148",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 ETF - Direct Plan",
-      "nav": 10.457,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.4004,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Equity ETF)"
     },
@@ -38306,8 +37936,8 @@
       "isin_primary": "INF1J2R01056",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH - Direct Plan - Growth",
-      "nav": 1090.892,
-      "nav_date": "15-Dec-2026",
+      "nav": 1091.0609,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Exchange Traded Funds (ETFs) - Other ETF)"
     },
@@ -38766,8 +38396,8 @@
       "isin_primary": "INF1J2R01106",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE GOLD ETF FOF - Regular Plan - Growth",
-      "nav": 11.3109,
-      "nav_date": "15-Dec-2026",
+      "nav": 11.2141,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
     },
@@ -38776,8 +38406,8 @@
       "isin_primary": "INF1J2R01098",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE GOLD ETF FOF - Direct Plan - Growth",
-      "nav": 11.3826,
-      "nav_date": "15-Dec-2026",
+      "nav": 11.2853,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
     },
@@ -38786,8 +38416,8 @@
       "isin_primary": "INF1J2R01155",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE SILVER ETF FOF - Direct Plan - Growth",
-      "nav": 5.169,
-      "nav_date": "15-Dec-2026",
+      "nav": 5.1057,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
     },
@@ -38796,8 +38426,8 @@
       "isin_primary": "INF1J2R01163",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE SILVER ETF FOF - Regular Plan - Growth",
-      "nav": 5.1485,
-      "nav_date": "15-Dec-2026",
+      "nav": 5.0854,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic))"
     },
@@ -47112,66 +46742,6 @@
       "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
     },
     {
-      "scheme_code": "152314",
-      "isin_primary": "INF903JA1LK9",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Direct Plan - GROWTH",
-      "nav": 13.7632,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
-      "scheme_code": "152316",
-      "isin_primary": "INF903JA1LL7",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 13.0837,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
-      "scheme_code": "152312",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LM5",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 13.0837,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
-      "scheme_code": "152311",
-      "isin_primary": "INF903JA1LH5",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - GROWTH",
-      "nav": 13.1852,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
-      "scheme_code": "152315",
-      "isin_primary": "INF903JA1LI3",
-      "isin_secondary": "",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.5343,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
-      "scheme_code": "152313",
-      "isin_primary": "",
-      "isin_secondary": "INF903JA1LJ1",
-      "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 12.5343,
-      "nav_date": "15-Dec-2026",
-      "amc": "Sundaram Mutual Fund",
-      "category": "Open Ended Schemes(Hybrid Scheme - Multi Asset Allocation)"
-    },
-    {
       "scheme_code": "148049",
       "isin_primary": "INF277K011Z7",
       "isin_secondary": "",
@@ -52089,6 +51659,46 @@
       "nav": 13.3262,
       "nav_date": "15-Dec-2026",
       "amc": "Shriram Mutual Fund",
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)"
+    },
+    {
+      "scheme_code": "152314",
+      "isin_primary": "INF903JA1LK9",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Multi Asset Allocation Fund - Direct Plan - GROWTH",
+      "nav": 13.7632,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)"
+    },
+    {
+      "scheme_code": "152316",
+      "isin_primary": "INF903JA1LL7",
+      "isin_secondary": "INF903JA1LM5",
+      "scheme_name": "Sundaram Multi Asset Allocation Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 13.0837,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)"
+    },
+    {
+      "scheme_code": "152311",
+      "isin_primary": "INF903JA1LH5",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - GROWTH",
+      "nav": 13.1852,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)"
+    },
+    {
+      "scheme_code": "152315",
+      "isin_primary": "INF903JA1LI3",
+      "isin_secondary": "INF903JA1LJ1",
+      "scheme_name": "Sundaram Multi Asset Allocation Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.5343,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Hybrid Schemes - Multi Asset Allocation Fund)"
     },
     {
@@ -66812,6 +66422,146 @@
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
     },
     {
+      "scheme_code": "145054",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FU0",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.062,
+      "nav_date": "28-Jun-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145053",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FW6",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.3782,
+      "nav_date": "26-Jun-2023",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145050",
+      "isin_primary": "INF903JA1FR6",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - GROWTH",
+      "nav": 16.5674,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145051",
+      "isin_primary": "INF903JA1FS4",
+      "isin_secondary": "INF903JA1FX4",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.952,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145055",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FV8",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.4933,
+      "nav_date": "08-Sep-2023",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145052",
+      "isin_primary": "INF903JA1FT2",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.7426,
+      "nav_date": "27-Jun-2025",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145057",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FY2",
+      "scheme_name": "Sundaram Money Market Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.7426,
+      "nav_date": "27-Jun-2025",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145043",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FM7",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.062,
+      "nav_date": "28-Jun-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145048",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FO3",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 11.232,
+      "nav_date": "06-Jun-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145042",
+      "isin_primary": "INF903JA1FJ3",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - GROWTH",
+      "nav": 16.4193,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145045",
+      "isin_primary": "INF903JA1FL9",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.6568,
+      "nav_date": "27-Jun-2025",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145047",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FN5",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.4944,
+      "nav_date": "28-Jun-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145046",
+      "isin_primary": "",
+      "isin_secondary": "INF903JA1FQ8",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 12.6568,
+      "nav_date": "27-Jun-2025",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
+      "scheme_code": "145044",
+      "isin_primary": "INF903JA1FK1",
+      "isin_secondary": "INF903JA1FP0",
+      "scheme_name": "Sundaram Money Market Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 10.8998,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Money Market Fund)"
+    },
+    {
       "scheme_code": "153703",
       "isin_primary": "INF579M01BG4",
       "isin_secondary": "",
@@ -67197,7 +66947,7 @@
       "isin_secondary": "INF2KCX01061",
       "scheme_name": "Choice Overnight Fund - Direct Plan - Daily IDCW",
       "nav": 100.1,
-      "nav_date": "15-Dec-2026",
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67207,7 +66957,7 @@
       "isin_secondary": "INF2KCX01079",
       "scheme_name": "Choice Overnight Fund - Regular Plan - Daily IDCW",
       "nav": 100.1,
-      "nav_date": "15-Dec-2026",
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67216,8 +66966,8 @@
       "isin_primary": "INF2KCX01087",
       "isin_secondary": "",
       "scheme_name": "Choice Overnight Fund - Direct Plan - Growth",
-      "nav": 102.4121,
-      "nav_date": "15-Dec-2026",
+      "nav": 102.4288,
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67226,8 +66976,8 @@
       "isin_primary": "INF2KCX01095",
       "isin_secondary": "",
       "scheme_name": "Choice Overnight Fund - Regular Plan - Growth",
-      "nav": 102.3629,
-      "nav_date": "15-Dec-2026",
+      "nav": 102.3794,
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67236,8 +66986,8 @@
       "isin_primary": "",
       "isin_secondary": "",
       "scheme_name": "Choice Overnight Fund - Direct Plan - Unclaimed Less than 3 years Redemption",
-      "nav": 101.8699,
-      "nav_date": "15-Dec-2026",
+      "nav": 101.8869,
+      "nav_date": "16-Dec-2026",
       "amc": "Choice Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67756,8 +67506,8 @@
       "isin_primary": "INF2ZPR01014",
       "isin_secondary": "",
       "scheme_name": "LAKSHYA OVERNIGHT FUND - Direct Plan - GROWTH",
-      "nav": 1012.8209,
-      "nav_date": "15-Dec-2026",
+      "nav": 1012.9816,
+      "nav_date": "16-Dec-2026",
       "amc": "Lakshya Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67766,8 +67516,8 @@
       "isin_primary": "INF2ZPR01022",
       "isin_secondary": "",
       "scheme_name": "LAKSHYA OVERNIGHT FUND - Regular Plan - GROWTH",
-      "nav": 1012.5491,
-      "nav_date": "15-Dec-2026",
+      "nav": 1012.7065,
+      "nav_date": "16-Dec-2026",
       "amc": "Lakshya Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67856,8 +67606,8 @@
       "isin_primary": "INF2ZSC01085",
       "isin_secondary": "INF2ZSC01069",
       "scheme_name": "Monarch Overnight Fund - Direct Plan - Monthly IDCW",
-      "nav": 1003.0799,
-      "nav_date": "15-Dec-2026",
+      "nav": 1003.2399,
+      "nav_date": "16-Dec-2026",
       "amc": "Monarch Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67866,8 +67616,8 @@
       "isin_primary": "INF2ZSC01028",
       "isin_secondary": "",
       "scheme_name": "Monarch Overnight Fund - Direct Plan - Growth",
-      "nav": 1014.4592,
-      "nav_date": "15-Dec-2026",
+      "nav": 1014.6209,
+      "nav_date": "16-Dec-2026",
       "amc": "Monarch Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -67876,8 +67626,8 @@
       "isin_primary": "INF2ZSC01010",
       "isin_secondary": "",
       "scheme_name": "Monarch Overnight Fund - Regular Plan - Growth",
-      "nav": 1014.2986,
-      "nav_date": "15-Dec-2026",
+      "nav": 1014.4586,
+      "nav_date": "16-Dec-2026",
       "amc": "Monarch Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
@@ -68009,6 +67759,106 @@
       "nav": 1000.0023,
       "nav_date": "15-Dec-2026",
       "amc": "Shriram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146964",
+      "isin_primary": "INF903JA1HJ9",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1000.03,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146956",
+      "isin_primary": "INF903JA1HL5",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1067.4522,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146963",
+      "isin_primary": "INF903JA1HG5",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Direct Plan - GROWTH",
+      "nav": 1484.2408,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146962",
+      "isin_primary": "INF903JA1HH3",
+      "isin_secondary": "INF903JA1HM3",
+      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1019.2982,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146955",
+      "isin_primary": "INF903JA1HK7",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1049.5696,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146953",
+      "isin_primary": "INF903JA1HC4",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1000.03,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146958",
+      "isin_primary": "INF903JA1HE0",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1068.8381,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146959",
+      "isin_primary": "INF903JA1GZ7",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Regular Plan - GROWTH",
+      "nav": 1473.0906,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146960",
+      "isin_primary": "INF903JA1HA8",
+      "isin_secondary": "INF903JA1HF7",
+      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1013.7931,
+      "nav_date": "15-Dec-2026",
+      "amc": "Sundaram Mutual Fund",
+      "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
+    },
+    {
+      "scheme_code": "146954",
+      "isin_primary": "INF903JA1HD2",
+      "isin_secondary": "",
+      "scheme_name": "Sundaram Overnight Fund - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
+      "nav": 1048.3636,
+      "nav_date": "13-Sep-2024",
+      "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Income/Debt Oriented Schemes - Overnight Fund)"
     },
     {
@@ -76226,8 +76076,8 @@
       "isin_primary": "INF1J2R01072",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY 50 INDEX FUND - Direct Plan - Growth",
-      "nav": 10.678,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.5816,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -76236,8 +76086,8 @@
       "isin_primary": "INF1J2R01080",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY 50 INDEX FUND - Regular Plan - Growth",
-      "nav": 10.5953,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.4995,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -76246,8 +76096,8 @@
       "isin_primary": "INF1J2R01023",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET INDEX FUND - Direct Plan - Growth",
-      "nav": 12.3293,
-      "nav_date": "15-Dec-2026",
+      "nav": 12.2287,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -76256,8 +76106,8 @@
       "isin_primary": "INF1J2R01031",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET INDEX FUND - Regular Plan - Growth",
-      "nav": 12.1651,
-      "nav_date": "15-Dec-2026",
+      "nav": 12.0655,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -76266,8 +76116,8 @@
       "isin_primary": "INF1J2R01122",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND - Direct Plan - Growth",
-      "nav": 10.4484,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.3919,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -76276,8 +76126,8 @@
       "isin_primary": "INF1J2R01130",
       "isin_secondary": "",
       "scheme_name": "ANGEL ONE NIFTY TOTAL MARKET MOMENTUM QUALITY 50 INDEX FUND - Regular Plan - Growth",
-      "nav": 10.3713,
-      "nav_date": "15-Dec-2026",
+      "nav": 10.315,
+      "nav_date": "16-Dec-2026",
       "amc": "Angel One Mutual Fund",
       "category": "Open Ended Schemes(Index Funds - Equity Funds)"
     },
@@ -82346,8 +82196,8 @@
       "isin_primary": "INF084M01EC8",
       "isin_secondary": "INF084M01ED6",
       "scheme_name": "Aditya Birla Sun Life Global Emerging Opportunities Fund - Direct Plan - IDCW",
-      "nav": 25.1133,
-      "nav_date": "14-Dec-2026",
+      "nav": 24.8297,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82356,8 +82206,8 @@
       "isin_primary": "INF084M01EB0",
       "isin_secondary": "",
       "scheme_name": "Aditya Birla Sun Life Global Emerging Opportunities Fund - Direct Plan - GROWTH",
-      "nav": 28.3943,
-      "nav_date": "14-Dec-2026",
+      "nav": 28.0737,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82366,8 +82216,8 @@
       "isin_primary": "INF084M01AU8",
       "isin_secondary": "INF084M01AV6",
       "scheme_name": "Aditya Birla Sun Life Global Emerging Opportunities Fund - Regular Plan - IDCW Re-investment",
-      "nav": 26.9235,
-      "nav_date": "14-Dec-2026",
+      "nav": 26.6191,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82376,8 +82226,8 @@
       "isin_primary": "INF084M01AT0",
       "isin_secondary": "",
       "scheme_name": "Aditya Birla Sun Life Global Emerging Opportunities Fund - Regular Plan - GROWTH",
-      "nav": 26.9191,
-      "nav_date": "14-Dec-2026",
+      "nav": 26.6147,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82386,8 +82236,8 @@
       "isin_primary": "INF084M01EH7",
       "isin_secondary": "",
       "scheme_name": "Aditya Birla Sun Life Global Excellence Equity Fund Of Fund - Direct Plan - GROWTH",
-      "nav": 41.6244,
-      "nav_date": "14-Dec-2026",
+      "nav": 41.0308,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82396,8 +82246,8 @@
       "isin_primary": "INF084M01AZ7",
       "isin_secondary": "",
       "scheme_name": "Aditya Birla Sun Life Global Excellence Equity Fund Of Fund - Regular Plan - GROWTH",
-      "nav": 38.8082,
-      "nav_date": "14-Dec-2026",
+      "nav": 38.2542,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82406,8 +82256,8 @@
       "isin_primary": "INF084M01EI5",
       "isin_secondary": "INF084M01EJ3",
       "scheme_name": "Aditya Birla Sun Life Global Excellence Equity Fund Of Fund",
-      "nav": 41.6456,
-      "nav_date": "14-Dec-2026",
+      "nav": 41.0518,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82416,8 +82266,8 @@
       "isin_primary": "INF084M01BA8",
       "isin_secondary": "INF084M01BB6",
       "scheme_name": "Aditya Birla Sun Life Global Excellence Equity Fund Of Fund - Regular Plan - IDCW Re-investment",
-      "nav": 38.8323,
-      "nav_date": "14-Dec-2026",
+      "nav": 38.2779,
+      "nav_date": "15-Dec-2026",
       "amc": "Aditya Birla Sun Life Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82666,8 +82516,8 @@
       "isin_primary": "INF740KA1QP1",
       "isin_secondary": "",
       "scheme_name": "DSP Global Innovation Overseas Equity Omni FoF - Direct Plan - Growth",
-      "nav": 19.5517,
-      "nav_date": "14-Dec-2026",
+      "nav": 19.3517,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82676,8 +82526,8 @@
       "isin_primary": "INF740KA1QQ9",
       "isin_secondary": "INF740KA1QR7",
       "scheme_name": "DSP Global Innovation Overseas Equity Omni FoF - Direct Plan - IDCW",
-      "nav": 19.5517,
-      "nav_date": "14-Dec-2026",
+      "nav": 19.3517,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82686,8 +82536,8 @@
       "isin_primary": "INF740KA1QM8",
       "isin_secondary": "",
       "scheme_name": "DSP Global Innovation Overseas Equity Omni FoF - Regular Plan - Growth",
-      "nav": 18.7161,
-      "nav_date": "14-Dec-2026",
+      "nav": 18.5243,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82696,8 +82546,8 @@
       "isin_primary": "INF740KA1QN6",
       "isin_secondary": "INF740KA1QO4",
       "scheme_name": "DSP Global Innovation Overseas Equity Omni FoF - Regular Plan - IDCW",
-      "nav": 18.7161,
-      "nav_date": "14-Dec-2026",
+      "nav": 18.5243,
+      "nav_date": "15-Dec-2026",
       "amc": "DSP Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83026,8 +82876,8 @@
       "isin_primary": "INF179KC1BO4",
       "isin_secondary": "",
       "scheme_name": "HDFC Developed World Overseas Equity Passive FOF",
-      "nav": 19.7,
-      "nav_date": "14-Dec-2026",
+      "nav": 19.362,
+      "nav_date": "15-Dec-2026",
       "amc": "HDFC Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83036,8 +82886,8 @@
       "isin_primary": "INF179KC1BP1",
       "isin_secondary": "",
       "scheme_name": "HDFC Developed World Overseas Equity Passive FOF",
-      "nav": 19.237,
-      "nav_date": "14-Dec-2026",
+      "nav": 18.906,
+      "nav_date": "15-Dec-2026",
       "amc": "HDFC Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83496,8 +83346,8 @@
       "isin_primary": "INF903J01OB6",
       "isin_secondary": "",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Direct Plan - GROWTH",
-      "nav": 43.9229,
-      "nav_date": "14-Dec-2026",
+      "nav": 43.372,
+      "nav_date": "15-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83506,8 +83356,8 @@
       "isin_primary": "INF903J01NZ7",
       "isin_secondary": "INF903J01OA8",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 34.2696,
-      "nav_date": "14-Dec-2026",
+      "nav": 33.8398,
+      "nav_date": "15-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83516,8 +83366,8 @@
       "isin_primary": "INF903J01EX1",
       "isin_secondary": "",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Regular Plan - GROWTH",
-      "nav": 39.5895,
-      "nav_date": "14-Dec-2026",
+      "nav": 39.092,
+      "nav_date": "15-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83526,8 +83376,8 @@
       "isin_primary": "INF903J01EY9",
       "isin_secondary": "INF903J01EZ6",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 29.7527,
-      "nav_date": "14-Dec-2026",
+      "nav": 29.3788,
+      "nav_date": "15-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83586,8 +83436,8 @@
       "isin_primary": "INF767K01SM1",
       "isin_secondary": "",
       "scheme_name": "LIC MF Gold Exchange Traded Fund",
-      "nav": 112.9163,
-      "nav_date": "15-Dec-2026",
+      "nav": 111.8763,
+      "nav_date": "16-Dec-2026",
       "amc": "LIC Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - Gold ETF)"
     },
@@ -96436,8 +96286,8 @@
       "isin_primary": "INF174KA1HE9",
       "isin_secondary": "INF174KA1HF6",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Regular Plan - IDCW Option",
-      "nav": 12.3848,
-      "nav_date": "14-Dec-2026",
+      "nav": 12.244,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96446,8 +96296,8 @@
       "isin_primary": "INF174KA1HD1",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Regular Plan - Growth",
-      "nav": 12.3844,
-      "nav_date": "14-Dec-2026",
+      "nav": 12.2436,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96456,8 +96306,8 @@
       "isin_primary": "INF174KA1HH2",
       "isin_secondary": "INF174KA1HI0",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Direct Plan - IDCW Option",
-      "nav": 13.1892,
-      "nav_date": "14-Dec-2026",
+      "nav": 13.0397,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96466,8 +96316,8 @@
       "isin_primary": "INF174KA1HG4",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Direct Plan - Growth",
-      "nav": 13.1912,
-      "nav_date": "14-Dec-2026",
+      "nav": 13.0417,
+      "nav_date": "15-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
