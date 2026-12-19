@@ -1,19 +1,19 @@
-# Northline daily self-audit — 2026-12-18T11:22:28Z
+# Northline daily self-audit — 2026-12-19T10:48:27Z
 
 - Critical: **0**
-- Warning: **2**
-- Info: **7**
+- Warning: **1**
+- Info: **8**
 - Auto-fixes: **0**
 - Healthy: **True**
 
 ## Issues
 - `warning` **NO_CASH_SHEET**: No Cash sheet in ['FD', 'MF', 'Stocks']
-- `info` **HISTORY_LAST**: Last history row date=2026-12-18 rows=58
+- `info` **HISTORY_LAST**: Last history row date=2026-12-19 rows=59
 - `info` **HOLDINGS_COUNT**: Holdings cache has 21 fund key(s)
-- `info` **HOLDINGS_ASOF**: Holdings as_of values: ['2026-10-31', '2026-11-15']
-- `info` **HOLDINGS_ASOF_DIST**: Holdings as_of distribution: 2026-10-31:19, 2026-11-15:2
-- `warning` **HOLDINGS_STALE**: 19 fund(s) as_of >40d. UTI NIFTY NEXT 50 INDEX FUND - DIRECT GR (2026-10-31, 48d); SBI Contra Direct Plan Growth (2026-10-31, 48d); Quant Small Cap Fund Direct Plan Growth (2026-10-31, 48d); PARAG PARIKH FLEXI CAP FUND - DIRECT PLA (2026-10-31, 48d); Kotak Infrastructure & Economic Reform F (2026-10-31, 48d)
-- `info` **AMFI_SAVED**: AMFI cache saved_at=2026-12-18 10:44
+- `info` **HOLDINGS_ASOF**: Holdings as_of values: ['2026-11-30', '2026-12-15']
+- `info` **HOLDINGS_ASOF_DIST**: Holdings as_of distribution: 2026-11-30:19, 2026-12-15:2
+- `info` **HOLDINGS_FRESH**: All cached fund holdings within 40 days of as_of
+- `info` **AMFI_SAVED**: AMFI cache saved_at=2026-12-19 10:15
 - `info` **WORKFLOW_BOOK_GUARD**: Holdings workflow has committed-book size guard
 - `info` **GUARD_OK**: check_critical_files.py passed
 
