@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:59:00+00:00",
+  "fetched_at": "2026-12-20T10:20:56+00:00",
   "rows": [
     {
       "scheme_code": "135762",
@@ -6526,8 +6526,8 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1EE2",
       "scheme_name": "Tata Liquid Fund - Direct Plan - Weekly IDCW Reinvestment Option",
-      "nav": 1071.371,
-      "nav_date": "19-Dec-2026",
+      "nav": 1071.5817,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -6536,8 +6536,8 @@
       "isin_primary": "",
       "isin_secondary": "INF277KA1EF9",
       "scheme_name": "Tata Liquid Fund - Regular Plan - Weekly IDCW Reinvestment Option",
-      "nav": 1066.2511,
-      "nav_date": "19-Dec-2026",
+      "nav": 1066.4561,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -6546,8 +6546,8 @@
       "isin_primary": "INF277K01YD8",
       "isin_secondary": "",
       "scheme_name": "Tata Liquid Fund - Regular Plan - Growth Option",
-      "nav": 4498.1185,
-      "nav_date": "19-Dec-2026",
+      "nav": 4498.9833,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -6557,7 +6557,7 @@
       "isin_secondary": "INF277K012D2",
       "scheme_name": "Tata Liquid Fund - Direct Plan - Daily Reinvestment of IDCW Option",
       "nav": 1001.5187,
-      "nav_date": "19-Dec-2026",
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -6566,8 +6566,8 @@
       "isin_primary": "INF277K01YE6",
       "isin_secondary": "",
       "scheme_name": "Tata Liquid Fund - Direct Plan - Growth Option",
-      "nav": 4560.3412,
-      "nav_date": "19-Dec-2026",
+      "nav": 4561.2379,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -6577,7 +6577,7 @@
       "isin_secondary": "INF277K011D4",
       "scheme_name": "Tata Liquid Fund - Regular Plan - Daily Reinvestment of IDCW Option",
       "nav": 1001.5157,
-      "nav_date": "19-Dec-2026",
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Liquid Fund)"
     },
@@ -10557,7 +10557,7 @@
       "isin_secondary": "INF277K019T3",
       "scheme_name": "Tata Overnight Fund - Direct Plan - Daily Reinvestment of Income Distribution cum capital withdrawal option",
       "nav": 1000.0006,
-      "nav_date": "19-Dec-2026",
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
     },
@@ -10567,7 +10567,7 @@
       "isin_secondary": "INF277K017T7",
       "scheme_name": "Tata Overnight Fund - Regular Plan - Daily Reinvestment of Income Distribution cum capital withdrawal option",
       "nav": 1000.0006,
-      "nav_date": "19-Dec-2026",
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
     },
@@ -10576,8 +10576,8 @@
       "isin_primary": "INF277K018T5",
       "isin_secondary": "",
       "scheme_name": "Tata Overnight Fund - Direct Plan - Growth Option",
-      "nav": 1476.6057,
-      "nav_date": "19-Dec-2026",
+      "nav": 1476.849,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
     },
@@ -10586,8 +10586,8 @@
       "isin_primary": "INF277K016T9",
       "isin_secondary": "",
       "scheme_name": "Tata Overnight Fund - Regular Plan - Growth Option",
-      "nav": 1463.5891,
-      "nav_date": "19-Dec-2026",
+      "nav": 1463.825,
+      "nav_date": "20-Dec-2026",
       "amc": "Tata Mutual Fund",
       "category": "Open Ended Schemes(Debt Scheme - Overnight Fund)"
     },
