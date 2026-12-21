@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T08:59:09Z",
+  "generated_at": "2026-12-21T20:28:44Z",
   "ok": true,
   "source_url": "https://api.tigzig.com/downloads/mf_portfolio_holdings.csv",
-  "tigzig_row_count": 24120,
+  "tigzig_row_count": 26005,
   "tigzig_fund_count": 24,
-  "tigzig_latest_month_end": "2026-10-31",
+  "tigzig_latest_month_end": "2026-11-30",
   "tigzig_months": [
     "2025-06-30",
     "2025-09-30",
@@ -18,7 +18,8 @@
     "2026-07-31",
     "2026-08-31",
     "2026-09-30",
-    "2026-10-31"
+    "2026-10-31",
+    "2026-11-30"
   ],
   "book_scheme_count": 21,
   "matched_count": 12,
@@ -27,13 +28,13 @@
     {
       "scheme_code": "120828",
       "fund_name": "Quant Small Cap Fund Direct Plan Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 112,
+      "holding_count": 114,
       "tigzig_name": "Axis Small Cap Fund",
       "tigzig_fund_code": "AXISSMALLCAP",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -47,20 +48,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "120465",
       "fund_name": "Axis Large Cap Fund Direct Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 50,
+      "holding_count": 51,
       "tigzig_name": "Axis Small Cap Fund",
       "tigzig_fund_code": "AXISSMALLCAP",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -74,20 +76,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "120323",
       "fund_name": "ICICI Prudential Value Discovery Fund Direct Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 70,
+      "holding_count": 83,
       "tigzig_name": "ICICI Prudential Value Fund",
       "tigzig_fund_code": "ICICIVALUE",
       "match_score": 0.75,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -101,20 +104,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "119250",
       "fund_name": "DSP Large Cap Fund Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 43,
+      "holding_count": 46,
       "tigzig_name": "HDFC Large Cap Fund",
       "tigzig_fund_code": "HDFCLARGECAP",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -128,20 +132,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "102000",
       "fund_name": "HDFC Large Cap Fund Growth - Regular",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 47,
+      "holding_count": 49,
       "tigzig_name": "HDFC Large Cap Fund",
       "tigzig_fund_code": "HDFCLARGECAP",
       "match_score": 1.0,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -155,20 +160,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "140228",
       "fund_name": "EDELWEISS MID CAP FUND - DIRECT PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 105,
+      "holding_count": 103,
       "tigzig_name": "HDFC Mid Cap Fund",
       "tigzig_fund_code": "HDFCMIDCAP",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -182,20 +188,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "120621",
       "fund_name": "ICICI PRUDENTIAL INFRASTRUCTURE FUND - DIRECT PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 84,
+      "holding_count": 83,
       "tigzig_name": "ICICI Prudential Focused Fund",
       "tigzig_fund_code": "ICICIFOCUSED",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -209,20 +216,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "147919",
       "fund_name": "ITI SMALL CAP FUND - DIRECT PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 86,
+      "holding_count": 85,
       "tigzig_name": "Axis Small Cap Fund",
       "tigzig_fund_code": "AXISSMALLCAP",
       "match_score": 0.5,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -236,20 +244,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "122639",
       "fund_name": "PARAG PARIKH FLEXI CAP FUND - DIRECT PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 108,
+      "holding_count": 106,
       "tigzig_name": "Parag Parikh Flexi Cap Fund",
       "tigzig_fund_code": "PPFASFLEXICAP",
       "match_score": 1.0,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -263,20 +272,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "119835",
       "fund_name": "SBI Contra Direct Plan Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 95,
+      "holding_count": 94,
       "tigzig_name": "SBI Contra Fund",
       "tigzig_fund_code": "SBICONTRA",
       "match_score": 1.0,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -290,20 +300,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "118989",
       "fund_name": "HDFC MID CAP FUND - DIRECT PLAN - GROWTH OPTION",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 80,
+      "holding_count": 77,
       "tigzig_name": "HDFC Mid Cap Fund",
       "tigzig_fund_code": "HDFCMIDCAP",
       "match_score": 1.0,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -317,20 +328,21 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     },
     {
       "scheme_code": "145137",
       "fund_name": "INVESCO INDIA SMALL CAP FUND - DIRECT GROWTH",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 75,
+      "holding_count": 76,
       "tigzig_name": "Nippon India Small Cap Fund",
       "tigzig_fund_code": "NIPPONSMALLCAP",
       "match_score": 0.6,
-      "tigzig_latest_month_end": "2026-10-31",
+      "tigzig_latest_month_end": "2026-11-30",
       "tigzig_months_available": [
         "2025-06-30",
         "2025-09-30",
@@ -344,7 +356,8 @@
         "2026-07-31",
         "2026-08-31",
         "2026-09-30",
-        "2026-10-31"
+        "2026-10-31",
+        "2026-11-30"
       ],
       "status": "same_as_of"
     }
@@ -353,25 +366,25 @@
     {
       "scheme_code": "133036",
       "fund_name": "Kotak Hybrid Equity Fund Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 118,
+      "holding_count": 119,
       "match_score": 0.2,
       "tigzig_name": "Kotak Flexi Cap Fund"
     },
     {
       "scheme_code": "133801",
       "fund_name": "Kotak Infrastructure & Economic Reform Fund Direct Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
-      "holding_count": 51,
+      "holding_count": 50,
       "match_score": 0.167,
       "tigzig_name": "Kotak Flexi Cap Fund"
     },
     {
       "scheme_code": "143903",
       "fund_name": "ICICI Prudential BHARAT 22 FOF Direct Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
       "holding_count": 5,
       "match_score": 0.4,
@@ -380,7 +393,7 @@
     {
       "scheme_code": "115833",
       "fund_name": "ICICI Prudential Gold ETF FoF Growth",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
       "holding_count": 7,
       "match_score": 0.333,
@@ -389,7 +402,7 @@
     {
       "scheme_code": "146381",
       "fund_name": "DSP NIFTY NEXT 50 INDEX FUND - DIRECT PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
       "holding_count": 51,
       "match_score": 0.0,
@@ -398,16 +411,16 @@
     {
       "scheme_code": "119091",
       "fund_name": "HDFC LIQUID FUND - DIRECT PLAN",
-      "as_of": "2026-11-15",
+      "as_of": "2026-12-15",
       "source": "openfin-cdn",
-      "holding_count": 158,
+      "holding_count": 145,
       "match_score": 0.333,
       "tigzig_name": "HDFC Focused Fund"
     },
     {
       "scheme_code": "119132",
       "fund_name": "HDFC Gold ETF Fund of Fund",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
       "holding_count": 2,
       "match_score": 0.25,
@@ -416,16 +429,16 @@
     {
       "scheme_code": "143269",
       "fund_name": "PARAG PARIKH LIQUID FUND-DIRECT PLAN-GROWTH",
-      "as_of": "2026-11-15",
+      "as_of": "2026-12-15",
       "source": "openfin-cdn",
-      "holding_count": 40,
+      "holding_count": 43,
       "match_score": 0.4,
       "tigzig_name": "Parag Parikh Flexi Cap Fund"
     },
     {
       "scheme_code": "143341",
       "fund_name": "UTI NIFTY NEXT 50 INDEX FUND - DIRECT GROWTH PLAN",
-      "as_of": "2026-10-31",
+      "as_of": "2026-11-30",
       "source": "openfin-cdn",
       "holding_count": 51,
       "match_score": 0.0,
