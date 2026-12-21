@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:05:07+00:00",
+  "fetched_at": "2026-12-21T12:14:08+00:00",
   "rows": [
     {
       "scheme_code": "135762",
@@ -22946,8 +22946,8 @@
       "isin_primary": "INF174KA1EZ1",
       "isin_secondary": "",
       "scheme_name": "Kotak Pioneer Fund - Direct Plan - Growth",
-      "nav": 40.429,
-      "nav_date": "17-Dec-2026",
+      "nav": 40.722,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -22956,8 +22956,8 @@
       "isin_primary": "INF174KA1EW8",
       "isin_secondary": "",
       "scheme_name": "Kotak Pioneer Fund - Regular Plan - Growth",
-      "nav": 36.24,
-      "nav_date": "17-Dec-2026",
+      "nav": 36.502,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -22966,8 +22966,8 @@
       "isin_primary": "INF174KA1EU2",
       "isin_secondary": "INF174KA1EV0",
       "scheme_name": "Kotak Pioneer Fund - Regular Plan - Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 36.257,
-      "nav_date": "17-Dec-2026",
+      "nav": 36.518,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -22976,8 +22976,8 @@
       "isin_primary": "INF174KA1EX6",
       "isin_secondary": "INF174KA1EY4",
       "scheme_name": "Kotak Pioneer Fund - Direct Plan - Reinvestment of Income Distribution cum capital withdrawal option",
-      "nav": 40.424,
-      "nav_date": "17-Dec-2026",
+      "nav": 40.717,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Equity Scheme - Sectoral/ Thematic)"
     },
@@ -80816,7 +80816,7 @@
       "isin_primary": "INF109K01W82",
       "isin_secondary": "",
       "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF - Direct Plan - Growth",
-      "nav": 72.1522,
+      "nav": 72.8509,
       "nav_date": "18-Dec-2026",
       "amc": "ICICI Prudential Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -80826,7 +80826,7 @@
       "isin_primary": "INF109K01W66",
       "isin_secondary": "INF109K01W74",
       "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF - Direct Plan - IDCW",
-      "nav": 55.7944,
+      "nav": 56.3347,
       "nav_date": "18-Dec-2026",
       "amc": "ICICI Prudential Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -80836,7 +80836,7 @@
       "isin_primary": "INF109K01811",
       "isin_secondary": "",
       "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF - Regular Plan - Growth",
-      "nav": 67.0013,
+      "nav": 67.6502,
       "nav_date": "18-Dec-2026",
       "amc": "ICICI Prudential Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -80846,7 +80846,7 @@
       "isin_primary": "INF109K01EB9",
       "isin_secondary": "INF109K01829",
       "scheme_name": "ICICI Prudential Income plus Arbitrage Omni FOF - Dividend Option - Regular Plan - IDCW",
-      "nav": 51.4128,
+      "nav": 51.9106,
       "nav_date": "18-Dec-2026",
       "amc": "ICICI Prudential Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Domestic)"
@@ -82556,8 +82556,8 @@
       "isin_primary": "INF251K01QT5",
       "isin_secondary": "",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - Growth Option",
-      "nav": 15.6641,
-      "nav_date": "17-Dec-2026",
+      "nav": 15.7791,
+      "nav_date": "18-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82566,8 +82566,8 @@
       "isin_primary": "INF251K01QU3",
       "isin_secondary": "INF251K01QV1",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Direct Plan - IDCW Option",
-      "nav": 15.6641,
-      "nav_date": "17-Dec-2026",
+      "nav": 15.7791,
+      "nav_date": "18-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82576,8 +82576,8 @@
       "isin_primary": "INF251K01QR9",
       "isin_secondary": "INF251K01QS7",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Regular Plan - IDCW Option",
-      "nav": 14.764,
-      "nav_date": "17-Dec-2026",
+      "nav": 14.872,
+      "nav_date": "18-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82586,8 +82586,8 @@
       "isin_primary": "INF251K01QQ1",
       "isin_secondary": "",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund - Regular Plan - Growth Option",
-      "nav": 14.764,
-      "nav_date": "17-Dec-2026",
+      "nav": 14.872,
+      "nav_date": "18-Dec-2026",
       "amc": "Baroda BNP Paribas Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -82996,8 +82996,8 @@
       "isin_primary": "INF179KC1BO4",
       "isin_secondary": "",
       "scheme_name": "HDFC Developed World Overseas Equity Passive FOF",
-      "nav": 19.724,
-      "nav_date": "17-Dec-2026",
+      "nav": 20.104,
+      "nav_date": "18-Dec-2026",
       "amc": "HDFC Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83006,8 +83006,8 @@
       "isin_primary": "INF179KC1BP1",
       "isin_secondary": "",
       "scheme_name": "HDFC Developed World Overseas Equity Passive FOF",
-      "nav": 19.259,
-      "nav_date": "17-Dec-2026",
+      "nav": 19.63,
+      "nav_date": "18-Dec-2026",
       "amc": "HDFC Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83466,8 +83466,8 @@
       "isin_primary": "INF903J01OB6",
       "isin_secondary": "",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Direct Plan - GROWTH",
-      "nav": 44.0607,
-      "nav_date": "17-Dec-2026",
+      "nav": 44.735,
+      "nav_date": "18-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83476,8 +83476,8 @@
       "isin_primary": "INF903J01NZ7",
       "isin_secondary": "INF903J01OA8",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Direct Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 34.3771,
-      "nav_date": "17-Dec-2026",
+      "nav": 34.9032,
+      "nav_date": "18-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83486,8 +83486,8 @@
       "isin_primary": "INF903J01EX1",
       "isin_secondary": "",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Regular Plan - GROWTH",
-      "nav": 39.7107,
-      "nav_date": "17-Dec-2026",
+      "nav": 40.3173,
+      "nav_date": "18-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -83496,8 +83496,8 @@
       "isin_primary": "INF903J01EY9",
       "isin_secondary": "INF903J01EZ6",
       "scheme_name": "Sundaram Global Brand Theme-Equity Active FOF - Regular Plan - IDCW (Income Distribution CUM Capital Withdrawal)",
-      "nav": 29.8438,
-      "nav_date": "17-Dec-2026",
+      "nav": 30.2997,
+      "nav_date": "18-Dec-2026",
       "amc": "Sundaram Mutual Fund",
       "category": "Open Ended Schemes(Other Scheme - FoF Overseas)"
     },
@@ -96366,7 +96366,7 @@
       "isin_primary": "INF174K01LW4",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Emerging Market Overseas Equity Active FOF - Direct Plan - Growth",
-      "nav": 34.301,
+      "nav": 34.636,
       "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
@@ -96376,7 +96376,7 @@
       "isin_primary": "INF174K01DX9",
       "isin_secondary": "INF174K01DW1",
       "scheme_name": "Kotak Global Emerging Market Overseas Equity Active FOF - Regular Plan - Payout of Income Distribution cum capital withdrawal option",
-      "nav": 31.372,
+      "nav": 31.678,
       "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
@@ -96386,7 +96386,7 @@
       "isin_primary": "INF174K01LX2",
       "isin_secondary": "INF174K01LY0",
       "scheme_name": "Kotak Global Emerging Market Overseas Equity Active FOF - Direct Plan - Payout of Income Distribution cum capital withdrawal option",
-      "nav": 34.445,
+      "nav": 34.782,
       "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
@@ -96396,7 +96396,7 @@
       "isin_primary": "INF174K01DV3",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Emerging Market Overseas Equity Active FOF - Regular Plan - Growth",
-      "nav": 31.369,
+      "nav": 31.676,
       "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
@@ -96406,8 +96406,8 @@
       "isin_primary": "INF174KA1HE9",
       "isin_secondary": "INF174KA1HF6",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Regular Plan - IDCW Option",
-      "nav": 12.8358,
-      "nav_date": "17-Dec-2026",
+      "nav": 13.0317,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96416,8 +96416,8 @@
       "isin_primary": "INF174KA1HD1",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Regular Plan - Growth",
-      "nav": 12.8354,
-      "nav_date": "17-Dec-2026",
+      "nav": 13.0313,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96426,8 +96426,8 @@
       "isin_primary": "INF174KA1HH2",
       "isin_secondary": "INF174KA1HI0",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Direct Plan - IDCW Option",
-      "nav": 13.6706,
-      "nav_date": "17-Dec-2026",
+      "nav": 13.8798,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
@@ -96436,8 +96436,8 @@
       "isin_primary": "INF174KA1HG4",
       "isin_secondary": "",
       "scheme_name": "Kotak Global Innovation Overseas Equity Active FOF - Direct Plan - Growth",
-      "nav": 13.6728,
-      "nav_date": "17-Dec-2026",
+      "nav": 13.8819,
+      "nav_date": "18-Dec-2026",
       "amc": "Kotak Mahindra Mutual Fund",
       "category": "Open Ended Schemes(Overseas Fund of Funds - Fund of Funds investing overseas)"
     },
