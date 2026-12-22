@@ -1,8 +1,5 @@
 # ==================================================
 # INTELLIGENCE — read-only synthesis desk (SPEC §4, R-3300+).
-#
-# Renders, network-free, the intelligence the Command Center already computed
-# on its run. Nothing here is an order. AI never runs on page load.
 # Deploy capital: user amount + horizon → ranked from session evidence.
 # ==================================================
 import streamlit as st
@@ -13,14 +10,10 @@ from lib.drivers import LIFETIME_PNL_CAPTION, PERIOD_DELTA_CAPTION, driver_sub_f
 from lib.run_context import header_valued_at, page_opened_ist, page_opened_label
 from lib.formatters import format_inr_compact
 from lib.ui import (
-    caption as ui_caption,
     empty_state as ui_empty,
     nav_shell as ui_nav,
     page_header_html as ui_page_header,
-    research_grid as ui_research_grid,
-    research_row as ui_research_row,
     section_header_html as ui_section,
-    status_pill as ui_pill,
     unavailable as ui_unavailable,
     watchlist as ui_watch,
 )
@@ -38,7 +31,6 @@ st.markdown(ui_page_header(
 _briefing = st.session_state.get("cc_intel_briefing")
 _research = st.session_state.get("cc_research_brief")
 _snapshot = st.session_state.get("cc_intel_snapshot")
-_rates = st.session_state.get("cc_rates") or {}
 
 if _briefing is None and _research is None and _snapshot is None:
     st.markdown(ui_empty(
@@ -48,10 +40,9 @@ if _briefing is None and _research is None and _snapshot is None:
     ), unsafe_allow_html=True)
     st.stop()
 
-# Deploy new capital — user amount + horizon; ranked from this session's evidence
 st.markdown(ui_section("Deploy new capital", "your amount · your horizon · book evidence · optional AI"), unsafe_allow_html=True)
 try:
-    from lib.intelligence.deploy_capital import render_deploy_analyzer
+    from lib.intelligence.deploy_ui import render_deploy_analyzer
     render_deploy_analyzer(st)
 except Exception as _exc:
     st.caption(f"Deploy advisor unavailable: {type(_exc).__name__}: {_exc}")
@@ -82,7 +73,7 @@ if _sig_raised:
 else:
     st.markdown(ui_empty("No signals raised this run.", "Info-level notes are demoted."), unsafe_allow_html=True)
 
-if _research is not None and _research.changes:
+if _research is not None and getattr(_research, "changes", None):
     _pnl_cs, _period_cs, _ = split_change_rows(_research.changes)
     if _pnl_cs:
         st.markdown(ui_section("Where today's P&L comes from", "lifetime, this mark"), unsafe_allow_html=True)
