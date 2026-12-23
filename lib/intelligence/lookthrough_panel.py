@@ -1,6 +1,5 @@
 # -------------------------------------------------
 # Look-through panel — family underlying concentration + coverage.
-# Uses fixed holdings cache (scheme + ISIN index) and lib.overlap.
 # -------------------------------------------------
 from __future__ import annotations
 
@@ -9,7 +8,42 @@ from dataclasses import dataclass, field
 from typing import Optional
 
 from lib.overlap import family_look_through, concentration_flags, holding_key
-from lib.intelligence.exposure import load_holdings_cache
+
+
+def load_holdings_cache():
+    """scheme_code + ISIN:… → holdings list (unwraps on-disk entry dicts)."""
+    import json
+    from pathlib import Path
+    try:
+        from lib.config import DATA_DIR
+        path = DATA_DIR / "mf_holdings_cache.json"
+    except Exception:
+        path = Path("data/mf_holdings_cache.json")
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    if not isinstance(data, dict):
+        return {}
+    out = {}
+    for key, val in data.items():
+        holdings_list, isin = None, None
+        if isinstance(val, list):
+            holdings_list = val
+        elif isinstance(val, dict):
+            h = val.get("holdings")
+            if isinstance(h, list):
+                holdings_list = h
+            isin = str(val.get("isin") or "").strip().upper() or None
+        if not holdings_list:
+            continue
+        sk = str(key).strip()
+        out[sk] = holdings_list
+        if isin:
+            out["ISIN:" + isin] = holdings_list
+    return out
 
 
 @dataclass
