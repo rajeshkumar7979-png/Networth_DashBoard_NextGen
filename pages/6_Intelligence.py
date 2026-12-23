@@ -1,6 +1,6 @@
 # ==================================================
 # INTELLIGENCE — read-only synthesis desk (SPEC §4, R-3300+).
-# Deploy capital: user amount + horizon → ranked from session evidence.
+# Deploy capital · look-through · Monte Carlo / stress.
 # ==================================================
 import streamlit as st
 import html as _html
@@ -46,6 +46,20 @@ try:
     render_deploy_analyzer(st)
 except Exception as _exc:
     st.caption(f"Deploy advisor unavailable: {type(_exc).__name__}: {_exc}")
+
+st.markdown(ui_section("Look-through", "hidden overlap · holdings coverage · concentration"), unsafe_allow_html=True)
+try:
+    from lib.intelligence.lookthrough_panel import render_lookthrough_panel
+    render_lookthrough_panel(st)
+except Exception as _exc:
+    st.caption(f"Look-through unavailable: {type(_exc).__name__}: {_exc}")
+
+st.markdown(ui_section("Risk engine", "Monte Carlo paths · stress scenarios"), unsafe_allow_html=True)
+try:
+    from lib.intelligence.risk_engine import render_risk_panel
+    render_risk_panel(st)
+except Exception as _exc:
+    st.caption(f"Risk engine unavailable: {type(_exc).__name__}: {_exc}")
 
 st.markdown(ui_section("Posture", "evidence & signals"), unsafe_allow_html=True)
 _all_sigs = list(getattr(_briefing, "signals", ()) or ()) if _briefing is not None else []
