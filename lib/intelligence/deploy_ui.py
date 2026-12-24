@@ -49,7 +49,7 @@ def run_ai_critique(session, *, amount, horizon_years, actions, summary, gaps) -
             if a.get("kind") in ("buffer", "top_up")
         )
         question = (
-            f"Owner may deploy ₹{amount:,.0f} over {horizon_years} years. "
+            f"Owner may deploy ₹{amount:,.0f} INR over {horizon_years} years (not FCNR). "
             f"Facts: {' | '.join(summary[:6])}. "
             f"Constraints: {' | '.join(gaps[:4])}. "
             f"Deterministic split: {plan_bits}. "
@@ -71,7 +71,6 @@ def _stem(name: str) -> str:
 
 
 def _enrich_with_lookthrough(session, plan):
-    """Dedupe top-ups and annotate with look-through concentration."""
     try:
         from lib.intelligence.lookthrough_panel import build_lookthrough_report, heavy_underlying_names
         lt = build_lookthrough_report(session)
@@ -117,14 +116,14 @@ def render_deploy_analyzer(st) -> None:
     from lib.intelligence.deploy_capital import analyze_deploy
 
     st.caption(
-        "Your amount + horizon. Split is ranked from this session’s books, returns vs bench when present, "
-        "and signals. Not an order."
+        "**INR** amount + horizon. Ranking is **horizon-aware** (1y ≠ 5y) and uses only INR MF/liquid lines — "
+        "never FCNR/USD (FCNR is a USD product). Not an order."
     )
     c1, c2, c3, c4 = st.columns([1.3, 0.9, 1.0, 1.1])
     with c1:
-        amount = st.number_input("Amount (₹)", min_value=0.0, value=0.0, step=50_000.0, key="deploy_amount_input")
+        amount = st.number_input("Amount (₹ INR)", min_value=0.0, value=0.0, step=50_000.0, key="deploy_amount_input")
     with c2:
-        horizon = st.selectbox("Horizon (y)", [1, 3, 5, 7, 10, 15], index=2, key="deploy_horizon_input")
+        horizon = st.selectbox("Horizon (y)", [1, 2, 3, 5, 7, 10, 15], index=3, key="deploy_horizon_input")
     with c3:
         buffer_pct = st.slider("Cash buffer %", 0.0, 0.40, 0.20, 0.05, key="deploy_buffer_pct")
     with c4:
@@ -160,37 +159,39 @@ def render_deploy_analyzer(st) -> None:
             return
 
     eq = f"{plan.equity_share_pct:.0f}%" if plan.equity_share_pct is not None else "n/a"
-    fc = f"{plan.fcnr_share_pct:.0f}%" if plan.fcnr_share_pct is not None else "n/a"
     st.markdown(
-        f"**₹{plan.amount:,.0f}** · **{plan.horizon_years}y** → "
-        f"buffer **₹{plan.buffer:,.0f}** · deploy **₹{plan.deployable:,.0f}** · equity {eq} · FCNR {fc}"
+        f"**₹{plan.amount:,.0f} INR** · **{plan.horizon_years}y** → "
+        f"buffer **₹{plan.buffer:,.0f}** · deploy **₹{plan.deployable:,.0f}** · equity sleeve {eq}"
     )
 
     top_ups = [a for a in plan.ranked_actions if a.get("kind") == "top_up"]
     buffers = [a for a in plan.ranked_actions if a.get("kind") == "buffer"]
     avoids = [a for a in plan.ranked_actions if a.get("kind") == "avoid"]
 
-    st.markdown("##### Suggested split")
+    st.markdown("##### Suggested INR split")
     rows = []
     for a in buffers + top_ups:
-        why = (a.get("detail") or "").split(";")[0].strip()[:100]
-        rows.append({"Action": a.get("title", "")[:56], "₹": float(a.get("amount") or 0), "Why": why})
+        why = (a.get("detail") or "").split(";")[0].strip()[:70]
+        rows.append({"Action": (a.get("title") or "")[:44], "₹": float(a.get("amount") or 0), "Why": why})
     if rows:
         try:
             import pandas as pd
-            df = pd.DataFrame(rows)
             st.dataframe(
-                df,
+                pd.DataFrame(rows),
                 hide_index=True,
                 use_container_width=True,
-                column_config={"₹": st.column_config.NumberColumn("₹", format="₹%.0f")},
+                column_config={
+                    "Action": st.column_config.TextColumn("Action", width="large"),
+                    "₹": st.column_config.NumberColumn("₹", format="₹%.0f", width="small"),
+                    "Why": st.column_config.TextColumn("Why", width="medium"),
+                },
             )
         except Exception:
             for r in rows:
                 st.markdown(f"- **{r['Action']}** — ₹{r['₹']:,.0f}")
 
     if plan.sleeve_gaps:
-        st.markdown("##### Constraints from your book")
+        st.markdown("##### Constraints")
         for g in plan.sleeve_gaps[:4]:
             st.markdown(f"- {g}")
 
@@ -198,24 +199,37 @@ def render_deploy_analyzer(st) -> None:
         st.markdown("##### AI critique")
         st.write(plan.ai_synthesis)
 
-    with st.expander("Scorecards & evidence", expanded=False):
+    with st.expander("Scorecards", expanded=False):
         if plan.scorecards:
             try:
                 import pandas as pd
                 sc = [{
-                    "Fund": c.name[:40], "Cat": c.category, "Score": c.score,
-                    "1Y%": c.ret_1y, "vs1Y": c.vs_bench_1y, "3Y%": c.ret_3y,
-                    "Value": round(c.current_value),
+                    "Fund": c.name[:32],
+                    "Cat": c.category,
+                    "Score": c.score,
+                    "1Y%": None if c.ret_1y is None else round(c.ret_1y, 1),
+                    "3Y%": None if c.ret_3y is None else round(c.ret_3y, 1),
+                    "₹L": round(c.current_value / 1e5, 1),
                 } for c in plan.scorecards[:8]]
-                st.dataframe(pd.DataFrame(sc), hide_index=True, use_container_width=True)
+                st.dataframe(
+                    pd.DataFrame(sc),
+                    hide_index=True,
+                    use_container_width=True,
+                    column_config={
+                        "Fund": st.column_config.TextColumn("Fund", width="medium"),
+                        "Cat": st.column_config.TextColumn("Cat", width="small"),
+                        "Score": st.column_config.NumberColumn("Sc", width="small"),
+                        "1Y%": st.column_config.NumberColumn("1Y", width="small"),
+                        "3Y%": st.column_config.NumberColumn("3Y", width="small"),
+                        "₹L": st.column_config.NumberColumn("₹L", width="small"),
+                    },
+                )
             except Exception:
                 pass
-        if plan.evidence_gaps:
-            st.caption("Gaps: " + " · ".join(plan.evidence_gaps[:4]))
 
     if avoids:
-        with st.expander(f"Prefer not to add more ({len(avoids)})", expanded=False):
+        with st.expander(f"Prefer not to add ({len(avoids)})", expanded=False):
             for a in avoids:
-                st.markdown(f"- {a.get('title','')}: {(a.get('detail') or '')[:120]}")
+                st.markdown(f"- {a.get('title','')}: {(a.get('detail') or '')[:100]}")
 
-    st.caption("Decision-support only. Look-through heavy names flagged with ⚠ when stacked.")
+    st.caption("Decision-support only. 1y favors liquid; 5y+ favors equity core. FCNR never a target for INR deploy.")
