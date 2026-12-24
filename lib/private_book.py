@@ -51,15 +51,10 @@ def _write_private_bytes(data: bytes, label: str) -> Tuple[Optional[Path], str]:
 
 
 def materialize_private_book() -> Tuple[Optional[Path], str]:
-    """Return durable workbook path when a *private* or *explicit* source exists.
-
-    source_label: path | b64 | url | sidecar | committed | none
-    Returns committed sample only when no private source is configured.
-    """
+    """Return durable workbook path when a *private* or *explicit* source exists."""
     status = "no private source configured"
     book = _secrets_book()
 
-    # 1) Explicit path (env / secrets) — always first
     for raw in (
         (os.environ.get("NORTHLINE_BOOK_PATH") or "").strip(),
         (str(book.get("path") or "").strip() if book is not None and hasattr(book, "get") else ""),
@@ -77,7 +72,6 @@ def materialize_private_book() -> Tuple[Optional[Path], str]:
             status = f"path error: {type(exc).__name__}: {raw}"
             _set_status(status)
 
-    # 2) Secrets/env base64
     b64 = (os.environ.get("NORTHLINE_BOOK_B64") or "").strip()
     if not b64 and book is not None and hasattr(book, "get"):
         b64 = str(book.get("xlsx_b64") or book.get("content_b64") or "").strip()
@@ -95,7 +89,6 @@ def materialize_private_book() -> Tuple[Optional[Path], str]:
             status = f"xlsx_b64 decode failed: {type(exc).__name__}"
             _set_status(status)
 
-    # 3) URL
     url = (os.environ.get("NORTHLINE_BOOK_URL") or "").strip()
     if not url and book is not None and hasattr(book, "get"):
         url = str(book.get("url") or "").strip()
@@ -112,7 +105,6 @@ def materialize_private_book() -> Tuple[Optional[Path], str]:
             status = f"url fetch failed: {type(exc).__name__}"
             _set_status(status)
 
-    # 4) Repo sidecar / chunked parts (optional private deploy without secrets path)
     b64_text = ""
     if COMMITTED_B64.exists() and COMMITTED_B64.stat().st_size > 500:
         try:
@@ -140,12 +132,15 @@ def materialize_private_book() -> Tuple[Optional[Path], str]:
         except Exception as exc:
             status = f"sidecar decode failed: {type(exc).__name__}"
 
-    # 5) Committed plain xlsx — public sample only
     if COMMITTED_XLSX.exists() and COMMITTED_XLSX.stat().st_size > 100:
-        _set_status(
-            f"sample xlsx only · {COMMITTED_XLSX.stat().st_size} bytes · "
-            "set [book].path or NORTHLINE_BOOK_PATH for private book"
-        )
+        sz = COMMITTED_XLSX.stat().st_size
+        if sz > 20000:
+            _set_status(f"committed book · {sz} bytes · survives reboot")
+        else:
+            _set_status(
+                f"sample xlsx only · {sz} bytes · "
+                "set [book].path or NORTHLINE_BOOK_PATH for private book"
+            )
         return COMMITTED_XLSX, "committed"
 
     _set_status(status)
