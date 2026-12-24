@@ -1,7 +1,5 @@
 # -------------------------------------------------
 # Risk engine — Monte Carlo paths + historical stress.
-# Deterministic assumptions documented in ASSUMPTIONS.
-# Never invents a live forecast; samples from sleeve returns.
 # -------------------------------------------------
 from __future__ import annotations
 
@@ -210,16 +208,36 @@ def render_risk_panel(st, session=None) -> None:
     session = session if session is not None else st.session_state
     sleeves = sleeves_from_session(session)
     st.caption(
-        f"Sleeves — equity {sleeves.equity:.0%} · FCNR {sleeves.fcnr:.0%} · gold {sleeves.gold:.0%} · "
-        f"liquid {sleeves.liquid:.0%} · other {sleeves.other:.0%} · start ₹{sleeves.total_assets:,.0f}"
+        f"Sleeves used for simulation — equity {sleeves.equity:.0%} · FCNR/USD {sleeves.fcnr:.0%} · "
+        f"gold {sleeves.gold:.0%} · liquid {sleeves.liquid:.0%} · other {sleeves.other:.0%} · "
+        f"start ₹{sleeves.total_assets:,.0f}"
     )
-    c1, c2, c3 = st.columns([1, 1, 1])
+    c1, c2, c3 = st.columns([1, 1.2, 1])
     with c1:
-        years = st.selectbox("Horizon (years)", [3, 5, 7, 10], index=1, key="mc_years")
+        years = st.selectbox(
+            "Horizon (years)",
+            [1, 2, 3, 5, 7, 10],
+            index=3,
+            key="mc_years",
+            help="How far ahead to project portfolio value under random annual returns.",
+        )
     with c2:
-        n_paths = st.selectbox("Paths", [2000, 5000, 8000], index=2, key="mc_paths")
+        n_paths = st.selectbox(
+            "Simulations",
+            [1000, 2000, 5000, 8000],
+            index=2,
+            key="mc_paths",
+            help="Number of random future paths. More = smoother median/P10/P90. Not related to SIP or holdings count.",
+        )
     with c3:
-        run = st.button("Run Monte Carlo", type="primary", key="mc_run")
+        run = st.button("Run simulation", type="primary", key="mc_run")
+
+    st.caption(
+        "**What this is:** each simulation draws random yearly returns for equity / FCNR / gold / liquid "
+        "from long-run assumptions, then compounds your *current sleeve mix*. "
+        "Median / P10–P90 are the middle and wide range of those endings. "
+        "**P(drawdown >20%)** = share of paths where peak-to-trough fall exceeded 20%. Not a forecast."
+    )
 
     if run or "mc_last" in st.session_state:
         if run:
@@ -230,20 +248,35 @@ def render_risk_panel(st, session=None) -> None:
         k1, k2, k3, k4 = st.columns(4)
         k1.metric("Median end", f"₹{result.median_end/1e7:.2f} Cr")
         k2.metric("P10 – P90", f"₹{result.p10_end/1e7:.2f} – {result.p90_end/1e7:.2f} Cr")
-        k3.metric("P(DD > 20%)", f"{result.prob_dd_gt_20:.0%}")
+        k3.metric("P(drawdown >20%)", f"{result.prob_dd_gt_20:.0%}")
         k4.metric("Median CAGR", f"{result.median_cagr:.1%}")
         st.caption(result.assumptions_note)
 
-    st.markdown("##### Stress tests")
+    st.markdown("##### Stress tests (one-shot shocks on current mix)")
     stress_rows = []
     for s in all_stress(sleeves):
         if s is None:
             continue
-        stress_rows.append({"Scenario": s.label, "End ₹": round(s.end_value), "Change": f"{s.pct_change:+.1%}", "Note": s.note[:80]})
+        stress_rows.append({
+            "Scenario": s.label,
+            "End": round(s.end_value),
+            "Change": f"{s.pct_change:+.1%}",
+            "Note": s.note[:72],
+        })
     if stress_rows:
         try:
             import pandas as pd
-            st.dataframe(pd.DataFrame(stress_rows), hide_index=True, use_container_width=True)
+            st.dataframe(
+                pd.DataFrame(stress_rows),
+                hide_index=True,
+                use_container_width=True,
+                column_config={
+                    "Scenario": st.column_config.TextColumn("Scenario", width="medium"),
+                    "End": st.column_config.NumberColumn("End ₹", format="₹%.0f", width="small"),
+                    "Change": st.column_config.TextColumn("%", width="small"),
+                    "Note": st.column_config.TextColumn("Note", width="large"),
+                },
+            )
         except Exception:
             for r in stress_rows:
-                st.markdown(f"- **{r['Scenario']}**: {r['Change']} → ₹{r['End ₹']:,}")
+                st.markdown(f"- **{r['Scenario']}**: {r['Change']}")
