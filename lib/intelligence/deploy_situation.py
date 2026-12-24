@@ -1,8 +1,5 @@
-# Deploy situation pack — facts only, no product advice.
-# AI consumes this; deterministic code must not invent "1y=debt" rules.
+# Deploy situation — compact facts for a lean AI call (no product rules).
 from __future__ import annotations
-
-from typing import Any, Optional
 
 
 def _f(x):
@@ -10,9 +7,7 @@ def _f(x):
         if x is None:
             return None
         v = float(x)
-        if v != v:
-            return None
-        return v
+        return None if v != v else v
     except (TypeError, ValueError):
         return None
 
@@ -21,29 +16,28 @@ def _s(x):
     return str(x or "").strip()
 
 
+def _pct_label(v):
+    if v is None:
+        return "n/a"
+    x = float(v)
+    if x <= 1.5:
+        x *= 100.0
+    return f"{x:.1f}%"
+
+
 def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, buffer_pct: float) -> dict:
-    """Structured evidence for AI. Every field is observed or explicitly missing."""
     assets = session.get("cc_assets") or {}
     rates = session.get("cc_rates") or {}
     books = session.get("cc_books") or {}
-    brief = session.get("cc_research_brief")
-    news = session.get("cc_news_items") or session.get("cc_news_items_full") or []
 
     total = _f(assets.get("total_assets")) or _f(session.get("cc_net_worth"))
     cash = _f(session.get("cc_cash_total"))
-    if cash is None:
-        try:
-            from lib.cash_book import build_cash_book, cash_total
-            cash = cash_total(build_cash_book(session.get("cc_cash_raw")))
-        except Exception:
-            cash = None
 
     def pct(*keys):
         for k in keys:
             v = _f(session.get(k))
-            if v is None:
-                continue
-            return v
+            if v is not None:
+                return v
         return None
 
     equity = pct("cc_equity_ex_liquid_pct", "cc_equity_pct")
@@ -57,123 +51,133 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
     if fd is not None and hasattr(fd, "iterrows") and not getattr(fd, "empty", True):
         for _, row in fd.iterrows():
             rate = _f(row.get("ROI % p.a.") or row.get("ROI %") or row.get("Rate"))
-            cur = _f(row.get("Available Balance") or row.get("Principal Amount") or row.get("Current Value"))
-            ccy = _s(row.get("Currency") or "INR")
             if rate is not None:
-                fd_rates.append({"rate_pct": rate, "value": cur, "currency": ccy})
+                fd_rates.append(rate)
+    fd_rates = sorted(set(round(r, 2) for r in fd_rates))[:8]
 
-    mf_lines = []
+    mf_bits = []
     mf = books.get("mf")
     if mf is not None and hasattr(mf, "iterrows") and not getattr(mf, "empty", True):
+        rows = []
         for _, row in mf.iterrows():
             name = _s(row.get("Fund Name"))
             if not name:
                 continue
-            mf_lines.append({
-                "name": name[:60],
-                "value": _f(row.get("Current Value")),
-                "invested": _f(row.get("Invested Amount") or row.get("Invested")),
-                "ret_1y": _f(row.get("1Y %") or row.get("1Y")),
-                "ret_3y": _f(row.get("3Y %") or row.get("3Y")),
-                "vs_1y": _f(row.get("vs Nifty50 1Y")),
-                "vs_3y": _f(row.get("vs Nifty50 3Y")),
-            })
-    mf_lines = sorted(mf_lines, key=lambda x: -(x.get("value") or 0))[:12]
+            rows.append((
+                _f(row.get("Current Value")) or 0.0,
+                name[:40],
+                _f(row.get("1Y %") or row.get("1Y")),
+                _f(row.get("3Y %") or row.get("3Y")),
+            ))
+        rows.sort(key=lambda x: -x[0])
+        for val, name, r1, r3 in rows[:6]:
+            bit = f"{name} ₹{val/1e5:.1f}L"
+            if r1 is not None:
+                bit += f" 1Y={r1:.1f}%"
+            if r3 is not None:
+                bit += f" 3Y={r3:.1f}%"
+            mf_bits.append(bit)
 
     heavy = []
-    coverage = None
     try:
         from lib.intelligence.lookthrough_panel import build_lookthrough_report, heavy_underlying_names
         lt = build_lookthrough_report(session)
-        heavy = sorted(heavy_underlying_names(lt, 3.0))
-        coverage = lt.coverage_pct
+        heavy = [n for n in sorted(heavy_underlying_names(lt, 3.0)) if "cash" not in n.lower()][:6]
     except Exception:
         pass
 
-    synth = None
-    risks = []
-    if brief is not None:
-        s = getattr(brief, "synthesis", None)
-        if s is not None:
-            synth = _s(getattr(s, "summary", None) or s)[:500]
-        for r in list(getattr(brief, "risks", ()) or [])[:5]:
-            risks.append(_s(getattr(r, "label", None) or getattr(r, "message", None) or r)[:160])
-
-    headlines = []
-    for n in (news or [])[:8]:
-        if isinstance(n, dict):
-            headlines.append(_s(n.get("title") or n.get("headline"))[:120])
-        else:
-            headlines.append(_s(getattr(n, "title", None) or n)[:120])
-
-    missing = []
-    if not rates.get("gold_10g_inr"):
-        missing.append("gold_10g_inr")
-    if equity is None:
-        missing.append("equity_share")
-    if not any(m.get("ret_1y") is not None for m in mf_lines):
-        missing.append("mf_1y_returns")
-    if not headlines:
-        missing.append("fresh_news")
-    if coverage is None:
-        missing.append("holdings_coverage")
-
     return {
-        "currency": "INR",
-        "amount_inr": float(amount or 0),
-        "horizon_years": int(horizon_years or 5),
+        "amount": float(amount or 0),
+        "horizon_y": int(horizon_years or 5),
         "buffer_pct": float(buffer_pct or 0),
-        "portfolio": {
-            "total_assets_inr": total,
-            "cash_inr": cash,
-            "equity_share": equity,
-            "fcnr_usd_share": fcnr,
-            "gold_share": gold_s,
-            "liquid_share": liquid,
-            "inr_fd_share": inr_fd,
-        },
-        "market_marks": {
-            "usd_inr": rates.get("usd_inr"),
-            "gold_10g_inr": rates.get("gold_10g_inr"),
-            "as_of": rates.get("as_of") or rates.get("retrieved_at"),
-            "usd_inr_source": rates.get("usd_inr_source"),
-            "gold_source": rates.get("gold_source"),
-            "equities_source": rates.get("equities_source"),
-        },
-        "fd_book_rates": fd_rates[:15],
-        "mf_top_lines": mf_lines,
-        "lookthrough_heavy": heavy[:10],
-        "holdings_coverage_pct": coverage,
-        "research_synthesis": synth,
-        "research_risks": risks,
-        "headlines": [h for h in headlines if h],
-        "missing_evidence": missing,
-        "hard_rules": [
-            "Amount is INR — never recommend FCNR/USD deposits as destination for this cash.",
-            "Do not invent NAVs, PE ratios, or rates not present in this pack.",
-            "If India equity valuation / rate cycle cannot be judged from pack, say so as a gap.",
-            "Prefer top-ups of existing MF lines when evidence supports; name new products only if pack justifies.",
-            "Advice must change with situation (rates, gold, concentration, horizon, missing evidence) — not fixed 1y=debt 5y=equity slogans.",
-        ],
+        "total": total,
+        "cash": cash,
+        "equity": equity,
+        "fcnr": fcnr,
+        "gold": gold_s,
+        "liquid": liquid,
+        "inr_fd": inr_fd,
+        "gold_10g": rates.get("gold_10g_inr"),
+        "usd_inr": rates.get("usd_inr"),
+        "marks_as_of": rates.get("retrieved_at") or rates.get("as_of"),
+        "fd_rates": fd_rates,
+        "mf_bits": mf_bits,
+        "heavy": heavy,
     }
 
 
-def situation_prompt(pack: dict) -> str:
-    import json
-    body = json.dumps(pack, ensure_ascii=False, indent=1, default=str)
-    return (
-        "You are the portfolio intelligence desk for one family book. "
-        "Produce a deploy recommendation for the INR amount and horizon in the pack.\n\n"
-        "Rules:\n"
-        "- Ground every tilt in facts from the pack (sleeves, FD rates, gold mark, MF returns, "
-        "look-through concentration, research risks, headlines). Cite which fact.\n"
-        "- If evidence is missing (listed in missing_evidence), state the gap; do not invent PE/levels.\n"
-        "- Never route this INR amount into FCNR.\n"
-        "- Horizon matters only as risk of mark-to-market vs the *current* situation — "
-        "do not emit a canned '1 year = liquid, 5 year = equity' rule unless the pack's "
-        "rates/returns/concentration actually support that tilt today.\n"
-        "- Prefer existing fund lines in mf_top_lines when adding equity/debt exposure.\n"
-        "- Output 4–8 short bullets: (1) situation read, (2) what to do with the INR amount "
-        "with rough split, (3) what not to do, (4) evidence gaps. No order, no guarantees.\n\n"
-        f"SITUATION_PACK:\n{body}"
+def _money(v):
+    if v is None:
+        return "n/a"
+    try:
+        return f"₹{float(v):,.0f}"
+    except (TypeError, ValueError):
+        return "n/a"
+
+
+def compact_prompt(pack: dict) -> str:
+    lines = [
+        f"INR deploy request: ₹{pack['amount']:,.0f}, horizon {pack['horizon_y']} years, "
+        f"cash buffer {pack['buffer_pct']:.0%} of this amount.",
+        f"Book: total≈{_money(pack.get('total'))}, cash≈{_money(pack.get('cash'))}, "
+        f"equity {_pct_label(pack.get('equity'))}, gold {_pct_label(pack.get('gold'))}, "
+        f"liquid {_pct_label(pack.get('liquid'))}, INR-FD {_pct_label(pack.get('inr_fd'))}.",
+        f"Note: FCNR/USD is already {_pct_label(pack.get('fcnr'))} of the book — "
+        "this rupee amount cannot buy FCNR; ignore FCNR as a destination.",
+    ]
+    if pack.get("gold_10g") is not None or pack.get("usd_inr") is not None:
+        g = f"gold ₹{float(pack['gold_10g']):,.0f}/10g" if pack.get("gold_10g") is not None else ""
+        u = f"USD/INR {float(pack['usd_inr']):.2f}" if pack.get("usd_inr") is not None else ""
+        lines.append("Marks: " + " · ".join(x for x in (g, u, pack.get("marks_as_of") or "") if x))
+    if pack.get("fd_rates"):
+        lines.append("INR FD rates in book: " + ", ".join(f"{r}%" for r in pack["fd_rates"]))
+    if pack.get("mf_bits"):
+        lines.append("Largest MF lines: " + " | ".join(pack["mf_bits"][:5]))
+    if pack.get("heavy"):
+        lines.append("Look-through heavy names: " + ", ".join(pack["heavy"]))
+    lines.append(
+        "Task: Recommend how to place this INR amount. Ground every point in the numbers above. "
+        "Do not invent PE, policy rates, or NAVs. Prefer existing MF lines when adding equity. "
+        "If evidence is thin, say what is missing. 5-7 short bullets. No order."
     )
+    return "\n".join(lines)
+
+
+SYSTEM_DEPLOY = (
+    "You are a portfolio desk analyst for one family INR book. "
+    "Respond only from the facts in the user message. "
+    "Never suggest FCNR/USD for an INR deploy. "
+    "Never invent market levels not provided. "
+    "Do not recite generic 1y=debt / 5y=equity rules unless the given numbers support that tilt today."
+)
+
+
+def facts_read_without_ai(pack: dict) -> str:
+    bits = []
+    bits.append(
+        f"**Situation (facts only — AI offline or rate-limited):** "
+        f"₹{pack['amount']:,.0f} INR over {pack['horizon_y']}y, buffer {pack['buffer_pct']:.0%}."
+    )
+    bits.append(
+        f"• Book mix: equity {_pct_label(pack.get('equity'))}, gold {_pct_label(pack.get('gold'))}, "
+        f"liquid {_pct_label(pack.get('liquid'))}, INR-FD {_pct_label(pack.get('inr_fd'))}, "
+        f"total {_money(pack.get('total'))}."
+    )
+    bits.append(
+        f"• FCNR/USD is {_pct_label(pack.get('fcnr'))} of assets — **context only**; "
+        "this rupee amount cannot be placed into FCNR."
+    )
+    if pack.get("fd_rates"):
+        bits.append(f"• Your INR FD book shows rates: {', '.join(f'{r}%' for r in pack['fd_rates'])}.")
+    if pack.get("gold_10g") is not None:
+        bits.append(f"• Gold mark ₹{float(pack['gold_10g']):,.0f} / 10g.")
+    if pack.get("mf_bits"):
+        bits.append("• Largest MF lines: " + "; ".join(pack["mf_bits"][:4]))
+    if pack.get("heavy"):
+        bits.append("• Look-through concentration: " + ", ".join(pack["heavy"][:5]))
+    bits.append(
+        "• **No AI ranking this run** (provider limit or missing key). "
+        "Retry in ~30s, or open Command Center then retry. "
+        "We do not invent a product split without the model when the API is unavailable."
+    )
+    return "\n\n".join(bits)
