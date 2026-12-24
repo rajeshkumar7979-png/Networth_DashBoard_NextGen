@@ -1,4 +1,4 @@
-# Deploy situation — compact facts for a lean AI call (no product rules).
+# Compact deploy facts for plain-text AI.
 from __future__ import annotations
 
 
@@ -40,12 +40,6 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
                 return v
         return None
 
-    equity = pct("cc_equity_ex_liquid_pct", "cc_equity_pct")
-    fcnr = pct("cc_fcnr_pct")
-    gold_s = pct("cc_gold_pct")
-    liquid = pct("cc_liquid_pct")
-    inr_fd = pct("cc_inr_fd_pct")
-
     fd_rates = []
     fd = books.get("fd")
     if fd is not None and hasattr(fd, "iterrows") and not getattr(fd, "empty", True):
@@ -53,7 +47,7 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
             rate = _f(row.get("ROI % p.a.") or row.get("ROI %") or row.get("Rate"))
             if rate is not None:
                 fd_rates.append(rate)
-    fd_rates = sorted(set(round(r, 2) for r in fd_rates))[:8]
+    fd_rates = sorted(set(round(r, 2) for r in fd_rates))[:6]
 
     mf_bits = []
     mf = books.get("mf")
@@ -63,26 +57,23 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
             name = _s(row.get("Fund Name"))
             if not name:
                 continue
-            rows.append((
-                _f(row.get("Current Value")) or 0.0,
-                name[:40],
-                _f(row.get("1Y %") or row.get("1Y")),
-                _f(row.get("3Y %") or row.get("3Y")),
-            ))
+            rows.append((_f(row.get("Current Value")) or 0.0, name[:36],
+                         _f(row.get("1Y %") or row.get("1Y")),
+                         _f(row.get("3Y %") or row.get("3Y"))))
         rows.sort(key=lambda x: -x[0])
-        for val, name, r1, r3 in rows[:6]:
+        for val, name, r1, r3 in rows[:5]:
             bit = f"{name} ₹{val/1e5:.1f}L"
             if r1 is not None:
-                bit += f" 1Y={r1:.1f}%"
+                bit += f" 1Y {r1:.0f}%"
             if r3 is not None:
-                bit += f" 3Y={r3:.1f}%"
+                bit += f" 3Y {r3:.0f}%"
             mf_bits.append(bit)
 
     heavy = []
     try:
         from lib.intelligence.lookthrough_panel import build_lookthrough_report, heavy_underlying_names
         lt = build_lookthrough_report(session)
-        heavy = [n for n in sorted(heavy_underlying_names(lt, 3.0)) if "cash" not in n.lower()][:6]
+        heavy = [n for n in sorted(heavy_underlying_names(lt, 3.0)) if "cash" not in n.lower()][:5]
     except Exception:
         pass
 
@@ -92,92 +83,58 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
         "buffer_pct": float(buffer_pct or 0),
         "total": total,
         "cash": cash,
-        "equity": equity,
-        "fcnr": fcnr,
-        "gold": gold_s,
-        "liquid": liquid,
-        "inr_fd": inr_fd,
+        "equity": pct("cc_equity_ex_liquid_pct", "cc_equity_pct"),
+        "fcnr": pct("cc_fcnr_pct"),
+        "gold": pct("cc_gold_pct"),
+        "liquid": pct("cc_liquid_pct"),
+        "inr_fd": pct("cc_inr_fd_pct"),
         "gold_10g": rates.get("gold_10g_inr"),
         "usd_inr": rates.get("usd_inr"),
-        "marks_as_of": rates.get("retrieved_at") or rates.get("as_of"),
         "fd_rates": fd_rates,
         "mf_bits": mf_bits,
         "heavy": heavy,
     }
 
 
-def _money(v):
-    if v is None:
-        return "n/a"
-    try:
-        return f"₹{float(v):,.0f}"
-    except (TypeError, ValueError):
-        return "n/a"
-
-
-def compact_prompt(pack: dict) -> str:
-    lines = [
-        f"INR deploy request: ₹{pack['amount']:,.0f}, horizon {pack['horizon_y']} years, "
-        f"cash buffer {pack['buffer_pct']:.0%} of this amount.",
-        f"Book: total≈{_money(pack.get('total'))}, cash≈{_money(pack.get('cash'))}, "
-        f"equity {_pct_label(pack.get('equity'))}, gold {_pct_label(pack.get('gold'))}, "
-        f"liquid {_pct_label(pack.get('liquid'))}, INR-FD {_pct_label(pack.get('inr_fd'))}.",
-        f"Note: FCNR/USD is already {_pct_label(pack.get('fcnr'))} of the book — "
-        "this rupee amount cannot buy FCNR; ignore FCNR as a destination.",
-    ]
-    if pack.get("gold_10g") is not None or pack.get("usd_inr") is not None:
-        g = f"gold ₹{float(pack['gold_10g']):,.0f}/10g" if pack.get("gold_10g") is not None else ""
-        u = f"USD/INR {float(pack['usd_inr']):.2f}" if pack.get("usd_inr") is not None else ""
-        lines.append("Marks: " + " · ".join(x for x in (g, u, pack.get("marks_as_of") or "") if x))
-    if pack.get("fd_rates"):
-        lines.append("INR FD rates in book: " + ", ".join(f"{r}%" for r in pack["fd_rates"]))
-    if pack.get("mf_bits"):
-        lines.append("Largest MF lines: " + " | ".join(pack["mf_bits"][:5]))
-    if pack.get("heavy"):
-        lines.append("Look-through heavy names: " + ", ".join(pack["heavy"]))
-    lines.append(
-        "Task: Recommend how to place this INR amount. Ground every point in the numbers above. "
-        "Do not invent PE, policy rates, or NAVs. Prefer existing MF lines when adding equity. "
-        "If evidence is thin, say what is missing. 5-7 short bullets. No order."
-    )
-    return "\n".join(lines)
-
-
 SYSTEM_DEPLOY = (
-    "You are a portfolio desk analyst for one family INR book. "
-    "Respond only from the facts in the user message. "
-    "Never suggest FCNR/USD for an INR deploy. "
-    "Never invent market levels not provided. "
-    "Do not recite generic 1y=debt / 5y=equity rules unless the given numbers support that tilt today."
+    "Portfolio desk for one family INR book. "
+    "Answer in 5 short bullets max. "
+    "Only use numbers from the user message. "
+    "Never route INR to FCNR. "
+    "Never invent PE or policy rates. "
+    "Prefer existing MF lines when adding. "
+    "No preamble."
 )
 
 
-def facts_read_without_ai(pack: dict) -> str:
-    bits = []
-    bits.append(
-        f"**Situation (facts only — AI offline or rate-limited):** "
-        f"₹{pack['amount']:,.0f} INR over {pack['horizon_y']}y, buffer {pack['buffer_pct']:.0%}."
-    )
-    bits.append(
-        f"• Book mix: equity {_pct_label(pack.get('equity'))}, gold {_pct_label(pack.get('gold'))}, "
-        f"liquid {_pct_label(pack.get('liquid'))}, INR-FD {_pct_label(pack.get('inr_fd'))}, "
-        f"total {_money(pack.get('total'))}."
-    )
-    bits.append(
-        f"• FCNR/USD is {_pct_label(pack.get('fcnr'))} of assets — **context only**; "
-        "this rupee amount cannot be placed into FCNR."
-    )
+def compact_prompt(pack: dict) -> str:
+    g = f"gold ₹{float(pack['gold_10g']):,.0f}/10g" if pack.get("gold_10g") is not None else ""
+    u = f"USDINR {float(pack['usd_inr']):.2f}" if pack.get("usd_inr") is not None else ""
+    marks = " ".join(x for x in (g, u) if x)
+    lines = [
+        f"Deploy ₹{pack['amount']:,.0f} INR, {pack['horizon_y']}y, buffer {pack['buffer_pct']:.0%}.",
+        f"Mix equity {_pct_label(pack.get('equity'))} gold {_pct_label(pack.get('gold'))} "
+        f"liquid {_pct_label(pack.get('liquid'))} INR-FD {_pct_label(pack.get('inr_fd'))} "
+        f"total ₹{(pack.get('total') or 0)/1e7:.2f}Cr. "
+        f"FCNR is {_pct_label(pack.get('fcnr'))} of book — context only, not a destination.",
+    ]
+    if marks:
+        lines.append(marks)
     if pack.get("fd_rates"):
-        bits.append(f"• Your INR FD book shows rates: {', '.join(f'{r}%' for r in pack['fd_rates'])}.")
-    if pack.get("gold_10g") is not None:
-        bits.append(f"• Gold mark ₹{float(pack['gold_10g']):,.0f} / 10g.")
+        lines.append("FD rates: " + ", ".join(f"{r}%" for r in pack["fd_rates"]))
     if pack.get("mf_bits"):
-        bits.append("• Largest MF lines: " + "; ".join(pack["mf_bits"][:4]))
+        lines.append("MF: " + " · ".join(pack["mf_bits"][:4]))
     if pack.get("heavy"):
-        bits.append("• Look-through concentration: " + ", ".join(pack["heavy"][:5]))
-    bits.append(
-        "• **No AI ranking this run** (provider limit or missing key). "
-        "Retry in ~30s, or open Command Center then retry. "
-        "We do not invent a product split without the model when the API is unavailable."
+        lines.append("Heavy names: " + ", ".join(pack["heavy"]))
+    lines.append("Recommend split of this INR amount. Gaps if any.")
+    return "\n".join(lines)
+
+
+def facts_read_without_ai(pack: dict) -> str:
+    return (
+        f"**AI offline.** ₹{pack['amount']:,.0f} · {pack['horizon_y']}y · "
+        f"equity {_pct_label(pack.get('equity'))} · FD rates "
+        f"{', '.join(f'{r}%' for r in (pack.get('fd_rates') or [])[:5]) or 'n/a'} · "
+        f"top MF: {'; '.join((pack.get('mf_bits') or [])[:2]) or 'n/a'}. "
+        "Retry Rank in ~30s."
     )
-    return "\n\n".join(bits)
