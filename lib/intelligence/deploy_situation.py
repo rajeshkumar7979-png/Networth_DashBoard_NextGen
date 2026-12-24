@@ -1,4 +1,4 @@
-# Compact deploy facts for JSON-mode AI.
+# Compact deploy facts for plain-text AI.
 from __future__ import annotations
 
 
@@ -57,9 +57,12 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
             name = _s(row.get("Fund Name"))
             if not name:
                 continue
-            rows.append((_f(row.get("Current Value")) or 0.0, name[:36],
-                         _f(row.get("1Y %") or row.get("1Y")),
-                         _f(row.get("3Y %") or row.get("3Y"))))
+            rows.append((
+                _f(row.get("Current Value")) or 0.0,
+                name[:36],
+                _f(row.get("1Y %") or row.get("1Y")),
+                _f(row.get("3Y %") or row.get("3Y")),
+            ))
         rows.sort(key=lambda x: -x[0])
         for val, name, r1, r3 in rows[:5]:
             bit = f"{name} ₹{val/1e5:.1f}L"
@@ -102,7 +105,7 @@ SYSTEM_DEPLOY = (
     "Never route INR to FCNR. "
     "Never invent PE or policy rates. "
     "Prefer existing MF lines when adding. "
-    "Respond with JSON only."
+    "Answer in short bullets only."
 )
 
 
@@ -125,7 +128,7 @@ def compact_prompt(pack: dict) -> str:
         lines.append("MF: " + " · ".join(pack["mf_bits"][:4]))
     if pack.get("heavy"):
         lines.append("Heavy names: " + ", ".join(pack["heavy"]))
-    lines.append("Recommend split of this INR amount. Gaps if any.")
+    lines.append("Recommend how to place this INR. Mention gaps if evidence is thin.")
     return "\n".join(lines)
 
 
