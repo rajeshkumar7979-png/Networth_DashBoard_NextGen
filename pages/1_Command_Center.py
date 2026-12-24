@@ -1,6 +1,7 @@
 """Command Center loader.
 
 Loads pinned body from GitHub; optional session book upload; soft cash + L1 patches.
+After body runs, folds Cash in Hand into cc_assets / net worth.
 """
 from __future__ import annotations
 
@@ -72,6 +73,50 @@ def _apply_soft_patches(code: str) -> str:
     return code
 
 
+def _apply_cash_to_session() -> None:
+    """Post-body: fold Cash in Hand into cc_assets / net worth."""
+    try:
+        from lib.cash_book import build_cash_book, cash_total
+    except Exception:
+        return
+    raw = st.session_state.get("cc_cash_raw")
+    if raw is None:
+        return
+    try:
+        cash_df = build_cash_book(raw)
+        total = float(cash_total(cash_df) or 0.0)
+    except Exception:
+        return
+    if total <= 0:
+        return
+    st.session_state["cc_cash_df"] = cash_df
+    st.session_state["cc_cash_total"] = total
+    assets = dict(st.session_state.get("cc_assets") or {})
+    prev_cash = float(assets.get("Cash") or assets.get("cash") or 0)
+    assets["Cash"] = total
+    ta = float(assets.get("total_assets") or 0)
+    if ta > 0:
+        if prev_cash <= 0:
+            assets["total_assets"] = ta + total
+        else:
+            gap = max(0.0, total - prev_cash)
+            if gap > 1:
+                assets["total_assets"] = ta + gap
+    else:
+        assets["total_assets"] = total
+    st.session_state["cc_assets"] = assets
+    nw = st.session_state.get("cc_net_worth")
+    try:
+        nw_f = float(nw) if nw is not None else None
+    except (TypeError, ValueError):
+        nw_f = None
+    if nw_f is not None and prev_cash <= 0:
+        st.session_state["cc_net_worth"] = nw_f + total
+    ta2 = float(assets.get("total_assets") or 0)
+    if ta2 > 0:
+        st.session_state["cc_cash_pct"] = total / ta2
+
+
 try:
     _up = st.sidebar.file_uploader(
         "Replace book (.xlsx)",
@@ -139,6 +184,7 @@ try:
     if "cash_pct" in _code and "cash_pct =" not in _code:
         _code = "cash_pct = 0.0\ntotal_cash = 0.0\n" + _code
     exec(compile(_code, "Command_Center_loaded.py", "exec"), globals())
+    _apply_cash_to_session()
 except Exception as _exc:
     st.error("Command Center failed to load.")
     st.exception(_exc)
