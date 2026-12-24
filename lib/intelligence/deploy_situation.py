@@ -116,7 +116,8 @@ def compact_prompt(pack: dict) -> str:
         f"liquid {_pct_label(pack.get('liquid'))} INR-FD {_pct_label(pack.get('inr_fd'))} "
         f"total ₹{(pack.get('total') or 0)/1e7:.2f}Cr. "
         f"FCNR is {_pct_label(pack.get('fcnr'))} of book — context only, not a destination.",
-    ]n    if marks:
+    ]
+    if marks:
         lines.append(marks)
     if pack.get("fd_rates"):
         lines.append("FD rates: " + ", ".join(f"{r}%" for r in pack["fd_rates"]))
