@@ -1,4 +1,4 @@
-# Compact deploy facts for plain-text AI.
+# Compact deploy facts for JSON-mode AI.
 from __future__ import annotations
 
 
@@ -98,12 +98,11 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
 
 SYSTEM_DEPLOY = (
     "Portfolio desk for one family INR book. "
-    "Answer in 5 short bullets max. "
     "Only use numbers from the user message. "
     "Never route INR to FCNR. "
     "Never invent PE or policy rates. "
     "Prefer existing MF lines when adding. "
-    "No preamble."
+    "Respond with JSON only."
 )
 
 
@@ -117,8 +116,7 @@ def compact_prompt(pack: dict) -> str:
         f"liquid {_pct_label(pack.get('liquid'))} INR-FD {_pct_label(pack.get('inr_fd'))} "
         f"total ₹{(pack.get('total') or 0)/1e7:.2f}Cr. "
         f"FCNR is {_pct_label(pack.get('fcnr'))} of book — context only, not a destination.",
-    ]
-    if marks:
+    ]n    if marks:
         lines.append(marks)
     if pack.get("fd_rates"):
         lines.append("FD rates: " + ", ".join(f"{r}%" for r in pack["fd_rates"]))
