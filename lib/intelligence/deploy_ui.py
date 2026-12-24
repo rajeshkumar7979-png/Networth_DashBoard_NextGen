@@ -1,8 +1,5 @@
-# Deploy rank — plain HTTP chat (no json_object), short bullets.
+# Deploy rank — always-on book-facts engine. AI optional, never blocks.
 from __future__ import annotations
-
-import json
-import re
 
 
 def _pct(v) -> str:
@@ -17,111 +14,53 @@ def _pct(v) -> str:
     return f"{x:.1f}%"
 
 
-def _clean_answer(text: str) -> str:
-    raw = (text or "").strip()
-    if not raw:
-        return ""
+def _optional_ai_polish(pack: dict, rank_text: str) -> str:
     try:
-        data = json.loads(raw)
-        if isinstance(data, dict):
-            bullets = data.get("bullets") or data.get("points") or data.get("split")
-            if isinstance(bullets, list) and bullets:
-                lines = []
-                for b in bullets[:6]:
-                    if isinstance(b, dict):
-                        bit = " · ".join(
-                            str(b.get(k) or "")
-                            for k in ("action", "amount", "why", "what", "title")
-                            if b.get(k)
-                        )
-                        lines.append(f"• {bit or b}")
-                    else:
-                        lines.append(f"• {str(b).strip()}")
-                return "\n".join(lines)
-    except Exception:
-        pass
-    raw = re.sub(r"^```\w*\n?", "", raw)
-    raw = re.sub(r"\n?```$", "", raw)
-    lines = [ln.strip() for ln in raw.splitlines() if ln.strip()]
-    out = []
-    for ln in lines[:8]:
-        if not ln.startswith(("•", "-", "*")) and not ln[0].isdigit():
-            ln = f"• {ln}"
-        elif ln[0].isdigit():
-            ln = "• " + re.sub(r"^\d+[.)]\s*", "", ln)
-        out.append(ln)
-    return "\n".join(out) if out else raw
-
-
-def _direct_chat(config, system: str, user: str) -> str:
-    """Plain /chat/completions with NO response_format — avoids Groq JSON validate errors."""
-    import requests
-    from lib.intelligence.ai.config import AI_HTTP_USER_AGENT
-
-    key = getattr(config, "api_key", "") or ""
-    url = (getattr(config, "base_url", "") or "").rstrip("/") + "/chat/completions"
-    headers = {
-        "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
-        "User-Agent": AI_HTTP_USER_AGENT,
-        "Accept": "application/json",
-    }
-    body = {
-        "model": config.model,
-        "messages": [
-            {"role": "system", "content": system},
-            {"role": "user", "content": user},
-        ],
-        "temperature": 0.2,
-        "max_tokens": 450,
-    }
-    timeout = float(getattr(config, "timeout_seconds", 60) or 60)
-    r = requests.post(url, json=body, headers=headers, timeout=(5.0, timeout))
-    if r.status_code != 200:
-        detail = r.text[:240].replace("\n", " ")
-        raise RuntimeError(f"HTTP {r.status_code}: {detail}")
-    data = r.json()
-    content = data["choices"][0]["message"]["content"]
-    if not isinstance(content, str) or not content.strip():
-        raise RuntimeError("empty model content")
-    return content.strip()
-
-
-def run_lean_deploy_ai(pack: dict) -> tuple[str, str]:
-    from lib.intelligence.deploy_situation import compact_prompt, facts_read_without_ai
-
-    system = (
-        "You advise one family on deploying INR cash. "
-        "Use only numbers in the user message. "
-        "Never send INR to FCNR. Never invent PE or rates. "
-        "Reply with 3 to 5 short bullet lines. No JSON. No preamble."
-    )
-    user = compact_prompt(pack) + "\n\nWrite 3-5 short bullets for this INR deploy."
-
-    try:
-        from lib.intelligence.ai.config import load_ai_config, provider_is_configured
+        from lib.intelligence.ai.config import load_ai_config, provider_is_configured, AI_HTTP_USER_AGENT
+        import requests
 
         config = load_ai_config()
         if not provider_is_configured(config):
-            return "offline", facts_read_without_ai(pack)
-
-        text = _direct_chat(config, system, user)
-        return "ok", _clean_answer(text)
-    except Exception as exc:
-        msg = str(exc)
-        low = msg.lower()
-        if "rate limit" in low or "tpm" in low or "429" in low or "tokens per minute" in low:
-            return "rate_limited", facts_read_without_ai(pack)
-        short = msg.replace("\n", " ")[:180]
-        return "failed", facts_read_without_ai(pack) + f"\n\nError: {type(exc).__name__}: {short}"
+            return ""
+        key = getattr(config, "api_key", "") or ""
+        url = (getattr(config, "base_url", "") or "").rstrip("/") + "/chat/completions"
+        user = (
+            f"Book-facts split already computed:\n{rank_text}\n\n"
+            f"Situation: amount ₹{pack.get('amount')}, {pack.get('horizon_y')}y, "
+            f"equity {pack.get('equity')}, FD rates {pack.get('fd_rates')}.\n"
+            "In 2 short bullets, note only if something important is missing. "
+            "No JSON. No full rewrite."
+        )
+        body = {
+            "model": config.model,
+            "messages": [
+                {"role": "system", "content": "Brief portfolio note. 2 bullets max."},
+                {"role": "user", "content": user},
+            ],
+            "temperature": 0.2,
+            "max_tokens": 180,
+        }
+        headers = {
+            "Authorization": f"Bearer {key}",
+            "Content-Type": "application/json",
+            "User-Agent": AI_HTTP_USER_AGENT,
+        }
+        r = requests.post(url, json=body, headers=headers, timeout=(4.0, 20.0))
+        if r.status_code != 200:
+            return ""
+        content = r.json()["choices"][0]["message"].get("content") or ""
+        return str(content).strip()
+    except Exception:
+        return ""
 
 
 def render_deploy_analyzer(st) -> None:
     from lib.intelligence.deploy_situation import pack_deploy_situation
+    from lib.intelligence.deploy_rank_engine import rank_deploy, format_rank
 
     c1, c2, c3, c4 = st.columns([1.4, 0.8, 0.9, 1.0])
     with c1:
-        amount = st.number_input("₹ amount", min_value=0.0, value=150_000.0, step=50_000.0, key="deploy_amount_input")
+        amount = st.number_input("₹ amount", min_value=0.0, value=100_000.0, step=50_000.0, key="deploy_amount_input")
     with c2:
         horizon = st.selectbox("Years", [1, 2, 3, 5, 7, 10], index=3, key="deploy_horizon_input")
     with c3:
@@ -131,7 +70,7 @@ def render_deploy_analyzer(st) -> None:
         run = st.button("Rank", type="primary", use_container_width=True, key="deploy_run_btn")
 
     if not run and "deploy_ai_last" not in st.session_state:
-        st.caption("Open Command Center once, then Rank.")
+        st.caption("Open Command Center once, then Rank — book numbers first (AI polish optional).")
         return
 
     if run:
@@ -141,21 +80,20 @@ def render_deploy_analyzer(st) -> None:
             horizon_years=int(horizon),
             buffer_pct=float(buffer_pct),
         )
-        status, text = run_lean_deploy_ai(pack)
-        st.session_state["deploy_ai_last"] = {"pack": pack, "text": text, "status": status}
+        rank = rank_deploy(pack)
+        text = format_rank(rank)
+        polish = _optional_ai_polish(pack, text)
+        if polish:
+            text = text + "\n\n**AI note**\n" + polish
+        st.session_state["deploy_ai_last"] = {"pack": pack, "text": text, "status": "ok"}
     else:
         last = st.session_state["deploy_ai_last"]
-        pack, text, status = last["pack"], last["text"], last.get("status", "ok")
+        pack, text = last["pack"], last["text"]
 
-    tag = {
-        "ok": "AI",
-        "rate_limited": "rate-limit",
-        "offline": "offline",
-        "failed": "error",
-    }.get(status, status)
     st.markdown(
         f"**₹{pack['amount']:,.0f}** · {pack['horizon_y']}y · "
         f"equity {_pct(pack.get('equity'))} · gold {_pct(pack.get('gold'))} · "
-        f"liquid {_pct(pack.get('liquid'))} · FD {_pct(pack.get('inr_fd'))} · *{tag}*"
+        f"liquid {_pct(pack.get('liquid'))} · FD {_pct(pack.get('inr_fd'))} · "
+        f"*book-facts*"
     )
     st.markdown(text)
