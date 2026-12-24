@@ -1,11 +1,10 @@
-# Clean Deploy UI + grounded AI text extraction.
+# Clean Deploy UI + grounded AI text + look-through enrich.
 from __future__ import annotations
 
 from typing import Optional
 
 
 def format_ai_outcome(outcome) -> str:
-    """Human text only — never dump AIOutcome / AIAssessment."""
     status = getattr(outcome, "status", "") or ""
     if status not in ("ok",):
         reason = getattr(outcome, "reason", None) or status
@@ -63,6 +62,57 @@ def run_ai_critique(session, *, amount, horizon_years, actions, summary, gaps) -
         return f"AI fail-soft: {type(exc).__name__}: {exc}"
 
 
+def _stem(name: str) -> str:
+    import re
+    s = (name or "").lower()
+    s = re.sub(r"[-–]\s*(direct|regular).*", "", s, flags=re.I)
+    s = re.sub(r"\b(direct|regular|growth|plan|option)\b", "", s, flags=re.I)
+    return re.sub(r"\s+", " ", s).strip(" -")
+
+
+def _enrich_with_lookthrough(session, plan):
+    """Dedupe top-ups and annotate with look-through concentration."""
+    try:
+        from lib.intelligence.lookthrough_panel import build_lookthrough_report, heavy_underlying_names
+        lt = build_lookthrough_report(session)
+        heavy = heavy_underlying_names(lt, threshold_pct_assets=3.0)
+        heavy = {n for n in heavy if n and "cash" not in n and "liquid" not in n}
+    except Exception:
+        heavy = set()
+
+    if heavy:
+        gap = "Look-through heavy (≥3% assets): " + ", ".join(sorted(heavy)[:8])
+        gaps = list(plan.sleeve_gaps or [])
+        if gap not in gaps:
+            plan.sleeve_gaps = gaps + [gap]
+
+    actions = list(plan.ranked_actions or [])
+    buffer_a = [a for a in actions if a.get("kind") == "buffer"]
+    top = [a for a in actions if a.get("kind") == "top_up"]
+    other = [a for a in actions if a.get("kind") not in ("buffer", "top_up")]
+    seen = set()
+    unique = []
+    for a in top:
+        stn = _stem(a.get("fund") or a.get("title") or "")
+        if stn in seen:
+            continue
+        seen.add(stn)
+        low = (a.get("fund") or a.get("title") or "").lower()
+        hit = [h for h in heavy if any(tok in low for tok in h.split()[:2] if len(tok) > 3)]
+        a = dict(a)
+        if hit:
+            a["detail"] = ((a.get("detail") or "") + f"; look-through stack vs {hit[0][:28]}").strip("; ")
+            a["title"] = (a.get("title") or "") + " ⚠"
+        unique.append(a)
+    deployable = float(plan.deployable or 0)
+    if unique and deployable > 0:
+        each = deployable / len(unique)
+        for a in unique:
+            a["amount"] = round(each, 2)
+    plan.ranked_actions = buffer_a + unique + other
+    return plan
+
+
 def render_deploy_analyzer(st) -> None:
     from lib.intelligence.deploy_capital import analyze_deploy
 
@@ -93,6 +143,7 @@ def render_deploy_analyzer(st) -> None:
             buffer_pct=float(buffer_pct),
             use_ai=False,
         )
+        plan = _enrich_with_lookthrough(st.session_state, plan)
         if use_ai:
             plan.ai_synthesis = run_ai_critique(
                 st.session_state,
@@ -140,7 +191,7 @@ def render_deploy_analyzer(st) -> None:
 
     if plan.sleeve_gaps:
         st.markdown("##### Constraints from your book")
-        for g in plan.sleeve_gaps[:3]:
+        for g in plan.sleeve_gaps[:4]:
             st.markdown(f"- {g}")
 
     if plan.ai_synthesis:
@@ -161,12 +212,10 @@ def render_deploy_analyzer(st) -> None:
                 pass
         if plan.evidence_gaps:
             st.caption("Gaps: " + " · ".join(plan.evidence_gaps[:4]))
-        if plan.overlap_notes:
-            st.caption("Look-through: " + " · ".join(plan.overlap_notes[:4]))
 
     if avoids:
         with st.expander(f"Prefer not to add more ({len(avoids)})", expanded=False):
             for a in avoids:
                 st.markdown(f"- {a.get('title','')}: {(a.get('detail') or '')[:120]}")
 
-    st.caption("Decision-support only. Holdings disclosure gaps limit look-through quality.")
+    st.caption("Decision-support only. Look-through heavy names flagged with ⚠ when stacked.")
