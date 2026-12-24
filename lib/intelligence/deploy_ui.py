@@ -16,6 +16,12 @@ def _pct(v) -> str:
 
 def run_lean_deploy_ai(pack: dict) -> tuple[str, str]:
     from lib.intelligence.deploy_situation import SYSTEM_DEPLOY, compact_prompt, facts_read_without_ai
+    # Enable plain-text completions (provider rejects free text under json_object).
+    try:
+        from lib.intelligence.ai import text_mode  # noqa: F401
+        text_mode.ensure_text_mode_support()
+    except Exception:
+        pass
 
     user = compact_prompt(pack)
     try:
