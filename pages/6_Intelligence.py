@@ -1,6 +1,6 @@
 # ==================================================
 # INTELLIGENCE — read-only synthesis desk (SPEC §4, R-3300+).
-# Deploy capital · look-through · Monte Carlo / stress.
+# Deploy capital · look-through · Monte Carlo / stress · book-fact synthesis.
 # ==================================================
 import streamlit as st
 import html as _html
@@ -61,29 +61,64 @@ try:
 except Exception as _exc:
     st.caption(f"Risk engine unavailable: {type(_exc).__name__}: {_exc}")
 
+from lib.intelligence.book_facts_synth import lookthrough_coverage_pct, book_fact_bullets, desk_watch_items
+
 st.markdown(ui_section("Posture", "evidence & signals"), unsafe_allow_html=True)
 _all_sigs = list(getattr(_briefing, "signals", ()) or ()) if _briefing is not None else []
 _sig_raised = [s for s in _all_sigs if getattr(s, "level", "info") in ("critical", "warn", "watch")]
 _posture = []
-_coverage_pct = (_snapshot or {}).get("coverage_pct")
-_posture.append({"label": "Holdings disclosure", "value": f"{_coverage_pct:.0f}%" if _coverage_pct is not None else "n/a", "sub": "look-through coverage of MF book"})
+_coverage_pct = lookthrough_coverage_pct(st.session_state)
+if _coverage_pct is None and isinstance(_snapshot, dict):
+    _coverage_pct = _snapshot.get("coverage_pct")
+_posture.append({
+    "label": "Holdings disclosure",
+    "value": f"{_coverage_pct:.0f}%" if _coverage_pct is not None else "n/a",
+    "sub": "look-through coverage of MF book",
+})
 _posture.append({"label": "Signals raised", "value": f"{len(_sig_raised)}", "sub": "critical / warn / watch"})
 _cc_assets = st.session_state.get("cc_assets") or {}
 if _cc_assets.get("total_assets"):
-    _posture.append({"label": "Total assets", "value": format_inr_compact(_cc_assets.get("total_assets")), "sub": "session"})
+    _posture.append({
+        "label": "Total assets",
+        "value": format_inr_compact(_cc_assets.get("total_assets")),
+        "sub": "session",
+    })
 if _posture:
     _posture_grid = "".join(
-        f'<div class="t-kpi"><div class="t-kpi-label">{_p["label"]}</div><div class="t-kpi-value">{_p["value"]}</div><div class="t-kpi-sub">{_p.get("sub", "")}</div></div>'
-        for _p in _posture)
+        f'<div class="t-kpi"><div class="t-kpi-label">{_p["label"]}</div>'
+        f'<div class="t-kpi-value">{_p["value"]}</div>'
+        f'<div class="t-kpi-sub">{_p.get("sub", "")}</div></div>'
+        for _p in _posture
+    )
     st.markdown(f'<div class="t-kpi-grid t-kpi-grid-4">{_posture_grid}</div>', unsafe_allow_html=True)
 
-st.markdown(ui_section("What matters now", "raised signals only"), unsafe_allow_html=True)
-if _sig_raised:
-    _watch = []
-    for _s in _sig_raised:
-        _lv = {"critical": "critical", "warn": "warning", "watch": "warning"}.get(getattr(_s, "level", "info"), "warning")
-        _watch.append({"level": _lv, "title": _s.label, "body": _s.message, "what": f"Still in force until: {getattr(_s, 'invalidation', '') or 'the rule no longer fires'}"})
-    st.markdown(ui_watch(_watch), unsafe_allow_html=True)
+st.markdown(ui_section("What matters now", "raised signals + book facts"), unsafe_allow_html=True)
+_watch = []
+for _s in _sig_raised:
+    _lv = {"critical": "critical", "warn": "warning", "watch": "warning"}.get(getattr(_s, "level", "info"), "warning")
+    _watch.append({
+        "level": _lv,
+        "title": _s.label,
+        "body": _s.message,
+        "what": f"Still in force until: {getattr(_s, 'invalidation', '') or 'the rule no longer fires'}",
+    })
+for _w in desk_watch_items(st.session_state):
+    if _w.get("level") == "info" and _sig_raised and len(_watch) >= 4:
+        continue
+    _watch.append(_w)
+_watch_ui = []
+for _w in _watch:
+    _lv = _w.get("level") or "warning"
+    if _lv not in ("critical", "warning"):
+        _lv = "warning"
+    _watch_ui.append({
+        "level": _lv,
+        "title": _w["title"],
+        "body": _w["body"],
+        "what": _w.get("what") or "",
+    })
+if _watch_ui:
+    st.markdown(ui_watch(_watch_ui), unsafe_allow_html=True)
 else:
     st.markdown(ui_empty("No signals raised this run.", "Info-level notes are demoted."), unsafe_allow_html=True)
 
@@ -93,11 +128,25 @@ if _research is not None and getattr(_research, "changes", None):
         st.markdown(ui_section("Where today's P&L comes from", "lifetime, this mark"), unsafe_allow_html=True)
         st.caption(LIFETIME_PNL_CAPTION)
 
-st.markdown(ui_section("Research synthesis", "from Command Center run"), unsafe_allow_html=True)
-_synth = getattr(_research, "synthesis", None) if _research is not None else None
-if _synth is not None:
-    st.markdown(f'<div class="t-card t-card-summary">{_html.escape(str(_synth.summary))}</div>', unsafe_allow_html=True)
+st.markdown(ui_section("Research synthesis", "book facts this session"), unsafe_allow_html=True)
+_bullets = book_fact_bullets(st.session_state)
+if _bullets:
+    _html_bits = "".join(f"<li>{_html.escape(b)}</li>" for b in _bullets)
+    st.markdown(
+        f'<div class="t-card t-card-summary"><ul style="margin:0.25rem 0 0.25rem 1.1rem;padding:0;">{_html_bits}</ul></div>',
+        unsafe_allow_html=True,
+    )
 else:
-    st.markdown(ui_unavailable("Synthesis not computed", "Open Command Center once this session."), unsafe_allow_html=True)
+    st.markdown(
+        ui_unavailable("No book facts in session", "Open Command Center once this session."),
+        unsafe_allow_html=True,
+    )
+_synth = getattr(_research, "synthesis", None) if _research is not None else None
+if _synth is not None and getattr(_synth, "summary", None):
+    with st.expander("Command Center synthesis (secondary)", expanded=False):
+        st.markdown(
+            f'<div class="t-card t-card-summary">{_html.escape(str(_synth.summary))}</div>',
+            unsafe_allow_html=True,
+        )
 
 st.caption("Decision-support only. Deploy advisor never places an order.")
