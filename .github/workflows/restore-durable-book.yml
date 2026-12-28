@@ -1,0 +1,61 @@
+name: Restore durable book
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore Networth_Raw_Data.xlsx from known good commit
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          x = Path("data/Networth_Raw_Data.xlsx")
+          restored = False
+          for sha in ("459fc3ba", "4dd113e8"):
+              try:
+                  blob = subprocess.check_output(
+                      ["git", "show", f"{sha}:data/Networth_Raw_Data.xlsx"],
+                      stderr=subprocess.DEVNULL,
+                  )
+              except Exception as e:
+                  print(sha, e)
+                  continue
+              if len(blob) > 20000:
+                  x.parent.mkdir(parents=True, exist_ok=True)
+                  x.write_bytes(blob)
+                  print(f"Restored {len(blob)} bytes from {sha}")
+                  restored = True
+                  break
+          if not restored:
+              raise SystemExit("Could not restore durable book from history")
+          import openpyxl
+          names = openpyxl.load_workbook(x, read_only=True).sheetnames
+          print("sheets:", names)
+          if not any("cash" in n.lower() for n in names):
+              raise SystemExit(f"Restored book has no Cash sheet: {names}")
+          PY
+      - name: Commit restored book
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/Networth_Raw_Data.xlsx
+          if git diff --cached --quiet; then
+            echo "Book already durable — nothing to commit"
+            exit 0
+          fi
+          git commit -m "fix: restore durable family book with Cash in Hand sheet"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
