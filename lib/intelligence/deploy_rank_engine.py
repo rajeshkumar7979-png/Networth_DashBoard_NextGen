@@ -1,4 +1,4 @@
-# Always-on deploy ranker — Phase A: horizon caps, band gap as context, no forced gold/mid.
+# Always-on deploy ranker — Phase A/D: horizon caps, band gap as context, no forced gold/mid.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
@@ -54,7 +54,7 @@ class DeployRank:
     lines: list = field(default_factory=list)
     avoid: list = field(default_factory=list)
     notes: list = field(default_factory=list)
-    method: str = "book-facts-v2"
+    method: str = "book-facts-v3"
 
 
 def _parse_mf(pack: dict) -> list:
@@ -302,7 +302,9 @@ def rank_deploy(pack: dict) -> DeployRank:
     if weights["gold"] > 0.02:
         add("gold", "Gold (modest)", weights["gold"], f"Gold sleeve now {_pct_label(gold)}")
 
-    if horizon <= 2:
+    if horizon <= 1:
+        avoid.append("No equity in this ≤1y deploy (horizon gate).")
+    elif horizon <= 2:
         avoid.append("No mid-cap or small-cap for ≤2y money.")
     if horizon >= 5 and eq_gap is not None and eq_gap > 0:
         avoid.append(
@@ -311,6 +313,18 @@ def rank_deploy(pack: dict) -> DeployRank:
         )
     for h in heavy[:4]:
         avoid.append(f"Look-through already heavy: {h}")
+
+    # Macro marks (optional, never invent)
+    macro = pack.get("macro") or {}
+    bits = []
+    if macro.get("usd_inr") is not None:
+        bits.append(f"USD/INR {float(macro['usd_inr']):.2f}")
+    if macro.get("india_10y") is not None:
+        bits.append(f"India 10Y {float(macro['india_10y']):.2f}%")
+    if macro.get("us_10y") is not None:
+        bits.append(f"US 10Y {float(macro['us_10y']):.2f}%")
+    if bits:
+        notes.append("Macro marks (cache): " + " · ".join(bits) + ".")
 
     non_buf = [L for L in lines if L.kind != "buffer"]
     got = sum(L.amount for L in non_buf)
@@ -327,7 +341,7 @@ def rank_deploy(pack: dict) -> DeployRank:
         lines=lines,
         avoid=list(dict.fromkeys(avoid))[:6],
         notes=notes[:8],
-        method="book-facts-v2",
+        method="book-facts-v3",
     )
 
 
