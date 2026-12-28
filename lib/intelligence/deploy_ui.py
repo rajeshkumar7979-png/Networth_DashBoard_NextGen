@@ -70,7 +70,7 @@ def render_deploy_analyzer(st) -> None:
         run = st.button("Rank", type="primary", use_container_width=True, key="deploy_run_btn")
 
     if not run and "deploy_ai_last" not in st.session_state:
-        st.caption("Open Command Center once, then Rank — book numbers first (AI polish optional).")
+        st.caption("Open Command Center once, then Rank — horizon-gated book facts (AI polish optional).")
         return
 
     if run:
@@ -94,6 +94,6 @@ def render_deploy_analyzer(st) -> None:
         f"**₹{pack['amount']:,.0f}** · {pack['horizon_y']}y · "
         f"equity {_pct(pack.get('equity'))} · gold {_pct(pack.get('gold'))} · "
         f"liquid {_pct(pack.get('liquid'))} · FD {_pct(pack.get('inr_fd'))} · "
-        f"*book-facts*"
+        f"*book-facts-v2*"
     )
     st.markdown(text)
