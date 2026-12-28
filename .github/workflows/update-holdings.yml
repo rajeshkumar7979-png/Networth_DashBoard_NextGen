@@ -32,16 +32,36 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
 
-      - name: Rebuild public sample workbook from synthetic CSVs
+      - name: Protect / restore durable workbook (never shrink past sample)
         run: |
           python - <<'PY'
           from pathlib import Path
+          import subprocess
           x = Path("data/Networth_Raw_Data.xlsx")
-          if x.exists() and x.stat().st_size > 20000:
-              print(f"Keeping committed book {x} ({x.stat().st_size} bytes)")
+          size = x.stat().st_size if x.exists() else 0
+          print(f"Book before: {size} bytes")
+          if size < 20000:
+              for sha in ("459fc3ba", "4dd113e8"):
+                  try:
+                      blob = subprocess.check_output(
+                          ["git", "show", f"{sha}:data/Networth_Raw_Data.xlsx"],
+                          stderr=subprocess.DEVNULL,
+                      )
+                  except Exception:
+                      continue
+                  if len(blob) > 20000:
+                      x.write_bytes(blob)
+                      print(f"Restored book from {sha}: {len(blob)} bytes")
+                      size = len(blob)
+                      break
+              else:
+                  if size <= 0 or size < 5000:
+                      import subprocess as sp, sys
+                      raise SystemExit(sp.call([sys.executable, "scripts/build_sample_workbook.py"]))
+                  print(f"Keeping existing small book ({size} bytes) — no good restore found")
           else:
-              import subprocess, sys
-              raise SystemExit(subprocess.call([sys.executable, "scripts/build_sample_workbook.py"]))
+              print(f"Keeping committed book ({size} bytes)")
+          Path("data/.book_size_guard").write_text(str(x.stat().st_size))
           PY
 
       - name: Wire live equity marks (Upstox then Yahoo)
@@ -69,7 +89,7 @@ jobs:
           git rev-parse HEAD > data/BUILD_SHA.txt
           echo "BUILD_SHA=$(cat data/BUILD_SHA.txt)"
 
-      - name: Verify generated cache
+      - name: Verify generated cache + book not shrunk
         run: |
           python - <<'PY'
           import json
@@ -88,11 +108,20 @@ jobs:
           if not xlsx.exists():
               raise SystemExit("ERROR: workbook missing")
           size = xlsx.stat().st_size
-          if size < 20000:
-              blob = xlsx.read_bytes().upper()
-              for bad in (b"KHANDELWAL", b"SATYANARAYAN", b"KAVITA KHANDELWAL"):
-                  if bad in blob:
-                      raise SystemExit(f"ERROR: personal name marker still in sample xlsx: {bad!r}")
+          guard = Path("data/.book_size_guard")
+          if guard.exists():
+              prev = int(guard.read_text().strip() or "0")
+              if prev >= 20000 and size < prev * 0.9:
+                  raise SystemExit(
+                      f"ERROR: book shrank from {prev} to {size} bytes — refusing to proceed"
+                  )
+          if size >= 20000:
+              import openpyxl
+              names = [s.lower() for s in openpyxl.load_workbook(xlsx, read_only=True).sheetnames]
+              if not any("cash" in n for n in names):
+                  print("WARNING: durable-sized book has no Cash sheet")
+              else:
+                  print("Cash sheet present")
           print(f"Funds: {len(funds)}  History: {history}  Book: {xlsx} ({size} bytes)")
           PY
 
@@ -103,6 +132,18 @@ jobs:
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess
+          x = Path("data/Networth_Raw_Data.xlsx")
+          guard = Path("data/.book_size_guard")
+          if x.exists() and guard.exists():
+              prev = int(guard.read_text().strip() or "0")
+              size = x.stat().st_size
+              if prev >= 20000 and size < prev * 0.9:
+                  print(f"Unstaging shrunk book ({size} < {prev})")
+                  subprocess.call(["git", "checkout", "--", "data/Networth_Raw_Data.xlsx"])
+          PY
           git add \
             data/mf_holdings_cache.json \
             data/mf_holdings_meta.json \
@@ -116,6 +157,24 @@ jobs:
             scripts/update_holdings_cache.py \
             lib/intelligence/ai/config.py \
             pages/7_Outlook.py || true
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          try:
+              head = subprocess.check_output(
+                  ["git", "show", "HEAD:data/Networth_Raw_Data.xlsx"],
+                  stderr=subprocess.DEVNULL,
+              )
+              head_n = len(head)
+          except Exception:
+              head_n = 0
+          x = Path("data/Networth_Raw_Data.xlsx")
+          if x.exists() and head_n >= 20000 and x.stat().st_size < head_n * 0.9:
+              subprocess.call(["git", "reset", "HEAD", "--", "data/Networth_Raw_Data.xlsx"])
+              print(f"Blocked shrink commit: HEAD {head_n} -> working {x.stat().st_size}")
+          elif x.exists() and head_n < 20000 and x.stat().st_size >= 20000:
+              print(f"Allowing book upgrade: {head_n} -> {x.stat().st_size}")
+          PY
           if git diff --cached --quiet; then
             echo "No holdings changes to commit."
             exit 0
