@@ -1,4 +1,4 @@
-# Compact deploy facts for plain-text AI.
+# Compact deploy facts for plain-text AI / book-facts ranker.
 from __future__ import annotations
 
 
@@ -80,6 +80,41 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
     except Exception:
         pass
 
+    macro = {}
+    try:
+        from lib.intelligence.sources.macro_cascade import load_macro_snapshot, _series_value
+        from lib.intelligence.sources.macro_cascade import US_10Y, USD_INR, INDIA_10Y
+        snap = load_macro_snapshot()
+        records = getattr(snap, "records", None) or []
+        usd = _series_value(records, USD_INR)
+        ind = _series_value(records, INDIA_10Y)
+        us = _series_value(records, US_10Y)
+        if usd is not None:
+            macro["usd_inr"] = float(usd)
+        if ind is not None:
+            macro["india_10y"] = float(ind)
+        if us is not None:
+            macro["us_10y"] = float(us)
+    except Exception:
+        try:
+            from lib.intelligence.sources.macro_cascade import load_macro_snapshot
+            snap = load_macro_snapshot()
+            for rec in getattr(snap, "records", None) or []:
+                ent = (getattr(rec, "entity", None) or "").upper()
+                val = (getattr(rec, "payload", None) or {}).get("value")
+                if val is None:
+                    continue
+                if ent in ("DEXINUS", "USD_INR", "USDINR"):
+                    macro["usd_inr"] = float(val)
+                elif ent in ("IN10Y", "INDIA_10Y"):
+                    macro["india_10y"] = float(val)
+                elif ent in ("DGS10", "US_10Y"):
+                    macro["us_10y"] = float(val)
+        except Exception:
+            macro = {}
+    if rates.get("usd_inr") is not None:
+        macro.setdefault("usd_inr", rates.get("usd_inr"))
+
     return {
         "amount": float(amount or 0),
         "horizon_y": int(horizon_years or 5),
@@ -92,10 +127,11 @@ def pack_deploy_situation(session: dict, *, amount: float, horizon_years: int, b
         "liquid": pct("cc_liquid_pct"),
         "inr_fd": pct("cc_inr_fd_pct"),
         "gold_10g": rates.get("gold_10g_inr"),
-        "usd_inr": rates.get("usd_inr"),
+        "usd_inr": rates.get("usd_inr") or macro.get("usd_inr"),
         "fd_rates": fd_rates,
         "mf_bits": mf_bits,
         "heavy": heavy,
+        "macro": macro,
     }
 
 
