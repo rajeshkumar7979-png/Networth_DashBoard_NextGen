@@ -68,26 +68,37 @@ def _apply_soft_patches(code: str) -> str:
         )
         if needle in code:
             code = code.replace(needle, repl, 1)
-    if "cash_pct" in code and "cash_pct =" not in code:
-        code = "cash_pct = 0.0\ntotal_cash = 0.0\n" + code
     return code
 
 
 def _apply_cash_to_session() -> None:
-    """Post-body: fold Cash in Hand into cc_assets / net worth."""
+    """Post-body: fold Cash in Hand into cc_assets / net worth.
+
+    Prefers session raw from load_excel; if empty, re-reads durable book once.
+    """
     try:
         from lib.cash_book import build_cash_book, cash_total
     except Exception:
         return
     raw = st.session_state.get("cc_cash_raw")
-    if raw is None:
-        return
+    try:
+        empty = raw is None or getattr(raw, "empty", True)
+    except Exception:
+        empty = True
+    if empty:
+        try:
+            from lib.portfolio import load_excel as _load_book
+            _load_book(None)
+            raw = st.session_state.get("cc_cash_raw")
+        except Exception:
+            return
     try:
         cash_df = build_cash_book(raw)
         total = float(cash_total(cash_df) or 0.0)
     except Exception:
         return
     if total <= 0:
+        st.session_state["cc_cash_total"] = 0.0
         return
     st.session_state["cc_cash_df"] = cash_df
     st.session_state["cc_cash_total"] = total
