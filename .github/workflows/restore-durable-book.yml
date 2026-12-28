@@ -2,6 +2,9 @@ name: Restore durable book
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/restore-durable-book.yml"
 
 permissions:
   contents: write
@@ -14,36 +17,74 @@ jobs:
         with:
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
-      - name: Restore Networth_Raw_Data.xlsx from known good commit
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install openpyxl
+        run: python -m pip install --upgrade pip openpyxl
+
+      - name: Restore Networth_Raw_Data.xlsx (raw download, then git show)
         run: |
           python - <<'PY'
           from pathlib import Path
           import subprocess
+          import urllib.request
+
           x = Path("data/Networth_Raw_Data.xlsx")
-          restored = False
-          for sha in ("459fc3ba", "4dd113e8"):
+          x.parent.mkdir(parents=True, exist_ok=True)
+
+          # Full SHAs of family book with Cash in Hand (~36159 bytes)
+          CANDIDATES = [
+              "459fc3baa84586a43148ffe41fe01d011384744e",
+              "4dd113e87bb180af58deb01dafffa9f66d5b4ffc",
+          ]
+          REPO = "rajeshkumar7979-png/Networth_DashBoard_NextGen"
+          blob = None
+          source = None
+
+          for sha in CANDIDATES:
+              url = f"https://raw.githubusercontent.com/{REPO}/{sha}/data/Networth_Raw_Data.xlsx"
               try:
-                  blob = subprocess.check_output(
-                      ["git", "show", f"{sha}:data/Networth_Raw_Data.xlsx"],
-                      stderr=subprocess.DEVNULL,
-                  )
+                  with urllib.request.urlopen(url, timeout=60) as resp:
+                      data = resp.read()
+                  if len(data) > 20000:
+                      blob, source = data, f"raw:{sha[:8]}"
+                      print(f"Downloaded {len(data)} bytes from {url}")
+                      break
               except Exception as e:
-                  print(sha, e)
-                  continue
-              if len(blob) > 20000:
-                  x.parent.mkdir(parents=True, exist_ok=True)
-                  x.write_bytes(blob)
-                  print(f"Restored {len(blob)} bytes from {sha}")
-                  restored = True
-                  break
-          if not restored:
+                  print(f"raw failed {sha[:8]}: {e}")
+
+          if blob is None:
+              for sha in CANDIDATES:
+                  try:
+                      data = subprocess.check_output(
+                          ["git", "show", f"{sha}:data/Networth_Raw_Data.xlsx"],
+                          stderr=subprocess.STDOUT,
+                      )
+                      if len(data) > 20000:
+                          blob, source = data, f"git:{sha[:8]}"
+                          print(f"git show {sha[:8]}: {len(data)} bytes")
+                          break
+                  except Exception as e:
+                      print(f"git show failed {sha[:8]}: {e}")
+
+          if blob is None:
               raise SystemExit("Could not restore durable book from history")
+
+          x.write_bytes(blob)
+          print(f"Wrote {x} ({len(blob)} bytes) via {source}")
+
           import openpyxl
           names = openpyxl.load_workbook(x, read_only=True).sheetnames
           print("sheets:", names)
           if not any("cash" in n.lower() for n in names):
               raise SystemExit(f"Restored book has no Cash sheet: {names}")
+          print("Cash sheet OK")
           PY
+
       - name: Commit restored book
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
